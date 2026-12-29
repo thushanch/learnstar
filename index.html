@@ -1,0 +1,1254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a101c">
+<meta name="description" content="Learn the stars, planets and constellations, starting from Orion.">
+<title>LearnStar</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f1726'/%3E%3Cpath d='M9 6l6 11M23 7l-5 9M12 25l3-8M22 26l-4-10M15 17l3-1' stroke='%2362779b'/%3E%3Ccircle cx='9' cy='6' r='3' fill='%23ffb27a'/%3E%3Ccircle cx='22' cy='26' r='3' fill='%23a9c9ff'/%3E%3Cg fill='%23fff'%3E%3Ccircle cx='13.5' cy='17.6' r='1.4'/%3E%3Ccircle cx='16.3' cy='16.6' r='1.4'/%3E%3Ccircle cx='19' cy='15.5' r='1.4'/%3E%3Ccircle cx='23' cy='7' r='2'/%3E%3Ccircle cx='12' cy='25' r='2'/%3E%3C/g%3E%3C/svg%3E">
+<style>
+@font-face {
+  font-family: "Figtree";
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+  src: url("data:font/woff2;base64,d09GMgABAAAAAE68ABQAAAAAnJQAAE5KAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGoI0G6hGHIY4P0hWQVKFZAZgP1NUQVSBHCcqAIUEL2oRCAr5BN8eC4QUADDgIgE2AiQDiCQEIAWHQgeIaAwHG0CMB2Ruzj+i9Gb12Xunc3hhwo2h9zgYGdxnFNJpPSqa/f9/TG6MoT2g2X9gpAglMo1quFjbo3Y3vLua3qiN5u7gXYeNmV0Hh0HYYxGWsrICCUaXbQcyilFkrKowNteGqyLIQK7Y5SA4KLFTTmMcfNlhKjB3OnPjZ/W9r+FnEi98XGRkRUFX99sH+lCCofinZEqmZMoLHnTG9R8OzxVvega4k6MRcsITj3P1Zn6SpmmqmGyxrohxJsqeen6xE1HO1VhYJT/w2+x9WkriQ0uVfEAMEBliIRZiFHONte2UVVuX5VXtct0XrltX4fJc6FSooFUtsvqG95OPkiiMwPEbhdFohBHoJaoffuuZd5eFDYCRKcikvsNSXxFS+ZQlhdAUxiDUSbvD09z+WT/AmIQSOZZ5t4ttt9t2q2RrxihxkhZoAwYqVgJ2gwFGYvzqGPzO+mCSgVofBGWO/HoUu3deshw017eV32SVbFVOYsaaUTxMQszQhw2DD6OV8yFn9X/a+/ef3i1/bkIq95CasOJCXTITyKw42/Jc4Df8Vl2mfzf/O8Frck3bJ+Ksif3tl0mgz0S20ytWp4pZIWgESYgohJAgYe+L++XdLYWkL/CpA2BLbsJOGLpa29AaqUKXEkiNLp5e3JG3vQO2wcbVQv6vpta1vjr9JGXImjzP9HIHtNsaVAbuiXb5BHwjfPdSVSut6rLGbdpIsp3IdkAOtmQnT3ZI1lA77CxlsuQB4grMvI6Hetge9ALQDRjfffZwuBFcDqfl4f+XObtvb6r81FlFk6tyIhwIhdAYM8ynTR6ld9W6R3MiUaIpThxFxRqEhv/nOZnu4gQHYp0X/USj4kAgTTj/aW3VnX288sEnId7KxIjZxyTEpYpFEvHEWrx4qRyUk7TM6ns3JohDKM1p/Q9ZsxqQ0M8t1rOch5HGCCGGaRxCwBSpZb1/P4v9fv8zu4Lac5WMU0hGSt7X54Vgdl0eytx7m1IE8dznq02tO4Kh4IVdzuT3wFENwf93naICQhUehBpyCC1MECZJhjCbA8JcWRDWkQthA0UQNlMLYVcNELpMhXCwGRCOMgvCMRZC+MYVCEOGGJZZzrDaCCOIIuKKiyAI4CO4DFlmudVGCHAwPDAJ0A6ohAcUQYmdhyG5j7nzOAEC9+Ae2wgnkAJB1hiWl+rqqqYb7U63Z1wqyoqq6SGeQAgqKCqllzFYHIFUgWK4RmcwBqsLEAx08gJK205CsvsuQMAYQbi1P+uPgLnka1sAEwcgjp096ryun00B12JyIH7a9VAPKNfo0hveGTjuO1eXfFQ8cviCevdInHNuLToRVO76L+edNQz35GXYJXj6230Fdg2Cs2haHFhtijvrLryC8xk6B+04n/nK7Z8ZFWGciQ6cNj9kN2g+ZT4A2wr7i4M/ZM6ZA/jJ+BALEvLiU4rN+OP4cbyD1KHsdabS1MP4U6Z/TTv5a9b5mN7QE4zfhQvjQizIQi8uBXcx/CB8nIObYBp6CN2ALrBjbH83tFGeS0x923stbDqskczYAow8O1e2FPEjMeQPl+A5sydR5Q3ArLfU2cXpp/FftB929wXA7Mz77Q7Bfb7J+5KWTWxu9UPdLhXmX9vtj58yfzj9bqex1cksmpnEGKZvSrGcUr/5Ddln1bo3uyDuH6tTp3N/0NfexLJ6nAK7IuQz7KEf+kb1ktadfDzVU5CGK+fHdz8udQe1NqX84w2fnN+/kid/QL9f+esS8Py6FGnfNJWL0y8I6jnYpKBv/QfDWCLZvH18arMuHzNu1PygPtCImpulU79hPpkuXy5OCPu072uO0oPr11bQhVU9CR4ak1Etd8N4JDhEOMawJS1ca98/DzT3F5WsUHVXwqQDn9c6Ht/rRJ5l5wlaXXrmKpuFjHhW5hm3p1Oj822mKJ5yRsGj5bOIxXPL/mCEalvbEIHqG5Zn+U+xPyme4jHvzdSdaDb10bD+CD3ReE7rgdICMiOPV7B3umZXJMr7R2dfy6QdXqKUxsdnnMijM6rXbfeNR4eMHVJsHU51R09dspVjnqo7G51FbI/7GuqVEYqJmdujySJKrcXE1BPDGR9OESjYOHYloYURQeB0XMKikqqy/oRg+sG4s8R7gY1jQUyIxr6avHgDmRz+HLRtcMOpJ1heCyb7i8A7TjJ3FB95v5VhbaAcN5afKwN+hefCST4c5KL5/DMvLnvEuzKxFDX1z0340MzoKL/IBvJcPjF4vGwrXpnXpnjoodun4dWxzbq+IP5EkrKLf7KUtk4GfEgLi1j58GvtaOltO6eEG0JJk/ndNkZUpnBgS+Ui4uYjWe2ndIKvJd7ouWZjNME0L+0y0zxpgAlvAfA/I31LqWTjFo5ZHHTKAnfPA6Hz38eO/x1RbPf+wNe5CEeaBc/RPZF+XukfUCHwUCHwWCHwYiHwciHwakt5w+HygdNnlOxMcWngWt3DM1VyO/D38azF9y+ozlohszskSY0goPyvCQh7ywZMBMgf+bmOffbNiWOJHWQVSbQGvXK9czf/7NzWrX0t6OhbuG9dI/J8eXfCnYrgq7cIbiE46JDTzrjghtuohnNjlwy+F6++qtLoDHe9xO+5PD4sEIrEEh1Z88sdGhmbeO+bXwiy2fDrkRBcPeDY92nKtBmz5swj51+2A7x6u2gMhMURiCQyhUqjM5jjFkiW2Zx0vfTgwwKhSJxJQprdkpmUKrVGz2SB0PRX+AA1b4Hwy+ldHYLMUf3VD8A/1nE7wO3lrtAYCIsjEElkCpVGZzC5PD4sEIrE0tpg4xzoRjPhxCMVNAbC4ghEEplCpdEZzHFrWM9nc9L10oMPC4QicSYJaXZLZlKq1Bq9Uy2IZh9DI+MyGXb+GTvDml3tojEQFkcgksgUKo3OYHJ5fFggFIml4y1wHX1DI+OTNxGPP3BH7AwigV3QGAiLIxBJZAqVRmcwxy2gA2xOusbjw4IMEYkzSUizWzKTUqXW6HXmG2eccca15KT7V4DKtyADERPOXy4AOR/qjDNYxZHoypQqtUbPpEO4zBcvG84NHUFjICyOQCSRKVQanTE0W5oJ61CFk66XHnxYIBSJM0lIs1syk1Kl1uiNt0ACfUMj41OTQfQwIBFIMKA8h1qYMJ8xZ1cMjYyXAlIRCLHGoLJ7HImuTKlSa/RMngTq3gJhk3q4HXjdKKUZlqXRzK97GnQZoBkdqZ+GRsYtg6bO8zVAgio0BsLiCEQSmUKl0RnMsFY6bE64KwMeHxYIReJMEtLslsykVKk1eh+zMqu1RLa1MI1C8KNKR4blAECLG+7zRTtjeGsXNAbC4ghEEplCpdEZzEvPgBxQaklPfFggFImlnaEGDBgw0PmGqHi6xULMsueQzvznQnmaArxlbQj69b7y02a+MrP2WqExEBZHIJLIFCqNzmByeXxYIBSJpRsAjUBCldxbOGo6+Co34vRTwPbMdUTv7xx0wQ1rXnL9soAF2BWwG2B/QBfgEMChgMMAhwOOABwPEEyQeR6hgaZ/odFoNBqNRqPRaDQajUYbNKLRaDQajTY83LUAAAD4aKoRqnmoJf0t2M3+uixxiEMd5nBHOL79u7uCsMipBAEZBAABWgE5CEPCVMgD8Xmz6/91mnSUFwuPRF7ji3CW0F30aApl333woNA99KLqoc7XWzbBg0KbBxqdnpQfXLqLR4Ik/uOjd/xm2iSnfD8R3g2Cvb7nFcx+XJQ5RLaNh6H+SYkzGL+SQj3Kn/XzBgIvXG/wvxo0BWS/ybhHTWsOoMCzKykpJSQHTFdDipA0ywNyd4R8TrW0rtrz5cykzwV/W+9Hv7A4n50G0VMKN6Ayn7sXqxSh30eAB4tujwcoJVQMQgHCJDHPFA+d52vCh8apC6ErLAXpf6MmXstP+cQxKqHCBpplNz/JG1Dw4tCNcDQJIYWEgLcDIgJejdBMYStnSfm5qWoNyc3bkZlwNRKeHvAMxOZH4PghYZS+4rDSztLO/V3o3OU6t8jzSY86w02aKmK5ZdAJ/lMrW6hWJpWk71ZCxwEqJeetOjFU8kfjbfgkj4pHJ7vvMQjk2Vl6SwoVtkpgwhW/gcl5U3jmyaaRjMpamCSyk1u74ueiiGFmRIAS6f61SKKUXrYLxigj5OSIrDaKg97PZ9yWG2VKLYqCMFfamhHuO1eVNpU3l0izWFqopYhnJmeRiCVrUhMhiiMOjwhbPH0VGk15JtFWvXguowwjq1QoU4Uyb7KS0VKQwVEkEERkFhSFSs4wi6vBYBmf7w2dkAcdULTi60oJiRX07R/mObQ4fKSCyKwjSQ3wnm/JoOfhk0eHhkoEOoPeVp6lHE7Nb3Cz+WsCSs6SIsyX1VXL1R0LPk70AST+AJS9p8tW/zrtnB63kiMEELj4nDiaRNASw/KCHFebLaPd6SHOlaNr0Q3Tx+agPL7gh2d5u+BLSuksDpcvEIokcghGUFxLGimz1WZ3+IOhcKQikayq+dfwzkjLrLZ59ej11aXrd7SQGRH09FUDNkrbZFf2Unly6AjsBzgQ+ZVo3iGwG6P1rdl4ozDv6wFcAEAGdTugCI/4EooGULbXDnfM76QlAP6tuCDBZzluz8wpW1CtRtoMed1gihWVc4E6nT9XQhnM9s7o9s6ceO/CUbRWnk6vGVapASlZp/1nDACB4PbrfVte2KGI5NO4E6W6mdtMn45WEwqDVyogaYigh368zaNAoB6DyVIttlxUJlMrW/cu7NJBjGP84ptifbG52FosFecV1y7e0UJvOa9lc2tGa1UcQ5oiG5cfrZSTS0NgzMTXxdpiY+y5f1b/ATYBALHcjgHsyMKRy0cuG9Y6eofHZgHgm+evPHrlxSu/utK3d773N70rev4rxvK9gABzAFu7pB8g50teCOnrHZ+ud1jvlG2u+d/HTvvXf7a6bbXdVtlujbUeuK/PRmcgBKRIk6USD5+AlIycgpJaPIyFlU3CBOF1pdlnh/2eeD4IC6YLIXfygGJBJaqba42ZMsw2mjyZH/ehFjPZbP/Pa75uPfZ67E4bXHHDVTf1Oh/gMwsc88jFkPjSQ39ZFhz/+cTmkLnVQsf97jd/2ISE4uDjkiBJSAUWNg4JIRExJq30NLSMdO4ySGaXKImL2Wu8RvHIlC5DFp+iCc/tVylTroLfOOFJT1bfwj3hDBHTTDdXExlv0uAIPzA9HHkQAuS6CpXIBD0ImcmSOvYCBPHZB0lSAnauRKYkBBmcn5YM9OtMVnIPeCIyHweYYqgiFHrMqkqK4p7nEAUgqIWf6QyQvQZU/QEcBV0FgKKYOCHsq5C0CeXwFjQc6xh5sjbkKZ8d6gtJKhG67q/6qu/QuBocucNSSoQVtVJqiAxizCvqpZlRgBJJTKNmdzvCiWFaygQ69PJQklDt0MJU8+YuDgxjMQ2OUZAKjbwOkDsaJUcvnPIg1LpmcJPKAjrTxXBkqYBNasGIzjVOVLfqFgUNzGdNqSlAcgkicgULMiQMZ2Q1bCg792WUx9o7FQXLAYa+w1McTcNpaPvOefRSWpiBLnu84dOiUx/ud/p22yLD4igIcfnats5OohwYpiSJldKyINXjtLv7rLs4ujBYPAZBJs3Y7rCJoDA0jlNTrZsss5O+/LNx23f380nMYYwa2JE9CkrTD3TGfucVENUNpTwmD5nznGizHnM6MKlZSdRd6lEf+L38Lpp/tEDVRhwbWAUdbXt/5JQLZ95miyABlMm7IWAyLKTQZxFB8/N5+hOrfOk/JTEzPSn9Pv5S//+6V7pmxZmZhn34JKL4Mfe1auU56hUYZc2vMfvSnhFNtojwN4JVkz4Z2/hP0tCnffTGrOhCTBCJu56GbSLAZtBIZmAp6HHh/O1zlOTllKyIGA7Yn2vLSb+6cT0UFivJmDAaSvYdw9AwjzgEVG8MawTYGvKqZBv6zXljABA1ylTyjmTNjpSI9fJkxe/4RUX/fvwMjGewYdot6RYcIt5dUPpbdS3XFRtRul0OuFO3qbA8ewCj0iWcKHubDoqNdtH+5kFoOYJkK6vUleoozWQsufA9mTUulLq7w2KaKBg5gnY/dOSPAIc04TbtjdgQxyh60N37fBu6uKcL2kNUIxJlL2Kb2fYNUDxIE8WoLaRfBxMGLPiULzvbm1ekgToF6xQnqSQcRIQG1QH8hn34bD6ctQqcUlw8EhAWoetn24CHtetVtfTU8Mmz9yinNc9VOmy5dT5rx2PULDnjwoPrlp4DAas4E4jSvMOX/tbc7MGlTuXqLyrvMWpxK1bcPtwRr/N8mEywVd4sqKaspigQAO5xC17MqDu2VhhMp4DrxilcnaenFm98lmOw+WpOaMosrE1vD1xdN1/zh7+uO2ye+8JCIAGSIYrrXbS+Bkf0bnzmUlN9zcWVfjjpRdna2KNvfY5UfzoziGFIihukpVQXkCOzxUrD3f2MjIWxiX7zqG7ZRaAmGRPiYopNS7epq/3Qz2b8Fi2aqa9nL9nToU+378KGx+g+MepuePUBTBG76MjRCDjbcHIBDrtbifDDqemiGsLojHRGHLIG/Yy+0DuLvb5DK8im6aIc6VuFjdbsp7nie9F1KnkGigXJFkO20GrP6wT7zKxlZ/vOhiZpxg1iq2Iq8msKOj0vNSufeuO6jU3nzboFTKn3xzIEQEn9YZt7Mr/ofdnce7PU3nLWCqcqK9KcviaVho/h8wQy+t4HKK5xOvm+ZgmGQ9gUpBgMCGYAJpSWynDYIET9KsWLtC2CW58ER4SGj822tHNPb6QMXQRvxnFKjb5Ja/mNqXIzHqYOlLyXVaefNZFk8RoS0faWbQ2zkGaq2edc7DB5gMTDKUG24OMldFfFOoaoyRaORVm5DWjkXKfFuzazYHiU6ss6AtCLkvLdMveoTMnIdQlmLdoZv2w4YdLsbGK2raEmCN21h5Zvd5u3OSm9OMbETTPJM/Xg71LjnFnLzJbX9RPrVt0RqYliZsKY393JW368NN1zu9MWuRDcCqdxq6/JaDXWw7cu25a0e7M2kDP2Zua3R6TWSYkDEYVaL4x4ZIsF28lML9tNpXpK/rqR093T2SHG13RXGv7vJphWTd/1Cf4eJI7O5vdeKYlTchyj8uRGuodTs85I1ofHumpO5ZowHNFgg0339Dndpda2UfoyNxqwQJRojIlmim/bKGup/QcuJiVvVd87Q0n5JlLuaREJ12KqTTqr3Jb8bZ0sVnCKM3c1di+6BrImpvdF8HrJv/FHP/+FsV3GlIkhM1VIU6N8oLx1Pu55wCbJo72WebhfP1yfTfkX7VP0EuJS8Glbjfrdgy8d2g0mEzrQbWUMZiG+A1GqvS/LqNcxRFfjr47YLnznHNL2Z3IsBHthvGTCWIIuY/LeGNOp2aTbdChIGWKNv8FCs6TWAc633TPhrV/No2nIIycnPt/TgEYE2WxThfNuuGmXht2lPra5J/uHnuvzSCtklD11IrvQoxY0O8eCc03Ev55rlPm+QhiRsRiDML+HIPpP/v7d8hO4z3HlzWHDQnVJVdX+INR2PaGtS/+whn6zSVnjLePNM0I7fi50mfq0tNWsU+CcrtY0KL+6dWJLmeVlRhEJ+ZLVWSjiETfvZ2Ww2Wjxe/YHk09FDao7VCrvsphTzuspx2KMNmF0hTNuWwiocyr/oA7olE6n2+EOJD2VCsvouvBaVYrXNXzIRJaex/oXNb6fXWm8NtUQHIczFmM+EsXY48vqHCFbDIRrgSAlEzEhzIp1k7PbIwBMYmmL2DKNUROGerLxjogi/poajED3GhwJD/d1xjqyPl3c6RHCZ31B4NLgAPWLWLiu3icODHUoE4bk0AQx6FsnZpzg2BfSea+O830o2RwiJWdhl/Iq5iEa1Ij0+9htS6AxcHGfBUMYe1VBalZufOUhem1H+B7ikU7dzRZku1c3WO2FdWB2rOFIrR4JOoNZH968uILs7c6Woh8UTApX7OMHhMS3nZ8WEsmn3pOZVZnKyJlFcl/iJ8476nnnjiRr+FbMp2FXYtEIIG/thBYVbx3w6PeCrVBQmTOwb61uVnPUtZP2UemgAmuXYzf/uXkL6bZ3g7TiIXJUDKE3zKfTnJHXE8z9ZVG3z20rX9IG0ga2PUR9/2AoluFDN79ZuOKN45w/D0FBePh1UzVf6cNgsWswhPhRTO6r5BvPoectHj1OJsyB7dh5gtLjGj/p2A6WpVfviAX2p1Ll+7fHqrAWXtTeQVitRJQhcc13GLvDEeOqhQ63NMqxmhzEloi3VQjCwy8mNoa8/dPqgtvGcGIDshGKC0xu9nQcB444fZlCG4FLi2LoB9pCM2uGN5tQYYNfN1LPu6VLUakafJueOhCL7Z8+I+DoLaWcXhbSHB3rNSsDhYLgCoe9OxIipuegpVVNNJnPYt9hIVf3WgeoGSagoxDhs/aj9g0+fJ+Kqy4Zn1lCa6NNnns6Zd1k2rTVWRZcKNnzbXwprdj1mPXabS8hFrGsDEm5+RHxBcL26SBXHggP4+VWv1OE4ksdOQFCn6k22+lDX1Sw4P8FRJEXLP5/oXur7Zq/nJgaygOYq9HAgdQMT9ui1dXbY/79qZT/wNZoEnG1OwxQwsbueQR/mmEe1ft/p04fWNgWWdEGhNVDrpqhiYczJzmG28GGhvKD22LV8XV+14E5c4Jrjz+K2GdRuu6aGrJ7DmWXvNO4OhLhcSx0erhN+fN/nayFVElCK0uGYPR8mvE8ZgtSpkjQtB1Ug2Fi/nbRE254vNwJZjS2vo6OAV7OLVkWTsxXWOMfDruwY10k6uaIXPlPNTVfaWz+g16vhU51f4YrVDG10VNLZJ/mU0eKKic+uVoWPsohmGyST0a8pu1Ak46Fcv7uPTU4sZoyx2opVBUnrRnU5LedArFRXtFWP8tYLcINmw4HqnDKGjCpYT3USNGm57Q0aJTK0AwleNh5A30K/aQTEpPsc0lyjn2EGMFk0YgcxQKODJufKbt+Tjspcun+fe6i8iWLgIQ5RD45Z3DVs4bAR68Pea+GB8LEufD13ss7Q75T7vNukPa79yJc+ALreZY94iQOPCt6TgRIjL8vsb3g16RNlmUAO/qC6Tm0kH7KgdvpoSq32VrlCW0Z49K5DMI7yqDeoZvC0QeV/Bne8fBYY52NF5AYWGU2VcFa8ycSESEHnReeDCbyvfOkEgPTGByXUGhrk+0LQi/cqKhlGL6430cKanY3hqFZqdV8cxOpmeNwqOc0kJSpyiBvd20ZW1FT70HdqoYixgNP8WdKh5hN6dkioYMtMQEoHQlDz4+OIMN42fMPAULWksgchx2Z60UOpcKlEMbVakEcnQqJVcE947DYogCq9ENgdTOZGjWvYymvRAl5FaLY5yHFMZ8CgnyQ2/ZOkxFMTK9OnWt3IHN2TiIR6EYZPoyMjtyIQPckFteAj4psUoVLIYjv3KIw7qp8hEm1+S2+8TElON6p41dmPfqmRrCeYK+SrFI25nY517s0khQEeQ4siYxakGqO0uPxMbXoWgJO4A6j1UQbeuzdyU1nJaT4TnjnNfD0y0JbJrTFMziWmFim8HBFYRN8PaJEyFodMttmQ1prCRKJyK8H8ftBYmYjLHnKuMIojnEjFnkTKRdEMFwY/dOkYBjPXu0RwmhIJKsFvqk4KGOVk0U8k6u+YhRw/YL/wvE5PrE+fc6uJ9za9gPx1BhX0RHvTiTNnpTjcrvRBlivbRFtQ1z99Efn5jvPiR3Hx3oCp3O/H8PA9otqtKnezJNi5SqeyY2h3qpm0FqEgzJ6+W6mlqqvGJXRoqfvWOMRqkBXarS4Suoj3DgXZcXgz/ZNPw+WOk/FI8POMZEWa5Jt+Y0qO/Bjuz0r80eWucuKz985UnYjQvu6MOkwDe//6L5rUM/+KRb8goeeS/AUsMBdJDdrc0A/EE8ps8831irgKy18DiPuGE9ONhv4xog9xjfkTLhR+dv7MuUz3Clp44/TDAJLmVBIOEtBwZOIIhCT4HhUIi9XqcX+gQASwFG5u5JvlGASi0eHEm7KJDKNNdiK3+JiTotG47JhT4L/ITjMenUYDvfhfXvgPWrOO9zxdRVdZ1QAgIREsjrLjdMXcU3cruLVHhG4/NLPmounLpzSxlJw8djPeE/f2r4ut2vNLnx299Rrent6Qdol3PHH5o6bnbvNR3+8OMqy9sV1x0HVy53FjqQVuobYlfs+4jQXTlw8of1lLVGqCcgUSDcKr5aiazQwuLOe0AuPPyvI/fk6n/Qlrk5noQ6sf0K5ly/Yq6znB42y7M8LGLtZPy1Sm8GlbqGBzaJEIhYVOwV6f9DY9tCzBzk5QiHH8CRSAU+6qz1m2J9KeXx2urJSJ4LHHPLucFiwOPHgPyfwUW2rm8dBM099MB8fBjhKb36Hv6f9QNKYy6ogmUKhvnRwHTHh6ihrXIjoq+RQSCWHKhfvmH2Ob2KnUEBOF9vyU4zfnyLbOLZwQCeH9bWlhjQkLd6qxUphslRYWNyXOWCuNWTz8LhY6ZEpUDv1wBjVa9B4rRzMHCSlule0j7enbR+U/vB/ACXpbG+2VXz4/voavsReEbPZozErx1ka7i9saERlWT8/q8+i62tVaC1JYjX1KmBMt1TCqsSUhcY4a62xIiFG5bUlCxt+s4kYzS2Xn7hybHGjxWqo34xqAmitSI9IbVyeTSrlWQX7pF3BmrTJqIGiyo4OdARNdABZurlZogmgGmP8yGeQF1LB5dViQlclVpWroNz67EhJrEG1gSaJGfHUOTTaUOKBPPTvedzvW5EyagzqYXXQZjTQUsPpDIFxI9YEuKdovfxkUi/TyK5WmSkL8UTIuYIuZAHyVmONSs3dUbpX7jZ9IH34NfbqwAci7TB4TJPaIV6S0PEqbZBUZoWioiN4ScFTYjRMmbCwWISAifqPBnRP7XLDB3eIVJmz6usz9DwwiXw1c+rUSgfi/Cq7cEUZfXnd3zNarrF0diPECGNW+KveoS+kn32iAutoCr3g2brzUwuYx0qmLh3FmCyaJHMWvs5hBb4NvSScLE4U5VaXZpN3jYcJWiHrZGkJ45YtVwiCPW8Nc6s+psv8XLgnvsSgOwiGaHktL74RmDKQw/qWyXyPme05tTD7g0+R9wOavI+6fnBlFaosFkTjcYCrNISECqKwIsvf/wKn+Cc7XvhOBoxVjE4+fOlNLvdlIQdz235lfMtkfscYcT+MbwE29dbcj4emJ1NIkbQN3KGZvFoF7DWYJG2AFel9RCnYrOKSHA4np6R4Cvsu/UJB0QCdPlBUcCGHsKqlMquWIKxamdSmBl/Tij/qoAuezVChuiJffoPL+VjE9qRDdXBBBJZn+ftvFb7C/J7B+I45RjGY/3H8g6GCA0BiQubxzM8VCGZBD03Gh2DWTs4AWu/ufs2vN5ZPKHpurTf/Jl4VP1dk0+ck2++qC4MXBKaIW68tdxtkNuHtzYl1pJVIyuEIhsrDMcWd+cV3s3ZmPbeCUixMBgIlu6unPQ1MHir9/Ur+1ZP5+Sev0HyYen8E8J74mgV1yx4wx0zrahjcK+T2I7+7R9wHAendfmcOqG0cUqDr8pGwLHxvJAu2PdwJmOibrNeSk8u0IOwz3LdFAmw8IkAAA2FRZK9yIhtEV6vfsa3j7wkE+buj13eI920b+X0+L7/ftkFIgNZqQkRYN2SW11ewWzd+T3xjXVdjBQO1OI4WwLwMzuE0ODChWfulFK3cRktGjXk2quDOYMKX2gnNATjtsIFB5i55VipCq9pWCXRenalg9ZyM0UnJw5XonTXurZ35w5OqIlQVXnPoKtwxqK5e1o2aaWYUnK3+vaUbbLMsH1ptDjZeZXB56h8TaX5lwt73cIj3kKmvx4HnEoSU77QB4suxH2pOrmDUK3XH9AsW6o/V1emPLliQPNbFd+lbF6iP1jlFbT4DRFtluRZXYu/sODLDSCHT42josbjiephckLsks6y8MK4OKzYnGrpQV2gjmmpAN4fD6BZ42YiFuInM4utbmnN9hYa47ykdrsK41yB3CAUupULg4WcTIExEI0K5VykuM11hW+V3wtJi/iYhq5ZV7Lk9d93fUu9Hk1tWWghvIZ9LUmyB2Mbk60Vsrl6PpiyypV+8yoHtBlwVYxkoRhIlKjyb1nnBx0+jIViW1BKyZAhC0fMlcRpBkwUvra+iOAqwMOotZfbfO5ctkWnwnuMw3+P3N9r1qDnuDsko+r217E88PL44yWV+Huq3Z3i9Em08WPmPzES/vI62bPZWhup7FvNdwe56iRQqbKW/nHnxFT1PqtgH9NmDHRkenxD0ptk64eoquNNmo1VdnZgt37WqOlBVVWrfD/lk4hCKyl32yiBpUK565L/3aKMCNjo0asoJl2z9Zmvno0gIFqamANRV4YhjVS4QWOmIViQsmC5AdQZOcs1mbhJWcSuBE6ZZyaqVKpibxCKYpU1AUFJLQJViaolaSWih5HuYYWbUCTq5BX9fbpytVM9QNuxAsx9lT3krVwmCK9c8q9Ee1Hc/XLmfPKghfNoZXYgB6ZoBBm4xLqoZDPR8CNxGR6S+CxWdKSk+UVR4orjkDKh++yf0J6rjl9HLCOIuSmDssGN4avLjjMukYcws4Jn5PB5l4Qk0zeNTo8U3L93u5dVR1HLXU+LpUnGdWMSPc+l0yxUTNc1s+lDaO7dX9+XyTLINMKeYKll7bs/5I+gm3CG1TOLFiEnf7/JxuYTY31BRrwlxm9atEAWVasKqVkg3fkVMrMiuqVVJJK6EpHbRLGwWmJvuXhAznuHcrPkxlyTKM9t17r9UBMVg4HGHAjdbsarCrmEa2SrqX3e2xRsRbpqgOKU42XV+7wI7WpD9ct4JF+Y6hkgDIQmCBMTSEPElZragqMWGHRvBRvqwSUEUaNji+0tMeSNuwv3wlsKv8NUi9+itPbmFPCj7cChbSyHXfBu5/e8dpFfBnPHIQtuBBo9nmtcWsOo83rb8xtf2XKZsTONs9ACNLcgGZP3I7WsBn6c0T3SQFmutfSR49cvsAcePILeRW4j8tvyf03cgO0AHD6lHVMlepBdUfJPjGHlv/q8T815PQvTHZfRSt/Ldkoz8N9yw/K0xoGf2PkrfRy3YRZH9FBiV7kk2g9ZFo91RYbbXrGANDePHR9NEI2OiO/BfqPlhyPnzUM8koYHLsoglLHM0hYFqlohZltJ7XLVYrOZyHKc32mFO7IFwsLuCWWu+zT33rzx/BOlBPvj93Cz/GMwSD73gR7KVtp7czf/IH/cDQPSD3pRjBgA2d0cgU92xuLx9MfhI/TlF6R9Llywc5W9bZBwt/6jnSMB+ldhS0svC6buEwtV0nLXGXALelufMnTs1oJxcXc7Uul1vFyabw2Rx2MCP5TNnKMdngCw4e35vfu6vJ1RMzBhNh6V/Y3hP+lH5YsZlwPt9ES3ju5yC1IoCw7NHxzyXx1xW3dHasjt7sB70s9tNjVFwJUAAErziD/6iVlMPPvlz/n3yl5Q++RB7HmqHKTe0wCO6iKKxQ8PHjMUKxiINgp+D8beyL+MzILUD1KhyTHhD1UNHL9V4RbW+rVYG7zIBu5mAS0zAZE0dM4jG3fO0+RwUZ3AH5/lRzkvjDB0uwy5yJGojzxlYHRs8oQHoxRe48rJjWKrIi3Wbrf2IN0EfGHw9YF/GRw1rKg6MxrbkN2P8iwEpscFTGjDwTWj801jSw+MBmtg82YSWFwODxAYPb6jBB6EWvxFzXgx8wfz50StZNCxLxklru7TXSkezdE6U13X/RjPgEgBnI78+mm/NL/xOv/f4g/5Y60+wGTLA6/0b5uhU/MFov0YMSHBVngYeO/aarOH3nOgNzJQU64c/cZV3dT2CVTUGu0ntMZLWDFmU2flNBIc7YDoS9zwE90yR1ieSJ6zpe2ogbk73vAd/uxy6v4q1WLmj04t8eMTgdzgccf8/jh8BGPX10M2VzsbR3+ELW07g8X9pud03j3PHUX4FgGFAAHrmqf/mdEbYMHk78rt9Ju337RMGMhxti5Fkw+1Bv+R5cVN+r++Q4sYoZt9woQPZ3eBOdLW+GWFDjVJoqjelDSOtFvpr6hSbwbZsu7iP3dzx3BupTuqlgg5lOMQhMxT4ABfX4G02gDS3nwHJGR6Qkx9iu/0Wl6TpCiqo+XtY08f/lvfJ3f12SHPWDVhg1VsnJO+Tu3FUpcZX9iQB9pCxblmRdj9QKOPWUGOsxqayBcR2hYC28MDmhux39axoRsthgJeyFA/I3JaxmvRDfcrhs/AK9CsVisgtZNpYxoP3wJ5m/LZ/a2PlYoi69g8sC3UvhTC5Uo/e2jKrdD7y7PPfmGwqGK7laQGSZOfU3Z4pAchZsDnTMpXQPOX8bmc3PofqZ0HuudJD7J3dzHUDXeRId0B6dQ5bIVU3rHj7wI8srdaCrp15i/7PYXy1f5EQQFDQMcUA6AQA5OlYOWXIV6bWAkvtd9yDMKW55Dz5K2l87/ZNS1vbti53awQNtWXYvAuuZrP31X7e8m3YmfVSZ6bjtvjP4mfhvzA/mc+an1kEhKOEywk3ED5FqCA0E1qdM87Djm3FEYUEiQeIU8QriJvW+zYGjZCcpMWkA7YTtgu267b7dqo4ijyO3ECOkOeSWxNPJV5KvJX4237H/tiBk1SpF+UblCrKZMp0ynxKh3/ef8p/yX/LjzleOF3Ws4t/4Chz4pAQoSjFKCmSJ7vJydInj8kbEhRctEZrb21a622zrdIaMGMSulDGQ3gS7+L/OIMlbCKEBLLAQUFAE1GlatrVpB5t0gE9q7iNmcpKzNpD9rS9Yu/aJ3bK5s1jXvNa3ii3+7GbPNN38F4/6QuecCEsLGV1lpylZ9lZLlZmClOdcF7P+zkdT7zJhS/EBnthy9hWdho7p4GG+mf5c3D+b9VJL9xrro2bxh33n77vVU7QTAqoIcxMvuBdTrNOEmKjPAnPyZu2zr0wzxIrrjZd8C/42RbZ5DTn2eaDfugJz7mi0XvDQLeNBHxqAeHqXw/29rjoT/N/Oah61wO/+GsNmw3HaQ34tABynYPFkf3CQBdMa36f6jDkfZ4qouJul8xL5GL/HvuK2GvEdvxVqGN+Jo1ogoTp8x2y+mHpDnQw6mjgcn7izVV/QUkHz7wr43f/GbZfApuunAskkb+E9hjS4akqUZSYNk7LJVsnPfr+Fe1Of2Hh6Xe73NfFSTDW9vSlWTOPw+HzGDMr30jFb8Bl0fUKUwh/nEAIvPk2u86SdONUb0Kj0y27LyZ7B/Lr4LVAMqxEZ/+Y0qpYQLWn7f4/Hzyz7OUnoPk/BlSzp3cPF3mNUuqMEiBnIq2o4r0sWO11MUQimmSN1hClbz0hE55zaU+CTKVQwLpB9KS2m1ET03lw3/Pau7olkFNIUwwRhLnVvkJbZ7Rb8F22f2XZi4+nX/x4RS8X9Ftzb1rTW5qDCMU2Jbzjuw0a218y9C3lwP8MkrxNhDRp8rG32GGHHXYi5d5lvRYGbHnwygbssGuIQMvoT7T7y8vHUE5zeDQa/xnXwhxiBDyXJDsmsekSUomoVa/M/A8WoCIbDeU0RdKNotkufNl64tKzWXbEV4d7ms16EnwmI26PF/mfXiBJPM2Ac3AHQHrqhlR58W70c5CytJlfJD/hfOZy04hUnzE6961lrZb13SCkZxv/EIhBLvYdwGX9OeD6km1Pa98OFtbU3Sd2/+8y5MrTNC5ZaEqyPzRXCQ1UfEqlpRk5XWUpaaNX8a5fnUFFzR7BMx2/Jp2Ghj2M34/S7p2MKNGN/FQMJ6mW+S21JTlKkqCjN8MLneZwAwSt7hh7vJMmz5uCz7U2kQE7npUEHbfDVWNQBUrkCL9XcXk4dPKBe/jGYA0AsSPrAlMtiDL47BM4TYgBHJPE3UKZoZWIVSBOlP4E+R1j41prHfhpRCzI37cjJ53dn47t8RUeiJHAIlVR8JOVr12iX+l9/5/rK25vjCwz8KFVPQmQ4u2fzQCcgRAjJGBBgBAZajUpIb3dcPC0rq5YK2pNw2y3F8eyVc9lRVkEpF4mBgAVAZLgnTEC534/78wRtealSUMOBBBt+pd9LvxUF5Jb2yLHNZoDiFSA/cMZuIteakeqBVJrbJDt+Ug6OkcSOwPdUOdPouRcfX3AeTKn1ZIsfuEoEdSniSQpIXqQj51yaYHT6wOXTF6XuPLslUPJPeuWZ3D7Dc3C1PdPxE68+sYUdGvDcrhUA9u/rtIz1mNT2UEP5Vsl+IexThNHWypTiXiBwwbffPJjYJeBEJVxNXJ/aS8bVyQYP57xMmc3FLAkwo81KkVQpK2v3r+ZoOreTPiXlwCNx/7T1hToUb1dhGkZMhr10afrg7fCp6EJyJouUPc2KdYCj6lNiJYDQZSPnKiP8qBemh6JVKbHfnd+WBe99/+evRDtFX0R31OT5gtzU7bsoEaPrQv+Xc4J4nSFMlAM3gytfgkIWbc1TeN4LgHHfv4MAsCqSl7iSx9z9xyNyTOptt3cYCd/M1o9stwtGq/2XziaFlJSpWDI71+NGC0roFpRRxxpNDwFPILbJnA23Y9lNdSFR8U9j29FYkWWU60Co68mMfcNdrRZ6ddhaoOCi2+7O6IFXCfO7Qkl9qyJ+biP+Mhykd1GjcvkEaJvaVycocryb+iIRsIAL6wTTYwGbX4De+1sq9b+XGgaMK2C6eBaiwa540+Fbk6S9SWOSwyhZP/9pD8afqqp+PdaXw5xh0B+6AyDLrfVP18Mg7GHN+zq44NsyMxfnQOWqz/i7r6r5GzjRkDvVhyyTu67vbFjSPQZxSJLw2CnTBz+NKxjuM1dQiZ6YWPkZJv9HyBbmiygWH7CEIl3ii5tGE7o9Lpf+UNzM1RVICKa35800FYnwUSQFsgfrDMan+ywl/Vl0PdFT9Pud8/DpvNHHeWEClBQ3okAdAJiCFhrMmPrJBtOy3QDbwbkBlNfpWoEJAbMbLxJsYo+zFZRdanVLVCDgtlhDjwXgbwNQXCngouWur1koTTeAo6+Fk5/ltGiIHV0jL1RId0r5XBEMVTp/qsPmK4iSMhA1NG/Evk90BupmvJPELgAY3Y4CwirEQi/LzjlK1GqpS5gsLRQArnr2SnVEE9FW9S5HeZWfwswnfV/7os5rs64ORKuLkxixaQSgo38rnyh6+IHpYqUtXBNlkeibSOZhmOyhlpRSKcnTalCJU3FsAku3CrjKEanzMoVLYnSxcLrL20tITxTdU3M/GOrKd6mtsKQDeIyHgvALYWJcZe6jn64EAU6AoQrCuLFi/BlQTkfxMvlsXSIjMIYC0uYZrawDQ/FmfRDkQTZoYrcwusFTYVaHwmM8wvbjvnGUejgPvb7jyrgLhbzYXRiGCNhDsfvZ90IfPy1TUxUPxPz7eUf+KsQlg1/2qC8FjzxO3Y0H6hwLpw91AdzGiFxtLF4IR4v0y4C54hY1Tglm50shcipYiEGYPuHUwtoTHX9CjK3VofhBM5hSpa/axgTIWxLK6kqv7ag3G1LTrLZkpLp23P0BYI2KS/CSFtBe0CobYDI1r2XlX4uO0qFvKhYArQKo37VU1VIVhA2j/kypDy/YlrHAZotA6S38CC9sPRRaD4uAtWcGcdRmSpjDLoPzQ4gHOXb6CgiSiTdSwSZXVvcfmPS36tb+YGnwQvJfiEoqfpgA4cZ1AOfWYujA5JrSdTQUXGZBZFDi/lPRu/NfYhFn6BAOcsjmzPGzKFqrnbX8Wzmox8/XPaun165jimOGRfQojxqxzA0RYy8nBkvWthT37wtBnPrVOxjw3W4bfoFVUxuLOLtQGc851aueD5cqnd6WomTWaIspzpgSlcuped0djw7dpNlZjvrv3LkTulwUHmUvG62Na324V81atcSVevFXq+e1EAiE2waNPzQL3EKCHtnQLo93aXyKnJXIO3XvdCVY5vbbPX1FlzNd16j5RJ+tfWDLcoiL5gIU5l1Ar0nhX4DgjJW+qG8b6L2CkJ/E0guqMsl1CRxE2iqnAxUm5jkC5llMFAIMIugl2+Hh6oaGlXuvHn3x5nlALzUrY6muDGjAUmppB10SvxD2S2ZHijcW4XAPHm3aLyJnFfJJa8JPWAJzZg+o8YCClYz0tXa/Q319XXQlBlJhkPoldFzEd4S2WQVzPGY7t/mhnT40twn6DZXMutCc80FLFeTX/4powLpmamYxbJRjep+e+33GPJYGQrTXZoF5LL304sfPP5ksq/T5FAR8Bljcs0v1C/HA1UulIrLWCnXGIWnJzjEpjjya+crta/IgEIaRnyKqcQe/WcdU4iaClHB1jOoQtP5Jino+v0AQGf9/SA1l9OVsCqKriuM1jFw9mgs7P+JviTSQiJLPXdToNJtBcFIJfBem03dHJmGBc426SAxERSrcyQ2YWN79YFR/RewgUSU/o74cejFP2e1POgcvwaYZy0wxoLbMHLlyRnEiLgJcAL+ZGnh+t3qmsri0sLC4qLsQFZ29iFTCTPPUozOqtywIjV0oyBhZUillkq+GBe4btuUNZID2xJlpVUFo7yOeLN5vbWHNdNWHnJeQz8lrK4GQsT5GSf97JmEOo7riPF/ftdYf/xQs+F0+9Xi40s+QKJ6D4LOStvK+w7aODWhlk1Q9dLpEBFx9HyzQiPzotRe4/Vx0cgrDeN90RW6YhVUYyDm8V4dcCSZ9qQHC699tzKY5tHn2NzlIdLeAm03ZJYrUZq5W0dQw388OFQihBwBgvLOgfZPn1zPdese256Nm5Jp9VgnjtVVfUljQ2NQD0pWOyOHdp3Oc0Fle7Y7RbkSej+ZGZd7ZsaJrDG1ob6qqmEhsR1bh53T/c8ulmZ8rlwj7yQczyUvI11p4lLVqKk1KwVnhBAQciLhVVqW1VnQWAQYphaJOCS3HXvVtuuTPPCgje1gSBqpShlXxXBLK/jX4T3DN/1CLpdmkSThxMRnbY1nP5cuhYvvQl1Jo2hZqPNsg0xxMCmp1hpocuw2zIyJlRQgYnZssNk9bs5HLzP7FZZJ7ZSrtQ2p9dT6GZbERXtSJJZIzk127NBQgyYUELxdZPB8kxs3LVysUX5vhsMRj0eiIIPd7qLjO4oWtVV6BohFpn+5XlkRXNom4rD5XLrZqmyEkq+L/oeuVmUIF3mrcWPH+cGWq9PqFC01GZRfjjcYPI3PNBuMYk+mFFKZNZtNfrru3n6kv7FThMea0SQR9LbcrTTGEv1WzZfHUMsFN6f8u+oJ0YM1IZ6xvL4N06dFsBduqWqiz7ATSxhbGENosMC6af9f46+mnh9NAr+1nKzsA+Nquw0PeWDWzE/7mI13TYe2FbZbJ/3doBMyqEWRCMBLj4wBcpqMN3kvAr7OuE/aKjSp5nugkDQ6ueUBs31cMMeXmoAxGv9N7/93JvTSxbu6F2ZZ1mcGItMi9nmPr6K2dbLGmobYuH6ymoMjdNb/IudMACGI4G0A15zRmc41MG01asn7DazfwcpDsevo+6Uyb/BMUflAUCG1kYUe8ILKZTKD8e4CooKixWIVMG3Ul6hmknBBq3LSJZ69PT8C8CNAZJWJo5lFVcGwUQgtSgUIYzi/rQgRpU5oY6pXDba7DMy4/Zy3fSTQnhL4qZ85xoRAgjBCmsSrSJvpwFnSmNFK9uveDMVn9xxtnpC5W2+GdjCCYGm8eKcbUBY541lex1VvjmgKPXUDFVZzjWltWvu5SDTtxg5Kk2siM58r+ogqKb8cw3Zas2A9f7Ccr830EhCx6Ljfm1dTy6I0Kmjgg4+hfXN+GympcEcOh/vWvXstlY2NZqE6F6Y1IuS2Y98pSJah988yijiUGOXTJ666JY2IzuErO/JV1saXWVKhJKcm2rapEYOU2SOxt9dNqDuzyCcw6c1zRBPqi1xw9ps788brzzw1z7ioPF1Zo6gKrcZbKGaTPrQfWbpKd5GNr8UVpfccopytB+F7jfPcdLCwTWxmo4XfZHIG42+Ye7SObZ4T1X0iX252Rq7DqIZYyoJYa0fZ8c7kYCOyKawbk7A3FiRg2rXzR+kOkSphCfeyEsK2qdAK07x4q5S0cJxK+0zt9mVMnlRYkKTXqpTQSGNNRSt/alZIU1xOyJ4TB0pmbdXCcikcpVxqBPw68CJV+kqLEnWhmSBGYPzuhVqaHF7AEmFZ1RaOH0UD//a5Db/8wV4R74V9EYhnEXTlXBhsBoK8DW0tHJkuE7FOshjiyBT4H/4Wd1Eild7JFeiOKVNo1WqRSMoefvmKzoHxuZLldxwtLla8cimm4ikjUgFamSUOwcXcnqKxpIcfPrQpAexrq28mURgTbVhuj5FuBUMT4tXCK2d37qQ43e2Vg8QJuWviXGgmuuSE/LZr3gJKNjnKE3mJNMEqiEId4TvuUq/yTsZQxqXuddud3jWPn8rUjYRsLJXArGdO/TC5SqJWgDIzkVZAvoK7LfUcgjGxqJlga1/IdfLjhtY3tTk6lZziHyCadpMyIBdkx55bGUSQAS73lln9XE75cw7s/bDzof1C4UaOKpC0jI21PNbSWOkpVgCufw8YaXja49SMqRGZLJFPOWSJHg/8DInYn1PwMXuKONlUAF3k9mMEBSQodl1QNDax919v0grT945/L6BFRwD3pLZP1MfKpbUxigaGbQR6XeQ/HEQMH8RCqlCRiI4eL5omtvBehTYhoLckOweahi22sQE2Ed/jdSeteJnS6YBhW/kahcZsoZgTIuajJl9mZQfacUYs4WVbjGIATa8kA6BRNJ2oGfQoHw+VxRlN2VjP1SGybFqy8KgfHRm5Ck3UsKInXdYhQQ+KmGrTAWLtRezEBJcdqpDcKOWRHqVpht4BT5KKyxPhryni9xUalsfdlCRINW6cwzWTn23ll7siuYjMHZEDGTvyhqA3N0TXboHbN1Ao7PAaVYy8XIyouJeecMUdF15lrESXuQSlWQGtiU2FEIMha0cpu6QSQxIUCUXOl5aqEkv/6Otm4wrlTYJHsi66BVTmx3tg8H+5WQKviXTdSDY7UFyCRaUSsGKHoEheLabUOgGjOwcY1lptWapS9RONJ6JBZBsRgUYRgRABWzcJSS5wtkzFNsNAeHuD4LvxwP/KOGcXHBaZP/kC7IOR214hSmlqbjzdy7Ajz/E2hU8rDEm+8T2mZjdB2uslRkymWC2KQL/qHr5kSMZGpbWwUMqyXem9Cq4XTmbjm+QO2cSXIVDlOeshno3wOHQ+hzJsy+u4a4ij9AkxNTI5ynpVVgyfxh2hBoatiFZNFCWqZJqSE170bm+1VSAPGfUEtF4LOkMnozgFqRuqjguf/f0r7RMBFSiXFhnPDijrA7mnMgZCBYZBepT3z9OL6IM7GJDl0pOFz03Za/U1inxQYVXOW1TF0zC72KmM4o2YN4D7o7jYCn6L8SA3ngfJpTJX1V6pSg1OFyXoUIwoRx2ByFYC0GKj7505u5l/FeQ3Z9+DYEtXyQzOKnGpEc2gy+WH6IlU2noq5rhVPLLXpsJka5459SMPomMw4vnoLU2cDruXtxOWRk7eQ8FQkL8d+p6PXYtN0f2G/FUNoGK4WDgAyGCHYsTtqWeNqTh8u5AukQdMa7652jdgyt3tuQ+sZW67iBwU20p5+aGHmxRyg9pAWV95R+PrrNA6fYECAVJUIAEWFGPAZ+kmIpV+EPO8BE//X0wwLu5LGqOUhHg4yltVgWloDThVng0F7ZT6ehhXVlBoZqqh7astcUxLnIGWSAYjZpFbEeE5v5gDLNZ+pZJHLLJRYaglmfHcERcbT8an9Rn3e/EXW3PvY8bcVt5OQLlE/QQwLTfc6OSKi6EN0YSKlILpLrgOHINj88tcm7JkBiySsUhtrihYfrerstqoJRY1wgSirr2kLxYyzA0twGLh+x/TuQsX2Ww8bHtMwITchCQdvW4/zPzficMyoIegj73F0W8lxgHRdpsf3JR81Q3L7KgTRDkk1qwKQ409jWIYGUfbZSZUDYF8+QKQTsGl3eChkZ+zUYAzKKmyphPXXBpb/Wb+RllPuCNdYinHUMEvVonAcwFZkIhIuQ3+ccj3Oi+ES0B5gXFlrQOxIBzXYcixCL07nrNSE5k5LRMdkli1T5Ybk6FgsPSNe5dnwDkYPyIYBAdsrAyOiEhZOg8IyKMQjN6LI5RaT22QPVepWOywyqBGr/bP7p1zWdqBP4/yNs654KpNOvZ9y3DarfLQvpY7FpwLrvna8AtyDUhviWw/KQNeAD875c1VKeDlDZjc38r7HMTdYrN3TV+DLHgB/AeqWRE5uQuTyS9B69LRoSaw+5Teb4C/nHhvySLYIw97YeR7aYK9ATB8bhtU22NFx4ydq7KgWvpXzx2c3e0wrtp7AYhukXvwk4y0ZZwXnjOVpJZkwHNgV7S79nEPdRPmD6P8T17o0PWQsGcx6kXiiOdFdWf4lbKLyv3JJiB4FZh5NwuadhxDFhxJgEATVp7WHXCGQgEmIYIhR+88rRjhmMR0FTfPuDteIftQOZ/SbRPxeEkKPimse1b78TYBj0gZi+VyMV5HE93sNBze3vIfGDdnIgkh5NQYpJWlezf3uFEJsiY2mxoOruUBc3RWVo4PZX6vwsp9Ev9wN0gHwFCrjUVxvkpQu7OxLCUxqNIypUkCkzTRsHqpd2m3HxHZBhElZWowxrgyKzRcA45Bkun0bakGCoixNXgzlTVXoKsXC+BhOTQLYYRgOtpjuPWv76TUIs1qHl0aJJrPeE9uWEnW/YljsLTfgK/XtZ6DIOngdAhw5D5IXQfIVldZXGmRFzp1bCBE3BeptMC+GeQvxcBq4eLvAqtnt7Y1NPjJx1RP+s+sOilc3faGEfS5H/w7JRVqOc3jaXEgHFk9vckCBn7wzX4FdT6+tGle7N19NBLP4K/9tp4ku1A5TC1Gh5EAXfbuKJeE2kjnSElWchGOEmSuST80Ql5MvZz1JHqjKo1UJmD2+F+8lND7WRIV7EyoupAuYC+laVeBZE6WEj5eC8r20jnqEHV5v4PetbO4qISXSRaW8RLJsPSjF80ydLVK079ZtcrZvrRzGaF7RXWJlmY9nqV7PMOTGc8pvI3XsmRDlxAPSBgNcARus3lGGxA9bHmYEjC0suNy3DYgOFYHrgse//714hwD0F5000piAVVASh8DCx5/4kc3RASsdilfYEH7gpTCf22jpMYrKR0QE6IlYHBYVQSNkmxqRk+7Ms3zEFnT+Dj0mqyZ9nvOKDR4yEOYch8jSFasa3Vdk0ZaisiSBKalG5IoMBTdGEGsaWhNtdmUBYFj7zmSbCIqKaGa0/WDcZSqOgcCHE61GXLXo1ITDQuhhcpuh0Qmdz7sABnd+Hn2eWEkOGeu4PsgHb2R5Odn4ATLWrhKk0kZrdxj4DNjKUyEiCNiKcclfwPAX4l52EVaGAa6zcrkojYcktDWnC8C6WeuLV4fZV2fesz70FgbE7tLhnnTdOpbcyZGoif59A9unmaT0ZXG1oxS7xkZfW0Wpt84Mldx8565UGM7dm/FGMDvkQ5XOx/ux7Yu/H8X4WIdFx6huEEBcNtsDUc/vZDz/7809Dn6HCYKp1YZ1Tj5vSLp0ObT1ES0WCyREZI8w7XIV7fktAbZULWxV/Fxw7bF7e2DUrgPxyOQoPgMadWVFUnigUwknSnxvMqhSfk1mYW/rjFEOlQ6qVzGIXSgIRdK8uPb8gYZuhlRU2aorv5le0Rrctc0YajQKKOONaD+LhzyPlenNcsdQaE9e+R5KbWy9tW/THablLMikcgEX4qcRwFD9eKhqoVQGEJ+vN6kEvoiVkSBOsXrPfizHE6sZV1d3am01OsFAYsGtrGopflBxd2ezyq7+BGdF2KfSeIX/Mb607QPjs6rjHdIjxxSndDhInRwwaD+KeigTdKA5HhdQWsEFlqcUut1dyq3n5pbbyTtb86c6uh7f8u1A1JAHfSB8nO9fwOgIUJ/8vKzYHxB+EsQM4S78jQB/vc4+Td7sUHXx18CKEvkVg5Lrx2U3XT/tR/9o8hGEKZYxE+mqDTdz4+P51NrNX7vTCY+yjGf3qzKIrm2uqk30KWl6cSDACAByGBBMUwrfdmQIAjN439HXBi/xksNgDLvz2vh+DXai25Bepp9NOv7WLL/Lkd7k17ITjtZf9XsG3fMDQF6/waU9APmJNkoPQAa6jGjvB087Kaem3ai0pGyBnt4O7OmpDg0utCfV/hcGUj0TymAbXzP13w9sW+9x294TD+XwfrIyWewdOkNZ0JIvGoaimXHMmuVMpNKfI5cFH2yfMPIYF5ySP1mMOgAyp4nkLCoIWrOy/tUOev3y58x48/mv1/I1PJsEGUStZotjqsvedvMmYB6ECACNRgiQYAS6ruJ+UDwSPhSnsdlsbuyAhifjwXq6wPIsNTo2NiPMxnRbzSy0zsKCKQ3VasZt2vgHg00A3qKdJslS/cgBa+3AAkmnO9NehcPGOcO6j8oYj69DIoseufLS9qde+ix82duuKxAmxE8c13b14xPh3nN6iR4cwqUzaEXFIzGIuXHOf2ebrVMLvQ8s2s4uojHXIeztUyXacmBLrpYF7xmXd1XDse4QVIqCzTtXit3+VyJLu9QX7srTpt0i3F0fLbDg35u5uILO3U3fTD0uYHznNWMv8wEoT3ZzmY3NFODtqG8A5bVGWKa4owQceb7CUDQ0fEdENtBY3jnmzmJ5Apgt4GXf1T+2kxjmBpNkbv7RAS1IUFVLYaCUKhAjdGSmKIrzAqGgun08v8eUhuhWSmFmqr8lUJ5QxUKUR6b2jfcjXXUXkgeWUSQpnZaPsZQSfYvFZ2ifBK55+rljqCWrUh1UrVYiIs2z7BHpUJlNOK24xRrG7318zJJGGkpkBVkEkE6lCm06us16uxTLjEh1u97DbE3GjsgHRpdohvb4HsfDfEp8m839Rs8lx32JufJUShXtcVJWqbwDP5eWabAwet15pCSGFYeZ5JZMPcy430EHyhQuv8eOH/uTHT/l/DmFwBf/FLWA/DDiZl225a3uis8HwE8FACBb+ZhOUeuBLOegXckX8KS1BeE24W6DJjvD6Z7CvcoO1uWzvsTNm+JMAEJi66jxw2hELRuIMaDFCc0pR9PoxsLFwmuPJn01AlMyzKYGAZ2ZtbVVQ8uRiFM/kI3cVSKqi8KheqfqOahoG4ib/zK6mHPMyYGVsvB6lNQCQx8UPRo5B1pJBMVmhS4xEcoRrbAvGxCzXcnixOHGSQaOa7AicAq2K2mp5UFMxUkuM40FwjCQe6IZCrICRYfz2sEWhN3qMkgga4KygtTroz+l2nJI09zXRcn8dcyqierRFYb82DdIhtbObA2cDNezkxlDNAFfmiAJKiBAITAY3enizriPSiFvExkzZt5ZhpLmlyVUvK8xbReeEU0zo3CNZrlhK3WPsXbDWJ5t3R7wDPszsDc4/PExHrZoxG+8dxPWw5BDdk8T7g4PXydiSrwxY6InQHEN7SUuzrgbAzkEWjKuTHRnsXcIbdwYdB/sPDWaoxkV78ppTAtrlAFVUhaYCP3ulRC7e3lkrl53XLkQ02HrSCyHMQeHHsvR1Q+rGLBOjj6NrSp7KUS6BJqQAXMTc1LoRm6Uu/ye7eXzV2JoN17LTLTukooXADin0jY+YTvZWAaHAVMfnd+Y3cYCBHZAVUq2JMjqhMAbxFIXx8EJMk2SOyLjBByw2br41mv4CSBW3IpY1KS/w4rGXkgbJiSTqcjZq7Ik8GTg+EMsyKelEeV3P4EQnGcfsCTcjrhgU6dhFM0uxUOCfksnKbRznCGnJXhLEUfhHMo9IXzhJrDBRy14QoqrnAlKlPCVcT4rJpyMPIaVGBLLV4zQbM8M00wVZNJfJo05D2nq1MHkykwwTFlXVncnGMuwyaQtbRrCOcqFjd4R0iUL1PnNTGIwR6RolAE4WPM8lpWuQiUYuWzzMBLqCKENba1hWuyxD4yYgYXK2tJnXWa1StrLlKUaI7NmJilsMXpGrSUq2KVeWi6GUS2UMHOwjY47evoNAHFAnKOqJK+wCsVmVLBs+CyecVEjmrUtWUUygXqKsqyoGRaTE58UuHmDLOQ4C3At6xgQKW5QZOw6ywTWUxyJmYVonP+FGFTEILmcw+bx6qedhjhSF5QfCW7D7MkgXb7g+NlE60wyUof0dIJ07vLoM4+BxxkZBLP7JDDjjgKC/5bQt3+enbHHNfgpI+tslqiB5Ikf7OozCmn9brPSOWSxu2+UbI1BWxye92v+VEOnxa57vGLYFE77RvQu50102xzQuAoRSGK8U2mPrxzlZpngYXm+8kia5R5qFyFSm+rUm2xVm2WqBEyWq0+W43xne9xv9WV/o2i/jeWkIYsviQlkJSEkpaMZCUXO07c0HjxEyRMlDhJ0uKSJU+RMlXqNLbrt9RQtOnSw8uYjNhiaSKzDIHrqfzsH29i4FGQHlPxWNZaJxONkF2N5+H1r/+st8FGm/zpLzvtQiSgTQynesO73vGeDuPc0WkHskzwuq5gmPztsUcoKMl9aqkJMmJBkcnZSsheYkkll5IjZ6m5fCDL+8657LwLepL2dVLkN+EgXOgXHYpaQdQytUh2bmclzh490OY4LUvL6wJpzZz75duK2mi2LMKX+naYW/H5htbJaM79dI3Ehs7gaM9eZ0QreiGBNudCwp5Fp+DkW+TLUHNemogEvl8qJ6WZSq8QKVR9oeqniBRd8vEogSYCRYdKoZlCIdBJh6pDodDM58rTxG5GeWnMcjdE7eMeHK7tJYUbuqEFPgEcenRii3T0wpyuQZncn720tLj6HI4H85qmHPYrkjTxQndbl6kNBq6THdjIh7jM/fVm3G9NIC+l1oZzQWTbyYJ5zErL0vqRHnCVsg8QpwmPbg/SNlHWUotv4ssVuggAAAA=") format("woff2");
+}
+
+:root{--ink:#0a101c;--panel:#0f1726;--raise:#18233700;--soft:#1a2539;--line:#2a3850;--text:#edf1f7;--dim:#a9b6c9;--ember:#ffb27a;--ember-ink:#2a1405;--blue:#a9c9ff;--ok:#9fdcb8;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{font:400 1rem/1.5 "Figtree","Nirmala UI","Noto Sans Sinhala",system-ui,sans-serif;color:var(--text);background:var(--ink);overflow:hidden}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:2px solid var(--ember);outline-offset:2px}
+h1,h2,h3,p{margin:0}
+h2{font-size:1.5rem;line-height:1.2;font-weight:600;text-wrap:balance}
+h3{font-size:1.06rem;font-weight:600;line-height:1.3}
+.app{display:grid;grid-template-columns:minmax(0,1fr) 25.5rem;height:100dvh}
+.sky{position:relative;overflow:hidden;min-width:0;min-height:0;background:#060a14}
+.sky canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+#stars{touch-action:none;cursor:grab}
+#stars:active{cursor:grabbing}
+#stars:focus-visible{outline-offset:-3px}
+.top{position:absolute;inset:0 0 auto 0;padding:1rem 1.1rem;display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;pointer-events:none}
+.top>*{pointer-events:auto}
+.brand{font-size:1.45rem;font-weight:650;letter-spacing:-.01em;line-height:1.1}
+.where{color:#d4deec;font-size:.95rem;text-shadow:0 1px 6px #000a}
+.tools{display:flex;gap:.4rem;flex-wrap:wrap;justify-content:flex-end}
+.chip{border:1px solid #ffffff2b;background:#0d1524c7;border-radius:.6rem;padding:.42rem .75rem;min-height:2.5rem;font-size:.94rem;color:#dbe4f0}
+.chip:hover{border-color:#ffffff66}
+.chip[aria-pressed=true]{background:#dfe8f6;color:#0d1524;border-color:#dfe8f6}
+.zoom{position:absolute;right:1.1rem;bottom:6.2rem;display:grid;gap:.4rem}
+.zoom .chip{width:2.75rem;height:2.75rem;padding:0;display:grid;place-items:center}
+.zoom svg{width:1.2rem;height:1.2rem}
+.time{position:absolute;left:1.1rem;right:1.1rem;bottom:1rem;display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;gap:.8rem;align-items:center;background:#0d1524d9;border:1px solid #ffffff1f;border-radius:.9rem;padding:.55rem .75rem}
+.time input[type=date]{background:transparent;border:1px solid #ffffff2b;border-radius:.6rem;padding:.35rem .5rem;min-height:2.5rem}
+.time output{font-weight:600;min-width:5rem;text-align:right;font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;accent-color:var(--ember);height:2.5rem;margin:0}
+.panel{background:var(--panel);display:flex;flex-direction:column;min-height:0;min-width:0;border-left:1px solid #000}
+.nav{display:grid;grid-template-columns:repeat(4,1fr);padding:.6rem .8rem 0;gap:.2rem;flex:none}
+.nav button{background:none;border:0;padding:.7rem .2rem;color:var(--dim);font-weight:500;border-radius:.6rem;min-height:2.75rem}
+.nav button:hover{color:var(--text)}
+.nav button[aria-current=page]{color:var(--text);background:var(--soft)}
+.view{overflow:auto;padding:1.4rem 1.4rem 2rem;flex:1;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.view:focus{outline:none}
+.stack>*+*{margin-top:1rem}
+.dim{color:var(--dim)}
+.small{font-size:.93rem}
+.btn{border:0;border-radius:.7rem;background:var(--ember);color:var(--ember-ink);font-weight:620;padding:.7rem 1.15rem;min-height:2.9rem}
+.btn:hover{background:#ffc496}
+.btn2{border:1px solid var(--line);background:transparent;border-radius:.7rem;padding:.65rem 1rem;min-height:2.9rem;font-weight:500}
+.btn2:hover{border-color:#62779b}
+.link{background:none;border:0;padding:.4rem 0;color:var(--blue);text-align:left;min-height:2.5rem}
+.link:hover{text-decoration:underline}
+.row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+.next{background:linear-gradient(150deg,#243551,#1a2539 60%);border-radius:1rem;padding:1.2rem}
+.next h2{margin:.15rem 0 .4rem}
+.bar{height:.4rem;border-radius:1rem;background:var(--soft);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--ember);border-radius:1rem;transition:width .5s cubic-bezier(.2,.8,.2,1)}
+.list{list-style:none;margin:0;padding:0}
+.list li{border-top:1px solid #ffffff12}
+.list li:first-child{border-top:0}
+.item{width:100%;display:grid;grid-template-columns:1.5rem minmax(0,1fr) auto;gap:.75rem;align-items:center;text-align:left;background:none;border:0;padding:.75rem .3rem;border-radius:.5rem;min-height:3rem}
+.item:hover{background:#ffffff0a}
+.item b{font-weight:550;display:block;line-height:1.3}
+.item small{color:var(--dim);font-size:.9rem}
+.item .r{color:var(--dim);font-size:.9rem;text-align:right;font-variant-numeric:tabular-nums}
+.dot{width:.8rem;height:.8rem;border-radius:50%;justify-self:center}
+.tick{width:1.25rem;height:1.25rem;border-radius:50%;border:1.5px solid #50627f;display:grid;place-items:center;justify-self:center}
+.tick.on{background:var(--ok);border-color:var(--ok);color:#0b2417}
+.tick svg{width:.8rem;height:.8rem}
+.now b{color:var(--ember)}
+fieldset{border:0;padding:0;margin:0}
+legend,.lab{font-weight:550;padding:0;margin-bottom:.5rem;display:block}
+.opts{display:flex;flex-wrap:wrap;gap:.45rem}
+.opts label{position:relative}
+.opts input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.opts span{display:block;border:1px solid var(--line);border-radius:.6rem;padding:.5rem .8rem;min-height:2.6rem;color:var(--dim)}
+.opts input:hover+span{border-color:#62779b}
+.opts input:checked+span{background:#dfe8f6;border-color:#dfe8f6;color:#0d1524;font-weight:550}
+.opts input:focus-visible+span{outline:2px solid var(--ember);outline-offset:2px}
+select,.search{background:var(--soft);border:1px solid var(--line);border-radius:.6rem;padding:.55rem .7rem;min-height:2.75rem;width:100%}
+.plates{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.plate{background:#0a1120;border:1px solid #ffffff14;border-radius:.9rem;padding:0 0 .7rem;text-align:left;overflow:hidden;min-width:0}
+.plate:hover{border-color:#62779b}
+.plate svg,.hero svg{display:block;width:100%;height:auto}
+.plate b{display:block;padding:0 .8rem;font-weight:570;line-height:1.25;overflow-wrap:anywhere}
+.plate small{display:block;padding:.1rem .8rem 0;color:var(--dim);font-size:.9rem}
+.hero{background:#0a1120;border-radius:1rem;overflow:hidden}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:.4rem 1.1rem;margin-bottom:0}
+.facts dt{color:var(--dim)}
+.facts dd{margin:0}
+.steps{display:flex;gap:.3rem}
+.steps i{flex:1;height:.28rem;border-radius:1rem;background:var(--line)}
+.steps i.on{background:var(--ember)}
+.ans{display:grid;gap:.5rem}
+.ans button{border:1px solid var(--line);background:var(--soft);border-radius:.7rem;padding:.75rem 1rem;text-align:left;min-height:3rem}
+.ans button:hover:not(:disabled){border-color:#62779b}
+.ans .good{background:#1c4632;border-color:var(--ok)}
+.ans .bad{background:#4a2523;border-color:#e79a8c}
+.say{padding:.8rem 1rem;border-radius:.7rem;background:var(--soft)}
+.say:empty{display:none}
+.nk{display:grid;grid-template-columns:6.5rem 1fr;padding:.45rem 0;border-top:1px solid #ffffff14}
+.nk b{font-weight:550}
+.moon{width:4.2rem;height:4.2rem;flex:none}
+details summary{cursor:pointer;min-height:2.5rem;padding:.4rem 0;color:var(--blue)}
+.red::after{content:"";position:fixed;inset:0;background:#ff2412;mix-blend-mode:multiply;pointer-events:none;z-index:9}
+.grip{display:none}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media (max-width:860px){
+ .app{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) var(--sheet,47dvh);transition:none}
+ .panel{border-left:0;border-radius:1.1rem 1.1rem 0 0;margin-top:-1rem;position:relative;z-index:2}
+ .grip{display:block;border:0;background:none;width:100%;height:2.75rem;flex:none;margin-bottom:-.7rem}
+ .grip::before{content:"";display:block;width:2.6rem;height:.28rem;border-radius:1rem;background:#566887;margin:-.6rem auto 0}
+ .nav{order:3;padding:.35rem .6rem calc(.35rem + env(safe-area-inset-bottom));border-top:1px solid #ffffff12}
+ .view{padding:.5rem 1.1rem 1.4rem}
+ .top{padding:.7rem .8rem;gap:.5rem}
+ .brand{font-size:1.2rem}
+ .where{font-size:.88rem;line-height:1.35}
+ .tools{flex-wrap:nowrap;gap:.3rem;flex:none}
+ .chip{padding:.35rem .55rem;font-size:.86rem;white-space:nowrap}
+ .time{left:.6rem;right:.6rem;bottom:1.5rem;padding:.25rem .5rem;gap:.5rem;grid-template-columns:auto auto minmax(0,1fr)}
+ .time output{display:none}
+ .time input[type=date]{width:7.6rem;font-size:.88rem;padding:.2rem .35rem}
+ .zoom{display:none}
+ h2{font-size:1.3rem}
+}
+@media (max-height:520px) and (min-width:600px){
+ .app{grid-template-columns:minmax(0,1fr) 20rem;grid-template-rows:none}
+ .panel{margin:0;border-radius:0}.grip,.zoom{display:none}.time{bottom:.5rem}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+</style>
+</head>
+<body>
+<div class="app" id="app">
+ <main class="sky" id="sky">
+  <canvas id="glow" aria-hidden="true"></canvas>
+  <canvas id="stars" tabindex="0" role="application" aria-label="Sky map. Drag or use the arrow keys to look around, plus and minus to zoom, Enter to select the object nearest the centre."></canvas>
+  <div class="top">
+   <div><h1 class="brand">LearnStar</h1><p class="where" id="where"></p></div>
+   <div class="tools">
+    <button class="chip" data-act="layer" data-k="lines" aria-pressed="true">Lines</button>
+    <button class="chip" data-act="layer" data-k="names" aria-pressed="true">Names</button>
+    <button class="chip" data-act="layer" data-k="red" aria-pressed="false">Red light</button>
+   </div>
+  </div>
+  <div class="zoom">
+   <button class="chip" data-act="zoom" data-k="0.75" aria-label="Zoom in"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 4v12M4 10h12"/></svg></button>
+   <button class="chip" data-act="zoom" data-k="1.33" aria-label="Zoom out"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 10h12"/></svg></button>
+  </div>
+  <div class="time">
+   <button class="chip" data-act="now">Now</button>
+   <label><span class="vh">Night of</span><input type="date" id="date"></label>
+   <label><span class="vh">Time of night, 6 pm to 6 am</span><input type="range" id="slide" min="0" max="720" step="5"></label>
+   <output id="clock" for="slide"></output>
+  </div>
+ </main>
+ <aside class="panel" aria-label="Lessons and details">
+  <button class="grip" data-act="grip" aria-label="Resize panel"></button>
+  <nav class="nav" aria-label="Sections">
+   <button data-act="tab" data-k="plan">Learn</button>
+   <button data-act="tab" data-k="tonight">Tonight</button>
+   <button data-act="tab" data-k="library">Stories</button>
+   <button data-act="tab" data-k="practice">Practice</button>
+  </nav>
+  <div class="view" id="view" tabindex="-1"></div>
+ </aside>
+</div>
+<div class="vh" aria-live="polite" id="live"></div>
+<script>
+'use strict';
+/* ---------- Sky data ----------
+   Stars: key RAhhmm.m±DDMM (J2000) magnitude colour-index [Name]. Lines: polylines between keys. */
+const CON = {
+Ori:{n:'Orion',m:'The Hunter',
+ s:'a 0555.2+0724 0.50 1.85 Betelgeuse;b 0514.5-0812 0.13 -0.03 Rigel;g 0525.1+0621 1.64 -0.22 Bellatrix;d 0532.0-0018 2.23 -0.22 Mintaka;e 0536.2-0112 1.70 -0.18 Alnilam;z 0540.8-0157 1.77 -0.21 Alnitak;k 0547.8-0940 2.06 -0.17 Saiph;l 0535.1+0956 3.33 -0.18 Meissa;i 0535.4-0555 2.77 -0.24 Hatysa;h 0524.5-0224 3.36 -0.17;p1 0454.9+1009 4.65 0.08;p2 0450.6+0854 4.36 0.01;p3 0449.8+0658 3.19 0.45 Tabit;p4 0451.2+0536 3.69 -0.17;p5 0454.2+0226 3.72 -0.18;p6 0458.5+0143 4.47 1.40;o2 0456.4+1331 4.07 1.15;m 0602.4+0939 4.12 0.16;x 0611.9+1413 4.48 -0.18;n 0607.6+1446 4.42 -0.17;c1 0554.4+2017 4.41 0.59;c2 0603.9+2008 4.63 0.28',
+ l:'l-a-z-k-b-d-g-l a-g z-e-d g-p3 o2-p1-p2-p3-p4-p5-p6 a-m-x-c2 m-n-c1',
+ t:'Orion was a giant and the best hunter of his age. He boasted that he could kill every animal on Earth, so the Earth goddess Gaia sent a scorpion to stop him. Both were placed in the sky, but on opposite sides: when Scorpius rises, Orion sets, and the two never meet.',
+ f:'Three stars in a short, straight row. No other part of the sky has a belt like it.'},
+CMa:{n:'Canis Major',m:'The Great Dog',
+ s:'a 0645.1-1643 -1.46 0.00 Sirius;b 0622.7-1757 1.98 -0.23 Mirzam;e 0658.6-2858 1.50 -0.21 Adhara;d 0708.4-2624 1.84 0.68 Wezen;h 0724.1-2918 2.45 -0.08 Aludra;z 0620.3-3004 3.02 -0.19 Furud;o2 0703.0-2350 3.03 -0.08;o1 0654.1-2411 3.87 1.73;g 0703.8-1538 4.11 -0.12 Muliphein;i 0656.1-1703 4.37 -0.07',
+ l:'b-a-o2-d-h d-e-z a-i-g',
+ t:'The larger of Orion\'s two hunting dogs, always running at his heels. In another Greek tale it is Laelaps, a hound so fast that nothing could escape it. Set to chase a fox that could never be caught, it ran on until Zeus turned both to stone and lifted the dog into the sky.',
+ f:'Find Sirius first. A triangle of bright stars to its south makes the hind legs and tail.'},
+CMi:{n:'Canis Minor',m:'The Little Dog',
+ s:'a 0739.3+0513 0.34 0.42 Procyon;b 0727.2+0817 2.90 -0.09 Gomeisa',l:'a-b',
+ t:'Orion\'s smaller dog. Some Greeks saw it as Maera, the loyal dog of the winemaker Icarius, who led his daughter to him after he was killed.',
+ f:'Just two stars, one bright and one modest, close together east of Orion.'},
+Tau:{n:'Taurus',m:'The Bull',
+ s:'a 0435.9+1631 0.85 1.54 Aldebaran;b 0526.3+2836 1.65 -0.13 Elnath;h 0347.5+2406 2.87 -0.09 Alcyone;z 0537.6+2109 3.00 -0.19 Tianguan;q2 0428.7+1552 3.40 0.18;g 0419.8+1538 3.65 0.99;d1 0422.9+1733 3.76 0.98;e 0428.6+1911 3.53 1.01 Ain;l 0400.7+1229 3.47 -0.12;x 0327.2+0944 3.74 -0.09;o 0324.8+0902 3.60 0.89;17 0344.9+2407 3.70 -0.11 Electra;19 0345.2+2428 4.30 -0.11 Taygeta;20 0345.8+2422 3.87 -0.07 Maia;23 0346.3+2357 4.18 -0.06 Merope;27 0349.2+2403 3.63 -0.09 Atlas',
+ l:'z-a-q2-g-d1-e-b g-l-x-o',
+ t:'Zeus turned himself into a gentle white bull to win the princess Europa. She climbed on his back, and he swam with her to Crete. Only the front half of the bull is drawn, as if the rest is under the sea.',
+ f:'Look for a small V of stars with orange Aldebaran at one tip. That V is the bull\'s face.'},
+Gem:{n:'Gemini',m:'The Twins',
+ s:'a 0734.6+3153 1.58 0.03 Castor;b 0745.3+2802 1.14 1.00 Pollux;g 0637.7+1624 1.93 0.00 Alhena;d 0720.1+2159 3.53 0.34 Wasat;e 0643.9+2508 2.98 1.40 Mebsuta;z 0704.1+2034 3.79 0.79 Mekbuda;h 0614.9+2230 3.28 1.60 Propus;m 0623.0+2231 2.88 1.64 Tejat;x 0645.3+1254 3.36 0.43 Alzirr;q 0652.8+3358 3.60 0.10;k 0744.4+2424 3.57 0.93;l 0718.1+1632 3.58 0.11;i 0725.7+2748 3.79 1.03;t 0711.1+3015 4.41 1.26;u 0735.9+2654 4.06 1.54;n 0629.0+2013 4.15 -0.13',
+ l:'a-t-e-m-h e-n b-u-d-z-g u-i-t-q u-k d-l-x a-b',
+ t:'Castor and Pollux were twin brothers, but only Pollux was immortal. When Castor died, Pollux asked to share his own immortality with him. Zeus agreed, and the brothers now stand side by side for ever.',
+ f:'Two bright stars close together are the heads. Two rows of fainter stars run from them towards Orion.'},
+Aur:{n:'Auriga',m:'The Charioteer',
+ s:'a 0516.7+4600 0.08 0.80 Capella;b 0559.5+4457 1.90 0.03 Menkalinan;q 0559.7+3713 2.62 -0.08 Mahasim;i 0457.0+3310 2.69 1.53 Hassaleh;e 0502.0+4349 3.03 0.54 Almaaz;h 0506.5+4114 3.17 -0.18 Haedus;z 0502.5+4105 3.75 1.22 Saclateni;d 0559.5+5417 3.72 1.00',
+ l:'a-b-q-Tau.b-i-h-e-a b-d-a',
+ t:'Erichthonius, a king of Athens, is said to have invented the four-horse chariot and won a place in the sky for it. He carries a goat and her kids: Capella means "little she-goat".',
+ f:'A large, lopsided pentagon of stars with brilliant Capella at one corner.'},
+Lep:{n:'Lepus',m:'The Hare',
+ s:'a 0532.7-1749 2.58 0.21 Arneb;b 0528.2-2046 2.84 0.82 Nihal;e 0505.5-2222 3.19 1.46;m 0512.9-1612 3.31 -0.11;g 0544.5-2227 3.60 0.47;d 0551.3-2053 3.81 0.99;z 0547.0-1449 3.55 0.10;h 0556.4-1410 3.71 0.33',
+ l:'e-m-a-z-h-d-g-b-a b-e',
+ t:'The hare crouches under Orion\'s feet, hiding from his dogs. People in Sri Lanka, India and China know another hare in the sky: the one marked on the face of the Moon.',
+ f:'A small, neat group directly south of Orion\'s feet.'},
+Eri:{n:'Eridanus',m:'The River',
+ s:'b 0507.8-0505 2.79 0.13 Cursa;m 0445.5-0315 4.02 -0.15;n 0436.3-0321 3.93 -0.21;o1 0411.9-0650 4.04 0.33;g 0358.0-1331 2.95 1.59 Zaurak;p 0346.1-1206 4.42 1.63;d 0343.2-0946 3.54 0.92 Rana;e 0332.9-0927 3.73 0.88 Ran;h 0256.4-0854 3.89 1.11 Azha;t1 0245.1-1834 4.47 0.48;t3 0302.4-2337 4.09 0.16;t4 0319.5-2145 3.69 1.62;t5 0333.8-2138 4.27 -0.11;t6 0346.8-2315 4.23 0.42;t9 0359.9-2401 4.66 -0.13;u1 0433.5-2946 4.51 0.98;u2 0435.6-3034 3.82 0.98;43 0424.0-3401 3.96 1.49;u4 0417.9-3348 3.56 -0.12;gg 0349.5-3612 4.17 0.95;q 0258.3-4018 2.90 0.14 Acamar;i 0240.7-3951 4.11 1.02;k 0227.0-4742 4.25 -0.14;f 0216.5-5131 3.56 -0.12;c 0156.0-5137 3.70 0.85;a 0137.7-5714 0.46 -0.16 Achernar',
+ l:'b-m-n-o1-g-p-d-e-h-t1-t3-t4-t5-t6-t9-u1-u2-43-u4-gg-q-i-k-f-c-a',
+ t:'Phaethon borrowed the chariot of the Sun and lost control of its horses, scorching the land. Zeus struck him down, and he fell into the river Eridanus. The river winds a long way south, and its name has been linked to the Nile, the Po and the Euphrates.',
+ f:'Start beside Rigel at Cursa and follow a winding stream of faint stars south to Achernar, the river\'s end.'},
+Col:{n:'Columba',m:'The Dove',
+ s:'a 0539.6-3404 2.64 -0.12 Phact;b 0551.0-3546 3.12 1.16 Wazn;e 0531.2-3528 3.87 1.14;d 0622.1-3326 3.85 0.88;h 0559.1-4249 3.96 1.14',l:'e-a-b-h b-d',
+ t:'A later addition to the sky, drawn by map makers in the 1590s. It is the dove that Noah sent out from the ark to look for dry land.',f:'South of the Hare: a short line of two medium stars.'},
+Car:{n:'Carina',m:'The Keel',
+ s:'a 0624.0-5242 -0.72 0.15 Canopus;b 0913.2-6943 1.68 0.00 Miaplacidus;e 0822.5-5931 1.86 1.28 Avior;i 0917.1-5917 2.25 0.18 Aspidiske;q 1043.0-6424 2.76 -0.22;u 0947.1-6504 2.97 0.27;w 1013.7-7002 3.32 -0.08;c 0756.8-5259 3.47 -0.18;q1 1017.1-6120 3.40 1.54;p 1032.0-6141 3.32 -0.09',
+ l:'a-b-w-q-p-q1-i-e-c',
+ t:'The keel of the Argo, the ship that carried Jason and the Argonauts to find the Golden Fleece. The old constellation of the whole ship was so big that astronomers split it into keel, sails and stern.',
+ f:'Find Canopus, the second brightest star of the night, far south of Sirius.'},
+Vel:{n:'Vela',m:'The Sails',
+ s:'g 0809.5-4720 1.78 -0.22;d 0844.7-5443 1.96 0.04 Alsephina;l 0908.0-4326 2.21 1.66 Suhail;k 0922.1-5501 2.50 -0.18 Markeb;m 1046.8-4925 2.69 0.90;f 0956.9-5434 3.54 -0.08;y 0930.7-4028 3.60 0.36',l:'g-l-y-m-f-k-d-g',
+ t:'The sails of the ship Argo, set for a voyage across the southern sky.',f:'A wide ring of stars between Canopus and the Southern Cross. Four of these stars make the "False Cross" with Carina.'},
+Pup:{n:'Puppis',m:'The Stern',
+ s:'z 0803.6-4000 2.25 -0.26 Naos;p 0717.1-3706 2.70 1.62;r 0807.5-2418 2.81 0.43 Tureis;t 0649.9-5037 2.93 1.20;n 0637.8-4312 3.17 -0.11;s 0729.2-4318 3.25 1.51;x 0749.3-2452 3.34 1.24 Azmidi',l:'t-n-p-x-r-z-s-n',
+ t:'The raised stern of the Argo, where the helmsman stood.',f:'East of the Great Dog\'s tail.'},
+Leo:{n:'Leo',m:'The Lion',
+ s:'a 1008.4+1158 1.35 -0.11 Regulus;b 1149.1+1434 2.14 0.09 Denebola;g 1020.0+1950 2.01 1.15 Algieba;d 1114.1+2031 2.56 0.12 Zosma;e 0945.9+2346 2.98 0.80;z 1016.7+2325 3.44 0.31 Adhafera;h 1007.3+1646 3.52 -0.03;q 1114.2+1526 3.34 -0.01 Chertan;m 0952.8+2600 3.88 1.22 Rasalas;o 0941.2+0954 3.52 0.49 Subra',
+ l:'o-a-h-g-z-m-e a-q-b-d-g d-q',
+ t:'The Nemean lion had a hide no weapon could cut. Hercules had to defeat it with his bare hands as the first of his twelve labours, and wore its skin ever after.',
+ f:'A backwards question mark, called the Sickle, makes the head and mane. Regulus is the dot at the bottom.'},
+UMa:{n:'Ursa Major',m:'The Great Bear',
+ s:'a 1103.7+6145 1.79 1.07 Dubhe;b 1101.8+5623 2.37 -0.02 Merak;g 1153.8+5342 2.44 0.00 Phecda;d 1215.4+5702 3.31 0.08 Megrez;e 1254.0+5558 1.77 -0.02 Alioth;z 1323.9+5456 2.06 0.02 Mizar;h 1347.5+4919 1.86 -0.19 Alkaid;80 1325.2+5459 4.01 0.16 Alcor;o 0830.3+6043 3.36 0.84 Muscida;u 0951.0+5902 3.80 0.28;h1 0931.5+6304 3.67 0.33;q 0932.9+5141 3.17 0.46;i 0859.2+4803 3.14 0.19 Talitha;k 0903.6+4709 3.60 0.00;y 1109.7+4430 3.01 1.14;l 1017.1+4255 3.45 0.03 Tania Borealis;m 1022.3+4130 3.05 1.59 Tania Australis;c 1146.1+4747 3.71 1.18;n 1118.5+3306 3.48 1.40 Alula Borealis;x 1118.2+3132 3.79 0.60 Alula Australis',
+ l:'h-z-e-d-g-b-a-d a-h1-o u-h1 b-u-q-i q-k g-c-y-m y-l c-n-x',
+ t:'Zeus loved the nymph Callisto, and she was turned into a bear. Years later her own son nearly speared her, so Zeus swung them both into the sky. In India the seven bright stars are the Saptarishi, the Seven Sages.',
+ f:'Seven bright stars in the shape of a saucepan: the Big Dipper. Seen from Sri Lanka it hangs upside down in the north.'},
+UMi:{n:'Ursa Minor',m:'The Little Bear',
+ s:'a 0231.8+8916 2.02 0.60 Polaris;b 1450.7+7409 2.08 1.47 Kochab;g 1520.7+7150 3.05 0.05 Pherkad;d 1732.2+8635 4.36 0.02;e 1646.0+8202 4.23 0.89;z 1544.1+7748 4.32 0.04;h 1617.5+7545 4.95 0.37',l:'a-d-e-z-b-g-h-z',
+ t:'Often told as Callisto\'s son Arcas, turned into a bear beside his mother. Phoenician sailors steered by it.',f:'Only Polaris and Kochab are easy. From Sri Lanka Polaris sits just above the northern horizon.'},
+Boo:{n:'Boötes',m:'The Herdsman',
+ s:'a 1415.7+1911 -0.04 1.23 Arcturus;e 1445.0+2704 2.37 0.97 Izar;h 1354.7+1824 2.68 0.58 Muphrid;g 1432.1+3818 3.03 0.19 Seginus;b 1501.9+4023 3.50 0.97 Nekkar;d 1515.5+3319 3.47 0.95;r 1431.8+3022 3.58 1.30;z 1441.1+1344 3.78 0.05',l:'a-e-d-b-g-r-a h-a-z',
+ t:'The herdsman drives the Bears around the pole. Some say he invented the plough and was given a place in the sky as thanks.',f:'A tall kite with orange Arcturus at its tail.'},
+CrB:{n:'Corona Borealis',m:'The Northern Crown',
+ s:'a 1534.7+2643 2.23 -0.02 Alphecca;b 1527.8+2906 3.68 0.28 Nusakan;g 1542.7+2618 3.84 0.00;d 1549.6+2604 4.63 0.80;e 1557.6+2653 4.15 1.23;q 1532.9+3122 4.14 -0.13;i 1601.4+2951 4.99 -0.07',l:'q-b-a-g-d-e-i',
+ t:'The jewelled crown of Ariadne, who helped Theseus out of the Labyrinth. When Dionysus married her, he threw the crown into the sky.',f:'A neat half circle beside the Herdsman\'s kite.'},
+Vir:{n:'Virgo',m:'The Maiden',
+ s:'a 1325.2-1110 0.98 -0.23 Spica;g 1241.7-0127 2.74 0.36 Porrima;e 1302.2+1058 2.83 0.94 Vindemiatrix;z 1334.7-0036 3.37 0.11 Heze;d 1255.6+0324 3.38 1.58 Minelauva;b 1150.7+0146 3.61 0.55 Zavijava;h 1219.9-0040 3.89 0.02 Zaniah;q 1310.0-0532 4.38 -0.01;i 1416.0-0600 4.08 0.52;m 1443.1-0539 3.88 0.38;109 1446.2+0154 3.72 -0.01;t 1401.6+0133 4.26 0.10',l:'a-q-g-h-b g-d-e d-z-t-109 z-i-m',
+ t:'Usually Demeter\'s daughter Persephone, or Demeter herself, goddess of the harvest. While Persephone is in the underworld nothing grows; when she returns, spring begins. Spica is the ear of grain in her hand.',f:'Large and faint except for blue-white Spica.'},
+Crv:{n:'Corvus',m:'The Crow',
+ s:'g 1215.8-1733 2.59 -0.11 Gienah;b 1234.4-2324 2.65 0.89 Kraz;d 1229.9-1631 2.95 -0.05 Algorab;e 1210.1-2237 3.00 1.33 Minkar;a 1208.4-2444 4.02 0.32 Alchiba',l:'g-e-b-d-g e-a',
+ t:'Apollo sent the crow to fetch water, but it stopped to wait for figs to ripen and then lied about the delay. Apollo threw it into the sky, always thirsty, next to a cup it cannot reach.',f:'A small, clear, four-sided shape like a kite or a sail near Spica.'},
+Cru:{n:'Crux',m:'The Southern Cross',
+ s:'a 1226.6-6306 0.76 -0.24 Acrux;b 1247.7-5941 1.25 -0.23 Mimosa;g 1231.2-5707 1.63 1.59 Gacrux;d 1215.1-5845 2.80 -0.23 Imai;e 1221.4-6024 3.59 1.42 Ginan',l:'a-g b-d',
+ t:'Sailors used the Cross to find south. In Indian tradition it is Trishanku, a king who wanted to enter heaven in his own body. The gods pushed him out, a sage held him up, and he has hung upside down between earth and heaven ever since.',f:'The smallest constellation, but bright. Two brilliant "pointer" stars beside it confirm you have the true Cross.'},
+Cen:{n:'Centaurus',m:'The Centaur',
+ s:'a 1439.6-6050 -0.27 0.71 Rigil Kentaurus;b 1403.8-6022 0.61 -0.23 Hadar;q 1406.7-3622 2.06 1.01 Menkent;g 1241.5-4858 2.17 -0.01;e 1339.9-5328 2.30 -0.22;h 1435.5-4209 2.31 -0.19;z 1355.5-4717 2.55 -0.22;d 1208.4-5043 2.60 -0.12;i 1320.6-3643 2.75 0.04;k 1459.2-4206 3.13 -0.20;n 1349.5-4141 3.41 -0.22;m 1349.6-4228 3.04 -0.17',l:'a-b-e-z-m-n-q n-i z-h-k e-g-d',
+ t:'Chiron, the wise centaur, taught Achilles, Jason and the healer Asclepius. Wounded by accident with a poisoned arrow, he gave up his immortality to end the pain, and was placed among the stars.',f:'It wraps around the Southern Cross. Its two brightest stars are the pointers.'},
+Lup:{n:'Lupus',m:'The Wolf',
+ s:'a 1441.9-4723 2.30 -0.20;b 1458.5-4308 2.68 -0.22;g 1535.1-4110 2.78 -0.20;d 1521.4-4039 3.22 -0.22;e 1522.7-4441 3.37 -0.18;z 1512.3-5206 3.41 0.92',l:'z-a-b-d-g-e-z',
+ t:'The Greeks drew it as a wild animal carried by the Centaur. Only later did it become a wolf.',f:'Between the Centaur and the Scorpion.'},
+TrA:{n:'Triangulum Australe',m:'The Southern Triangle',
+ s:'a 1648.7-6902 1.92 1.44 Atria;b 1555.1-6326 2.85 0.29;g 1518.9-6841 2.89 0.00',l:'a-b-g-a',
+ t:'One of twelve southern constellations recorded by Dutch navigators in the 1590s.',f:'A small triangle east of the two pointers.'},
+Sco:{n:'Scorpius',m:'The Scorpion',
+ s:'a 1629.4-2626 1.00 1.83 Antares;b 1605.4-1948 2.62 -0.07 Acrab;d 1600.3-2237 2.32 -0.12 Dschubba;p 1558.9-2607 2.89 -0.19 Fang;r 1556.9-2913 3.88 -0.20 Iklil;s 1621.2-2536 2.89 0.13 Alniyat;t 1635.9-2813 2.82 -0.25 Paikauhale;e 1650.2-3418 2.29 1.15 Larawag;m 1651.9-3803 3.04 -0.21 Xamidimura;z 1654.6-4222 3.62 1.37;h 1712.2-4314 3.33 0.41;q 1737.3-4300 1.87 0.40 Sargas;i 1747.6-4008 3.03 0.51;k 1742.5-3902 2.41 -0.22;l 1733.6-3706 1.63 -0.22 Shaula;u 1730.8-3718 2.69 -0.22 Lesath',
+ l:'b-d-p-r d-s-a-t-e-m-z-h-q-i-k-l-u',
+ t:'The scorpion that Gaia sent against Orion. The two were set at opposite ends of the sky, so the hunter is always gone before the scorpion climbs up.',f:'One of the few patterns that looks like its name: claws, a red heart and a long curled tail with a sting.'},
+Sgr:{n:'Sagittarius',m:'The Archer',
+ s:'e 1824.2-3423 1.85 -0.03 Kaus Australis;s 1855.3-2618 2.02 -0.22 Nunki;z 1902.6-2953 2.60 0.08 Ascella;d 1821.0-2950 2.70 1.38 Kaus Media;l 1828.0-2525 2.81 1.04 Kaus Borealis;g 1805.8-3025 2.99 1.00 Alnasl;f 1845.7-2659 3.17 -0.11;t 1906.9-2740 3.32 1.19;h 1817.6-3646 3.11 1.56;p 1909.8-2101 2.89 0.35 Albaldah;m 1813.8-2104 3.86 0.23 Polis',l:'g-e-z-t-s-f-l-d-g d-e f-z d-f e-h l-m s-p',
+ t:'An archer, half man and half horse, with his arrow aimed at the Scorpion\'s heart. The centre of our galaxy lies in this direction, just past the tip of the arrow.',f:'Look for a teapot: handle on one side, spout on the other. In a dark sky the Milky Way rises from the spout like steam.'},
+Lib:{n:'Libra',m:'The Scales',
+ s:'a 1450.9-1603 2.75 0.15 Zubenelgenubi;b 1517.0-0923 2.61 -0.11 Zubeneschamali;s 1504.1-2517 3.29 1.70 Brachium;g 1535.5-1447 3.91 1.01;u 1537.0-2808 3.58 1.38;t 1538.7-2947 3.66 -0.17',l:'s-a-b-g-u-t a-g',
+ t:'The only sign of the zodiac that is not a living thing. Its two brightest stars still carry Arabic names meaning southern claw and northern claw, from when they belonged to the Scorpion.',f:'Between Spica and Antares.'},
+Oph:{n:'Ophiuchus',m:'The Serpent Bearer',
+ s:'a 1734.9+1234 2.08 0.15 Rasalhague;h 1710.4-1543 2.43 0.06 Sabik;z 1637.2-1034 2.56 0.02;d 1614.3-0342 2.74 1.58 Yed Prior;b 1743.5+0434 2.77 1.16 Cebalrai;k 1657.7+0923 3.20 1.15;e 1618.3-0442 3.24 0.96 Yed Posterior;q 1722.0-2500 3.27 -0.22;n 1759.0-0946 3.34 0.99;g 1747.9+0242 3.75 0.04',l:'a-b-h-z-e-d-k-a b-g-n h-q',
+ t:'Asclepius, the healer who learned to bring back the dead by watching a snake. Hades complained that nobody was arriving, so Zeus struck the healer down and then honoured him with a place in the sky.',f:'A huge, house-shaped outline above Scorpius.'},
+Her:{n:'Hercules',m:'The Hero',
+ s:'b 1630.2+2129 2.77 0.94 Kornephoros;z 1641.3+3136 2.81 0.65;d 1715.0+2450 3.14 0.08 Sarin;p 1715.0+3649 3.16 1.44;a 1714.6+1423 3.10 1.44 Rasalgethi;m 1746.5+2743 3.42 0.75;h 1642.9+3855 3.53 0.92;e 1700.3+3056 3.92 -0.01;g 1621.9+1909 3.75 0.27;q 1756.3+3715 3.86 1.35;i 1739.5+4600 3.80 -0.18;t 1619.7+4619 3.89 -0.15;x 1757.8+2915 3.70 0.94;o 1807.5+2846 3.83 -0.03',l:'p-h-z-e-p z-b-a b-g e-d-m-x-o p-q-i h-t',
+ t:'The strongest of the Greek heroes, who finished twelve impossible labours. He is drawn kneeling, with one foot on the Dragon.',f:'Four medium stars make the Keystone, between Vega and the Northern Crown.'},
+Lyr:{n:'Lyra',m:'The Lyre',
+ s:'a 1836.9+3847 0.03 0.00 Vega;b 1850.1+3322 3.45 0.00 Sheliak;g 1858.9+3241 3.24 -0.05 Sulafat;d 1854.5+3654 4.30 1.68;z 1844.8+3736 4.36 0.19',l:'a-z-b-g-d-z',
+ t:'Orpheus played this lyre so well that rivers stopped to listen. He won his wife Eurydice back from the dead on one condition, that he not look back until they were out. He looked.',f:'Brilliant Vega with a small, slanted box of faint stars hanging from it.'},
+Cyg:{n:'Cygnus',m:'The Swan',
+ s:'a 2041.4+4517 1.25 0.09 Deneb;b 1930.7+2758 3.08 1.13 Albireo;g 2022.2+4015 2.20 0.68 Sadr;d 1945.0+4508 2.87 -0.03 Fawaris;e 2046.2+3358 2.46 1.03 Aljanah;z 2112.9+3014 3.20 0.99;h 1956.3+3505 3.89 1.02;k 1917.1+5322 3.77 0.96;i 1929.7+5144 3.79 0.14',l:'a-g-h-b k-i-d-g-e-z',
+ t:'One story says this is Zeus in disguise. Another tells of Cycnus, who dived again and again into the river Eridanus to find his friend Phaethon, until the gods turned him into a swan.',f:'A large cross, also called the Northern Cross, flying along the Milky Way.'},
+Aql:{n:'Aquila',m:'The Eagle',
+ s:'a 1950.8+0852 0.77 0.22 Altair;g 1946.3+1037 2.72 1.52 Tarazed;b 1955.3+0624 3.71 0.86 Alshain;z 1905.4+1352 2.99 0.01 Okab;q 2011.3-0049 3.23 -0.07;d 1925.5+0307 3.36 0.32;l 1906.2-0453 3.44 -0.09',l:'z-g-a-b-q z-d-l a-d',
+ t:'The eagle that carried the thunderbolts of Zeus. In Hindu tradition Altair and the two stars beside it are linked with Shravana and the three great strides of Vishnu.',f:'Altair has a fainter star close on each side, three in a short line.'},
+Del:{n:'Delphinus',m:'The Dolphin',
+ s:'a 2039.6+1555 3.77 -0.06 Sualocin;b 2037.5+1436 3.63 0.44 Rotanev;g 2046.7+1607 3.90 1.04;d 2043.5+1504 4.43 0.32;e 2033.2+1118 4.03 -0.13 Aldulfin',l:'e-b-a-g-d-b',
+ t:'The poet Arion was thrown overboard by greedy sailors. A dolphin that had loved his singing carried him safely home.',f:'Tiny and faint, but shaped just like a leaping dolphin, near Altair.'},
+Peg:{n:'Pegasus',m:'The Winged Horse',
+ s:'a 2304.8+1512 2.49 -0.04 Markab;b 2303.8+2805 2.42 1.67 Scheat;g 0013.2+1511 2.83 -0.23 Algenib;e 2144.2+0952 2.39 1.53 Enif;z 2241.5+1050 3.40 -0.09 Homam;q 2210.2+0612 3.53 0.08 Biham;h 2243.0+3013 2.94 0.86 Matar;m 2250.0+2436 3.48 0.93 Sadalbari;i 2207.0+2521 3.76 0.44',l:'a-b-And.a-g-a a-z-q-e b-h b-m-i',
+ t:'The winged horse sprang from Medusa when Perseus cut off her head. Bellerophon rode him to kill the Chimera, then tried to fly to Olympus and was thrown off.',f:'Four stars make a big, nearly empty square: the Great Square.'},
+And:{n:'Andromeda',m:'The Princess',
+ s:'a 0008.4+2905 2.06 -0.11 Alpheratz;b 0109.7+3537 2.06 1.58 Mirach;g 0203.9+4220 2.10 1.37 Almach;d 0039.3+3052 3.27 1.28;m 0056.8+3830 3.87 0.13;n 0049.8+4105 4.53 -0.15',l:'a-d-b-g b-m-n',
+ t:'Queen Cassiopeia boasted about beauty, and a sea monster was sent as punishment. Her daughter Andromeda was chained to a rock as an offering, until Perseus flew past and saved her.',f:'Two curved lines of stars leading away from one corner of the Great Square.'},
+Cas:{n:'Cassiopeia',m:'The Queen',
+ s:'a 0040.5+5632 2.23 1.17 Schedar;b 0009.2+5909 2.27 0.34 Caph;g 0056.7+6043 2.47 -0.15;d 0125.8+6014 2.68 0.13 Ruchbah;e 0154.4+6340 3.38 -0.15 Segin',l:'b-a-g-d-e',
+ t:'The queen who boasted that she and her daughter were lovelier than the sea nymphs. As a lesson she circles the pole on her throne, spending part of every night upside down.',f:'Five stars in a clear W or M, low in the north from Sri Lanka.'},
+Cep:{n:'Cepheus',m:'The King',
+ s:'a 2118.6+6235 2.44 0.22 Alderamin;b 2128.7+7034 3.23 -0.22 Alfirk;g 2339.3+7738 3.21 1.03 Errai;z 2210.9+5812 3.35 1.57;i 2249.7+6612 3.52 1.05;h 2045.3+6150 3.43 0.92',l:'a-b-g-i-z-a a-h',
+ t:'King of Aethiopia, husband of Cassiopeia and father of Andromeda.',f:'A faint shape like a child\'s drawing of a house, beside the W.'},
+Per:{n:'Perseus',m:'The Hero',
+ s:'a 0324.3+4952 1.79 0.48 Mirfak;b 0308.2+4057 2.12 -0.05 Algol;z 0354.1+3153 2.85 0.12;e 0357.9+4001 2.89 -0.18;g 0304.8+5330 2.93 0.70;d 0342.9+4747 3.01 -0.13;r 0305.2+3850 3.39 1.65;h 0250.7+5554 3.76 1.68 Miram;k 0309.5+4451 3.80 0.98;x 0359.0+3547 4.04 0.01 Menkib',l:'h-g-a-d-e-x-z a-k-b-r',
+ t:'Perseus cut off the head of Medusa by looking only at her reflection in his shield. He still holds the head in the sky, and its eye is the winking star Algol.',f:'A curved line of stars between Capella and Cassiopeia.'},
+Ari:{n:'Aries',m:'The Ram',
+ s:'a 0207.2+2328 2.00 1.15 Hamal;b 0154.6+2048 2.64 0.13 Sheratan;g 0153.5+1918 3.90 -0.04 Mesarthim;41 0250.0+2716 3.63 -0.10',l:'41-a-b-g',
+ t:'The ram with golden wool that rescued two children from their stepmother. Its fleece is the one Jason sailed to find.',f:'A short bent line between the Pleiades and the Great Square.'},
+Tri:{n:'Triangulum',m:'The Triangle',
+ s:'b 0209.5+3459 3.00 0.14;a 0153.1+2935 3.41 0.49 Mothallah;g 0217.3+3351 4.01 0.02',l:'a-b-g-a',
+ t:'The Greeks compared it with their letter delta, and with the delta of the Nile.',f:'A thin triangle between Aries and Andromeda.'},
+Cet:{n:'Cetus',m:'The Sea Monster',
+ s:'b 0043.6-1759 2.04 1.02 Diphda;a 0302.3+0405 2.53 1.64 Menkar;h 0108.6-1011 3.45 1.16;g 0243.3+0314 3.47 0.09;t 0144.1-1556 3.50 0.72;i 0019.4-0849 3.56 1.22;q 0124.0-0811 3.60 1.06;z 0151.5-1020 3.73 1.14 Baten Kaitos;d 0239.5+0020 4.07 -0.22',l:'a-g-d-z-q-h-i-b-t-z',
+ t:'The monster sent to swallow Andromeda. Perseus turned it to stone with Medusa\'s head.',f:'Large and dim. Start at Diphda, a lone medium star south of the Great Square.'},
+Psc:{n:'Pisces',m:'The Fishes',
+ s:'a 0202.0+0246 3.82 0.03 Alrescha;h 0131.5+1521 3.62 0.97;g 2317.2+0317 3.69 0.92;o 0145.4+0909 4.26 0.96;e 0102.9+0753 4.28 0.96;d 0048.7+0735 4.43 1.50;w 2359.3+0652 4.01 0.42;i 2339.9+0538 4.13 0.51;q 2328.0+0623 4.28 1.07;l 2342.0+0147 4.50 0.20;k 2326.9+0115 4.94 0.03;n 0141.4+0529 4.44 1.36;u 0119.5+2716 4.76 0.03;t 0111.7+3005 4.51 1.09;f 0113.7+2435 4.65 1.04',l:'g-k-l-i-q-g i-w-d-e-n-a-o-h-f-t-u-f',
+ t:'Aphrodite and her son Eros escaped the monster Typhon by turning into fish, tied together with a cord so they would not lose each other.',f:'Faint. A small ring of stars south of the Great Square marks one fish.'},
+PsA:{n:'Piscis Austrinus',m:'The Southern Fish',
+ s:'a 2257.7-2937 1.16 0.09 Fomalhaut;b 2231.5-3221 4.29 0.01;e 2240.7-2703 4.17 -0.11;d 2255.9-3232 4.21 0.97;g 2252.5-3253 4.46 -0.04;m 2208.4-3259 4.50 0.05;i 2144.9-3302 4.34 -0.05',l:'a-e-m-i-b-g-d-a',
+ t:'A fish drinking the water that pours from the jar of Aquarius.',f:'One bright star, Fomalhaut, alone in an empty part of the sky.'},
+Aqr:{n:'Aquarius',m:'The Water Carrier',
+ s:'b 2131.6-0534 2.91 0.83 Sadalsuud;a 2205.8-0019 2.96 0.98 Sadalmelik;d 2254.6-1549 3.27 0.05 Skat;z 2228.8-0001 3.65 0.38;g 2221.7-0123 3.84 -0.05 Sadachbia;h 2235.4-0007 4.02 -0.09;p 2225.3+0123 4.66 -0.03;e 2047.7-0930 3.77 0.00 Albali;l 2252.6-0735 3.74 1.64;88 2309.4-2110 3.66 1.22;f 2314.3-0603 4.22 1.56;q 2216.8-0747 4.16 0.98 Ancha',l:'e-b-a-g-z-h z-p-a a-q-d h-f-88 l-f',
+ t:'Ganymede, carried off by an eagle to pour drinks for the gods. Babylonians saw a god of water here, and the season of rain and flood.',f:'A small Y of stars is the water jar.'},
+Cap:{n:'Capricornus',m:'The Sea Goat',
+ s:'d 2147.0-1608 2.87 0.29 Deneb Algedi;b 2021.0-1447 3.08 0.79 Dabih;a 2018.1-1233 3.57 0.94 Algedi;g 2140.1-1640 3.68 0.32 Nashira;z 2126.7-2225 3.74 1.00;y 2046.1-2516 4.14 0.43;w 2051.8-2655 4.11 1.64;q 2105.9-1714 4.07 -0.01;i 2122.2-1650 4.28 0.90',l:'a-b-y-w-z-d-g-i-q-a',
+ t:'The god Pan jumped into the Nile to escape Typhon and changed shape in a hurry: goat above the water, fish below.',f:'A wide, faint triangle like a paper boat, east of the Teapot.'},
+Cnc:{n:'Cancer',m:'The Crab',
+ s:'b 0816.5+0911 3.52 1.48 Tarf;d 0844.7+1809 3.94 1.08 Asellus Australis;g 0843.3+2128 4.66 0.02 Asellus Borealis;i 0846.7+2846 4.02 1.01;a 0858.5+1151 4.25 0.14 Acubens',l:'b-d-g-i d-a',
+ t:'The crab nipped Hercules while he fought the Hydra. He crushed it, and Hera gave it a place in the sky for trying.',f:'The faintest of the zodiac, between Pollux and Regulus. With a dark sky look for the misty Beehive cluster in the middle.'},
+Hya:{n:'Hydra',m:'The Water Snake',
+ s:'a 0927.6-0840 1.98 1.44 Alphard;z 0855.4+0557 3.11 1.00;e 0846.8+0625 3.38 0.68;d 0837.7+0542 4.16 0.00;h 0843.2+0324 4.30 -0.20;q 0914.4+0219 3.88 -0.06;i 0939.9-0109 3.91 1.32;n 1049.6-1612 3.11 1.25;l 1010.6-1221 3.61 1.01;m 1026.1-1650 3.81 1.48;x 1133.0-3151 3.54 0.94;g 1318.9-2310 3.00 0.92;p 1406.4-2641 3.27 1.12;b 1152.9-3354 4.28 -0.10;u1 0951.5-1451 4.12 0.92',l:'q-z-e-d-h q-i-a-u1-l-m-n-x-b-g-p',
+ t:'The many-headed snake that grew two heads for each one cut off. Hercules won by burning each neck. It is the largest constellation of all.',f:'A ring of faint stars makes the head, near Procyon. Alphard, "the solitary one", is its heart.'},
+Gru:{n:'Grus',m:'The Crane',
+ s:'a 2208.2-4658 1.74 -0.13 Alnair;b 2242.7-4653 2.10 1.60 Tiaki;g 2153.9-3722 3.01 -0.12 Aldhanab;d 2229.3-4330 3.97 1.03;e 2248.6-5119 3.49 0.08;z 2300.9-5245 4.12 0.98',l:'g-d-b-e-z a-b',
+ t:'A long-necked wading bird added by Dutch navigators in the 1590s.',f:'South of Fomalhaut: two bright stars and a curved neck.'},
+Phe:{n:'Phoenix',m:'The Phoenix',s:'a 0026.3-4218 2.39 1.09 Ankaa;b 0106.1-4643 3.31 0.89;g 0128.4-4319 3.41 1.57',l:'a-b-g-a',
+ t:'The bird that burns and is born again from its own ashes.',f:'Between Achernar and Fomalhaut.'},
+Dra:{n:'Draco',m:'The Dragon',
+ s:'g 1756.6+5129 2.23 1.52 Eltanin;b 1730.4+5218 2.79 0.98 Rastaban;h 1624.0+6131 2.74 0.91 Athebyne;a 1404.4+6423 3.65 -0.05 Thuban;i 1524.9+5858 3.29 1.16 Edasich;z 1708.8+6543 3.17 -0.12 Aldhibah;d 1912.6+6740 3.07 1.00 Altais;c 1821.1+7244 3.57 0.49;x 1753.5+5652 3.75 1.18 Grumium;k 1233.5+6947 3.87 -0.13;l 1131.4+6920 3.84 1.62 Giausar;q 1601.9+5834 4.01 0.52;n 1732.2+5511 4.13 0.26',l:'l-k-a-i-q-h-z-c-d-x-g-b-n-x',
+ t:'The dragon that guarded the golden apples of the Hesperides. Its star Thuban was the pole star when the pyramids of Egypt were built.',f:'It winds between the two Bears. Look for the four stars of its head near Vega.'},
+Pav:{n:'Pavo',s:'a 2025.6-5644 1.94 -0.20 Peacock'},Ara:{n:'Ara',s:'b 1725.3-5532 2.85 1.46;a 1731.8-4953 2.95 -0.17'},
+Hyi:{n:'Hydrus',s:'b 0025.8-7715 2.80 0.62;a 0158.8-6134 2.86 0.28'},Tuc:{n:'Tucana',s:'a 2218.5-6016 2.86 1.39'},
+Mus:{n:'Musca',s:'a 1237.2-6908 2.69 -0.20'},Lyn:{n:'Lynx',s:'a 0921.1+3424 3.13 1.55'},
+Ser:{n:'Serpens',s:'a 1544.3+0626 2.65 1.17 Unukalhai'},CVn:{n:'Canes Venatici',s:'a 1256.0+3819 2.90 -0.12 Cor Caroli'}
+};
+
+/* Star facts: ly = distance in light years (rounded), say = pronunciation */
+const STAR = {
+'Ori.a':{ly:'about 550',say:'BET-el-jooz',mean:'From Arabic, "the hand of the central one"',t:'A red supergiant near the end of its life. If it sat where our Sun is, it would swallow Earth\'s orbit and probably reach past Mars. In late 2019 it faded so much that people wondered if it was about to explode; it had thrown out a cloud of dust. It will become a supernova one day, perhaps within 100,000 years.'},
+'Ori.b':{ly:'about 860',say:'RYE-jel',mean:'"Foot" of the giant, from Arabic',t:'A blue-white supergiant, far hotter than the Sun and tens of thousands of times brighter. Compare it with Betelgeuse at the opposite corner: the clearest pair of colours in the sky, blue-hot and red-cool.'},
+'Ori.g':{ly:'about 250',say:'beh-LAY-trix',mean:'Latin for "female warrior"',t:'Orion\'s other shoulder. A hot blue star and the nearest of the hunter\'s bright stars.'},
+'Ori.z':{ly:'about 1,250',say:'AL-ni-tak',mean:'"The girdle", from Arabic',t:'The eastern end of the Belt. The dark Horsehead Nebula lies right beside it, visible only in telescopes and photographs.'},
+'Ori.e':{ly:'roughly 2,000',say:'AL-ni-lam',mean:'"The string of pearls", from Arabic',t:'The middle of the Belt. It is the farthest of the three and looks as bright as the others only because it is so powerful.'},
+'Ori.d':{ly:'about 1,200',say:'MIN-ta-ka',mean:'"The belt", from Arabic',t:'The western end of the Belt. It lies almost exactly over the equator, so from anywhere on Earth it rises close to due east and sets close to due west.'},
+'Ori.k':{ly:'about 650',say:'SAFE',mean:'"Sword", from Arabic, though it marks a leg',t:'Hotter than Rigel, but it looks dimmer because much of its light is ultraviolet, which our eyes cannot see.'},
+'CMa.a':{ly:'8.6',say:'SI-ree-us',mean:'"Scorching" in Greek',t:'The brightest star in the night sky, mostly because it is close. In ancient Egypt its first appearance before sunrise warned that the Nile flood was near. It has a tiny companion, a white dwarf about the size of Earth but with the mass of a Sun.'},
+'CMa.e':{ly:'about 430',say:'a-DAR-a',mean:'"The maidens", from Arabic',t:'About 4.7 million years ago it was much nearer to us and outshone everything else in the night sky.'},
+'CMi.a':{ly:'11.5',say:'PRO-see-on',mean:'"Before the dog" in Greek',t:'From Greece it rises a little before Sirius, so it announces the Dog Star. Like Sirius, it is a near neighbour with a white dwarf companion.'},
+'Tau.a':{ly:'65',say:'al-DEB-a-ran',mean:'"The follower", from Arabic',t:'The orange eye of the bull. It follows the Pleiades across the sky, which gave it its name. In Indian legend she is Rohini, the favourite of the Moon\'s 27 wives. The others complained, and the Moon was cursed to wane and grow again each month.'},
+'Tau.b':{ly:'about 134',say:'EL-nath',mean:'"The butting one", from Arabic',t:'The tip of the bull\'s northern horn, shared with the Charioteer.'},
+'Tau.h':{ly:'about 440',say:'al-SIGH-oh-nee',mean:'One of the seven sisters',t:'The brightest star of the Pleiades cluster.'},
+'Gem.a':{ly:'about 51',say:'KAS-ter',mean:'The mortal twin',t:'It looks like one star but is really six, three pairs all circling each other.'},
+'Gem.b':{ly:'34',say:'POL-uks',mean:'The immortal twin',t:'An orange giant, slightly brighter than Castor. A planet at least twice as massive as Jupiter circles it.'},
+'Aur.a':{ly:'43',say:'ka-PELL-a',mean:'"Little she-goat" in Latin',t:'Two yellow giant stars circling each other every 104 days. In myth she is the goat Amalthea, who fed the baby Zeus.'},
+'Car.a':{ly:'about 310',say:'ka-NO-pus',mean:'Perhaps the helmsman of King Menelaus',t:'The second brightest star at night. Spacecraft have used it to keep their bearings. In India it is Agastya, the sage who crossed to the south. Much of Europe never sees it, but from Sri Lanka it is easy.'},
+'Eri.a':{ly:'about 140',say:'AY-ker-nar',mean:'"The river\'s end", from Arabic',t:'It spins so fast that it is far from round: its equator is much wider than its poles.'},
+'Leo.a':{ly:'79',say:'REG-yoo-lus',mean:'"Little king" in Latin',t:'The lion\'s heart. It sits almost exactly on the path of the Sun, Moon and planets, so the Moon passes close by every month and sometimes covers it.'},
+'Leo.b':{ly:'36',say:'de-NEB-oh-la',mean:'"The lion\'s tail", from Arabic',t:'A white star at the tip of the tail.'},
+'Leo.g':{ly:'about 130',say:'al-JEE-ba',mean:'"The forehead" in Arabic, though it sits in the mane',t:'A small telescope splits it into two golden stars.'},
+'UMa.a':{ly:'about 123',say:'DUB-ee',mean:'"Bear", from Arabic',t:'With Merak it makes the Pointers, the pair that leads to Polaris.'},
+'UMa.b':{ly:'about 80',say:'MEE-rak',mean:'"The loins" of the bear, from Arabic',t:'Go from Merak to Dubhe and keep straight on for five times that gap to reach Polaris.'},
+'UMa.z':{ly:'about 83',say:'MY-zar',mean:'"Girdle", from Arabic',t:'Look closely for its faint neighbour Alcor, an old test of eyesight. In India the pair are Vashistha and Arundhati, pointed out to couples at weddings as a model marriage.'},
+'UMi.a':{ly:'about 430',say:'po-LAIR-is',mean:'The pole star',t:'Not the brightest star, but the one that stays put while the sky turns around it. Its height above the horizon equals your latitude: only about 7 degrees in Sri Lanka. In India it is Dhruva, the boy whose steady devotion earned him a place that never moves.'},
+'Boo.a':{ly:'37',say:'ark-TOO-rus',mean:'"Guardian of the bear" in Greek',t:'The brightest star of the northern half of the sky. Polynesian sailors knew it as Hokule\'a, the star that passes over Hawaii. Its light was used to switch on the lights of the 1933 Chicago World\'s Fair.'},
+'Vir.a':{ly:'about 250',say:'SPY-ka',mean:'"Ear of grain" in Latin',t:'Two hot blue stars so close together that they pull each other into egg shapes, circling every four days. It is said that Hipparchus compared older records of Spica\'s place with his own and discovered that the whole sky slowly shifts.'},
+'Cru.a':{ly:'about 320',say:'AY-kruks',mean:'Alpha plus Crux',t:'The foot of the Cross. Extend the long arm of the Cross about four and a half times to reach the south pole of the sky.'},
+'Cru.b':{ly:'about 280',say:'mi-MO-za',mean:'After the flower',t:'The second brightest star in the Cross, very hot and blue.'},
+'Cru.g':{ly:'89',say:'GAY-kruks',mean:'Gamma plus Crux',t:'The top of the Cross, clearly redder than the others. It is the nearest red giant to the Sun.'},
+'Cen.a':{ly:'4.4',say:'RYE-jil ken-TOR-us',mean:'"Foot of the centaur"',t:'Better known as Alpha Centauri, the nearest star system to our own. Two Sun-like stars look like one to the eye, and a faint third, Proxima, is the closest of all.'},
+'Cen.b':{ly:'about 390',say:'HAD-ar',mean:'From Arabic; its exact meaning is uncertain',t:'The second pointer. It looks like a twin of Alpha Centauri but is nearly ninety times farther away.'},
+'Sco.a':{ly:'about 550',say:'an-TAR-eez',mean:'"Rival of Mars" in Greek',t:'A red supergiant at the heart of the scorpion. Mars passes nearby about every two years, and the two are easy to confuse. The nakath here is Jyeshtha, "the eldest".'},
+'Sco.l':{ly:'about 570',say:'SHOW-la',mean:'"The raised tail", from Arabic',t:'The sting. With Lesath beside it, it makes a close pair sometimes called the Cat\'s Eyes.'},
+'Sgr.e':{ly:'about 143',say:'kowss aw-STRAY-lis',mean:'"Southern part of the bow"',t:'The brightest star of the Teapot, at the base of the spout.'},
+'Sgr.s':{ly:'about 228',say:'NUN-kee',mean:'A very old name, from Babylonian records',t:'The top of the Teapot\'s handle.'},
+'Lyr.a':{ly:'25',say:'VEE-ga',mean:'"Swooping", from an Arabic name for an eagle',t:'It was the pole star about 14,000 years ago and will be again. In China, Japan and Korea she is the weaving girl, parted from the cowherd Altair by the river of the Milky Way. They meet once a year when magpies build a bridge.'},
+'Cyg.a':{ly:'perhaps 2,600',say:'DEN-eb',mean:'"Tail", from Arabic',t:'One of the most distant stars you can easily see. It looks a little fainter than Vega but is thousands of times more powerful.'},
+'Cyg.b':{ly:'about 430',say:'al-BEER-ee-oh',mean:'A name from a chain of translation errors',t:'The swan\'s head. In a small telescope it becomes two stars, one gold and one blue.'},
+'Aql.a':{ly:'17',say:'al-TAIR',mean:'"The flying eagle", from Arabic',t:'It turns once in about nine hours, so fast that it bulges in the middle. In East Asia he is the cowherd who waits across the Milky Way from Vega.'},
+'Peg.a':{ly:'about 133',say:'MAR-kab',mean:'"Saddle", from Arabic',t:'One corner of the Great Square. Go from Scheat through Markab and keep going south to reach Fomalhaut.'},
+'Peg.b':{ly:'about 196',say:'SHEE-at',mean:'"Shin", from Arabic',t:'The reddest corner of the Great Square.'},
+'And.a':{ly:'97',say:'al-FEE-rats',mean:'"The horse", from Arabic',t:'It belongs to two patterns at once: a corner of the Square and the head of Andromeda.'},
+'And.b':{ly:'about 200',say:'MY-rak',mean:'"Girdle", from Arabic',t:'The turning point on the way to the Andromeda Galaxy.'},
+'Cas.a':{ly:'about 230',say:'SHED-ar',mean:'"Breast", from Arabic',t:'An orange giant, at one of the lower points of the W.'},
+'Per.b':{ly:'90',say:'AL-gol',mean:'"The ghoul\'s head", from Arabic',t:'It winks. Every 2.87 days a dimmer star passes in front and Algol fades for a few hours.'},
+'PsA.a':{ly:'25',say:'FOAM-a-lot',mean:'"Mouth of the fish", from Arabic',t:'The loneliest bright star, with no bright neighbours. A wide ring of dust surrounds it.'},
+'Cet.b':{ly:'96',say:'DIF-da',mean:'"Frog", from Arabic',t:'The brightest star of the sea monster.'},
+'Hya.a':{ly:'about 177',say:'AL-fard',mean:'"The solitary one", from Arabic',t:'An orange star in an empty stretch of sky.'},
+'Ari.a':{ly:'66',say:'ha-MAL',mean:'"The lamb", from Arabic',t:'Around 2,000 years ago the Sun stood near here at the March equinox. The Sinhala and Tamil New Year in April marks the Sun entering this sign as it was fixed long ago.'}
+};
+
+const DEEP = {
+M42:{n:'Orion Nebula',p:'0535.4-0527',mag:4.0,k:'Nebula',t:'A cloud of gas in Orion\'s Sword where new stars are being born, about 1,350 light years away. To the eye it is a misty spot; binoculars make it glow.'},
+M45:{n:'Pleiades',p:'0347.0+2407',mag:1.6,k:'Star cluster',t:'The Seven Sisters, daughters of Atlas. Zeus turned them into doves, then stars, to save them from Orion. Many cultures, from Greece to Australia, tell of seven sisters though most people see six. In Sri Lanka this is Kethi, linked to Krittika, the foster mothers of the war god Kartikeya (Kataragama Deviyo). In Japan it is Subaru.'},
+M31:{n:'Andromeda Galaxy',p:'0042.7+4116',mag:3.4,k:'Galaxy',t:'The farthest thing most people can see with their own eyes: 2.5 million light years. The light you see left before our species existed.'},
+M44:{n:'Beehive Cluster',p:'0840.4+1959',mag:3.7,k:'Star cluster',t:'A misty patch in Cancer. Galileo turned his telescope on it and counted about 40 stars.'},
+OmC:{n:'Omega Centauri',p:'1326.8-4729',mag:3.9,k:'Globular cluster',t:'A ball of around ten million stars, the largest cluster of its kind in our galaxy. To the eye it is a fuzzy star.'},
+M7:{n:'Ptolemy\'s Cluster',p:'1753.9-3449',mag:3.3,k:'Star cluster',t:'A bright knot of stars by the Scorpion\'s sting, noted by Ptolemy in the second century.'},
+EtN:{n:'Carina Nebula',p:'1045.1-5952',mag:3.0,k:'Nebula',t:'A huge star-forming cloud, larger than the Orion Nebula, near the Southern Cross.'}
+};
+
+const PLANET = {
+Mercury:{c:'#d8cbb8',t:'The fastest planet, named after the messenger of the gods. It never strays far from the Sun, so look low in the twilight.',sp:'Only just after sunset or before sunrise, close to the horizon.'},
+Venus:{c:'#fff6dc',t:'The brightest planet, named after the goddess of love. It is wrapped in thick clouds that reflect sunlight and trap heat: the surface is hot enough to melt lead.',sp:'Brilliant white, brighter than any star. Seen in the west after sunset or the east before sunrise, never at midnight.'},
+Mars:{c:'#ff9a62',t:'Named after the god of war for its rusty red colour. Every 26 months Earth overtakes it and it becomes very bright.',sp:'A steady orange light. Do not mix it up with Antares or Aldebaran.'},
+Jupiter:{c:'#ffe9c4',t:'The king of the planets, more massive than all the others together. Steady binoculars show its four largest moons, the ones Galileo found in 1610.',sp:'Steady, creamy white and brighter than Sirius. It does not twinkle much.'},
+Saturn:{c:'#f3dca2',t:'Named after the father of Jupiter. It takes 29 years to go once around the sky. A small telescope shows the rings.',sp:'A calm, slightly yellow light, about as bright as the brightest stars.'},
+Moon:{c:'#f4f1e6',t:'It moves about its own width every hour against the stars, and visits one nakath a day.',sp:'You know this one.'}
+};
+
+/* Nakath: the 27 stations of the Moon, with traditional star groups */
+const NAKATH = [['අස්විද','Asvida','Ashvini',['Ari.b','Ari.g']],['බෙරණ','Berana','Bharani',['Ari.41']],['කැති','Kethi','Krittika',['M45']],['රෙහෙණ','Rehena','Rohini',['Tau.a']],['මුවසිරස','Muwasirasa','Mrigashira',['Ori.l']],['අද','Ada','Ardra',['Ori.a']],['පුනාවස','Punawasa','Punarvasu',['Gem.b','Gem.a']],['පුෂ','Pusha','Pushya',['Cnc.d','Cnc.g']],['අස්ලිස','Aslisa','Ashlesha',['Hya.e','Hya.d','Hya.h']],['මා','Maa','Magha',['Leo.a']],['පුවපල්','Puwapal','Purva Phalguni',['Leo.d','Leo.q']],['උත්රපල්','Uthrapal','Uttara Phalguni',['Leo.b']],['හත','Hatha','Hasta',['Crv.g','Crv.d','Crv.b','Crv.e']],['සිත','Sitha','Chitra',['Vir.a']],['සා','Saa','Svati',['Boo.a']],['විසා','Visa','Vishakha',['Lib.a','Lib.b','Lib.g']],['අනුර','Anura','Anuradha',['Sco.d','Sco.b','Sco.p']],['දෙට','Deta','Jyeshtha',['Sco.a','Sco.s','Sco.t']],['මුල','Mula','Mula',['Sco.l','Sco.e','Sco.q']],['පුවසල','Puwasala','Purva Ashadha',['Sgr.d','Sgr.e']],['උත්රසල','Uthrasala','Uttara Ashadha',['Sgr.s','Sgr.z']],['සුවණ','Suwana','Shravana',['Aql.a','Aql.b','Aql.g']],['දෙණට','Denata','Dhanishta',['Del.b','Del.a','Del.g','Del.d']],['සියාවස','Siyawasa','Shatabhisha',['Aqr.g']],['පුවපුටුප','Puwaputupa','Purva Bhadrapada',['Peg.a','Peg.b']],['උත්රපුටුප','Uthraputupa','Uttara Bhadrapada',['Peg.g','And.a']],['රේවතී','Revathi','Revati',[]]];
+
+const SHAPE = {
+belt:{n:'Orion\'s Belt',l:'Ori.z-Ori.e-Ori.d'},
+wtri:{n:'Winter Triangle',l:'Ori.a-CMa.a-CMi.a-Ori.a'},
+hex:{n:'Winter Hexagon',l:'Ori.b-CMa.a-CMi.a-Gem.b-Aur.a-Tau.a-Ori.b'},
+dipper:{n:'Big Dipper',l:'UMa.h-UMa.z-UMa.e-UMa.d-UMa.g-UMa.b-UMa.a-UMa.d'},
+stri:{n:'Summer Triangle',l:'Lyr.a-Cyg.a-Aql.a-Lyr.a'},
+square:{n:'Great Square',l:'Peg.a-Peg.b-And.a-Peg.g-Peg.a'},
+teapot:{n:'Teapot',l:'Sgr.g-Sgr.e-Sgr.z-Sgr.t-Sgr.s-Sgr.f-Sgr.l-Sgr.d-Sgr.g'}
+};
+
+/* Lessons. up = must be above the horizon, learn = goes into review, hop = arrow drawn on the sky */
+const LESSON = [
+{id:'orion',n:'Orion, star by star',k:'stars',need:[],up:['Ori.a','Ori.b','Ori.e'],learn:['Ori.a','Ori.b','Ori.g','Ori.e'],s:[
+ {h:'Start with the Belt',p:'Three stars in a tight row: Alnitak, Alnilam and Mintaka. Everything else in your plan can be reached from here.',see:['Ori'],sh:'belt'},
+ {h:'Red shoulder, blue foot',p:'Betelgeuse is orange-red, Rigel is blue-white. They sit at opposite corners, with the Belt between them. The colours are real: red stars are cooler, blue ones hotter.',see:['Ori'],con:['Ori'],hop:['Ori.a','Ori.e','Ori.b']},
+ {h:'The other two corners',p:'Bellatrix is the second shoulder and Saiph the second leg. The faint row hanging from the Belt is the Sword, and its misty middle spot is the Orion Nebula, where stars are being born.',see:['Ori'],con:['Ori'],name:['M42','Ori.k','Ori.g']},
+ {story:'Ori'}]},
+{id:'sirius',n:'Belt to Sirius',k:'stars',need:['orion'],up:['Ori.e','CMa.a'],learn:['CMa.a','CMa'],s:[
+ {h:'Follow the Belt one way',p:'Draw a line along the Belt from Mintaka to Alnitak and keep going about two fists at arm\'s length. You land near the brightest star of the whole night.',see:['Ori.e','CMa.a','Ori.a'],sh:'belt',hop:['Ori.d','Ori.z','CMa.a']},
+ {h:'The Great Dog',p:'Sirius is the dog\'s chest. The triangle of Wezen, Adhara and Aludra is its back and tail.',see:['CMa'],con:['CMa']},
+ {star:'CMa.a'},{story:'CMa'}]},
+{id:'aldebaran',n:'Belt to Aldebaran',k:'stars',need:['orion'],up:['Ori.e','Tau.a'],learn:['Tau.a','Tau'],s:[
+ {h:'Follow the Belt the other way',p:'Go from Alnitak to Mintaka and carry on about two fists. The orange star you meet is Aldebaran.',see:['Ori.e','Tau.a','Ori.a'],sh:'belt',hop:['Ori.z','Ori.d','Tau.a']},
+ {h:'The face of the Bull',p:'Aldebaran sits at one tip of a small V. The other stars of the V are the Hyades, a real cluster more than twice as far away.',see:['Tau.a','Tau.e','Tau.g','Tau.b'],con:['Tau']},
+ {star:'Tau.a'},{story:'Tau'}]},
+{id:'pleiades',n:'The Seven Sisters',k:'stories',need:['aldebaran'],up:['Tau.a','M45'],learn:['M45'],s:[
+ {h:'One more hop',p:'Keep the same direction: Belt, Aldebaran, then a little farther. The tiny misty group is the Pleiades. How many can you count? Six is good, seven is excellent.',see:['Ori.e','Tau.a','M45'],hop:['Ori.d','Tau.a','M45']},
+ {h:'A story told everywhere',p:DEEP.M45.t,see:['M45','Tau.a'],name:['M45']}]},
+{id:'procyon',n:'Procyon and the Winter Triangle',k:'patterns',need:['sirius'],up:['Ori.a','CMi.a','CMa.a'],learn:['CMi.a','CMi'],s:[
+ {h:'Across the shoulders',p:'Go from Bellatrix to Betelgeuse and continue about two and a half fists. The next bright star is Procyon.',see:['Ori.g','CMi.a','CMa.a'],hop:['Ori.g','Ori.a','CMi.a']},
+ {h:'A triangle with equal sides',p:'Betelgeuse, Sirius and Procyon make the Winter Triangle. Once you see it, you can check any of the three from the other two.',see:['Ori.a','CMi.a','CMa.a'],sh:'wtri'},
+ {star:'CMi.a'}]},
+{id:'gemini',n:'Castor and Pollux',k:'patterns',need:['orion'],up:['Ori.a','Gem.b','Gem.a'],learn:['Gem.b','Gem.a','Gem'],s:[
+ {h:'From Rigel through Betelgeuse',p:'Cross Orion from Rigel to Betelgeuse and keep going. First you pass Alhena, the foot of a twin. Two fists farther are two bright stars close together.',see:['Ori.b','Ori.a','Gem.b','Gem.a'],hop:['Ori.b','Ori.a','Gem.g','Gem.b']},
+ {h:'Which twin is which?',p:'Castor is whiter and nearer to Capella. Pollux is a little brighter, more golden and nearer to Procyon. C with C, P with P.',see:['Gem.b','Gem.a','CMi.a','Aur.a'],con:['Gem'],name:['Gem.a','Gem.b','CMi.a','Aur.a']},
+ {story:'Gem'}]},
+{id:'nakath5',n:'Five nakath around Orion',k:'stories',need:['pleiades','gemini'],up:['M45','Ori.a','Gem.b'],learn:[],s:[
+ {h:'The Moon\'s road',p:'The Moon takes about 27 days to go around the sky. Sri Lankan and Indian tradition gives each day its own station, a nakath. Five in a row lie around Orion, and you have met their stars.',see:['M45','Gem.b','Ori.a'],hop:['M45','Tau.a','Ori.l','Ori.a','Gem.b'],name:['Ori.l']},
+ {h:'Say them in order',p:'<span class="nk"><b lang="si">කැති</b> Kethi: the Pleiades</span><span class="nk"><b lang="si">රෙහෙණ</b> Rehena: Aldebaran</span><span class="nk"><b lang="si">මුවසිරස</b> Muwasirasa: Orion\'s head</span><span class="nk"><b lang="si">අද</b> Ada: Betelgeuse</span><span class="nk"><b lang="si">පුනාවස</b> Punawasa: Castor and Pollux</span>',see:['M45','Gem.b','Ori.a'],hop:['M45','Tau.a','Ori.l','Ori.a','Gem.b'],name:['Ori.l']}]},
+{id:'capella',n:'Capella and the Winter Hexagon',k:'patterns',need:['aldebaran','procyon','gemini'],up:['Ori.g','Aur.a','Tau.b'],low:12,learn:['Aur.a','Aur'],s:[
+ {h:'Straight north',p:'From Bellatrix go north past Elnath, the bull\'s horn, and on to brilliant yellow Capella.',see:['Ori.g','Aur.a'],hop:['Ori.g','Tau.b','Aur.a']},
+ {h:'Six stars, one ring',p:'Rigel, Sirius, Procyon, Pollux, Capella, Aldebaran. You have now met every corner of the Winter Hexagon, with Betelgeuse inside it.',see:['Aur.a','CMa.a','Gem.b','Tau.a'],sh:'hex'},
+ {star:'Aur.a'},{story:'Aur'}]},
+{id:'canopus',n:'Canopus, star of the south',k:'stars',need:['sirius'],up:['CMa.a','Car.a'],low:12,learn:['Car.a'],s:[
+ {h:'South from Sirius',p:'From Sirius move about three and a half fists straight south. The very bright white star is Canopus. The two are the brightest stars of the night, and in Sri Lanka you get both.',see:['CMa.a','Car.a','Ori.b'],hop:['CMa.a','Car.a']},
+ {star:'Car.a'},{story:'Car'}]},
+{id:'river',n:'The River to Achernar',k:'stories',need:['orion'],up:['Ori.b','Eri.a','Eri.b'],low:12,dark:1,learn:['Eri.a','Eri'],s:[
+ {h:'The spring beside Rigel',p:'Cursa, just next to Rigel, is where the river Eridanus begins. It flows west, turns back, and winds south.',see:['Ori.b','Eri.b','Eri.h','Eri.g'],con:['Eri'],name:['Eri.b']},
+ {h:'The river\'s end',p:'Follow it all the way and you reach Achernar, the ninth brightest star at night. Much of Europe never sees it.',see:['Eri.a','Eri.b','Eri.q'],con:['Eri']},
+ {story:'Eri'},{star:'Eri.a'}]},
+{id:'planets',n:'Tell a planet from a star',k:'planets',need:[],up:['*planet'],learn:[],s:[{planets:1},
+ {h:'Three quick checks',p:'Planets shine steadily while stars twinkle. They stay on one narrow road across the sky, the ecliptic, shown here as a dotted line. And they are not on any star chart, because they move from week to week.',see:['*planet'],ecl:1}]},
+{id:'leo',n:'Leo and Regulus',k:'patterns',need:['procyon'],up:['CMi.a','Leo.a','Leo.g'],learn:['Leo.a','Leo'],s:[
+ {h:'Rigel, Procyon, Regulus',p:'Go from Rigel to Procyon and continue the same distance again. The bright star waiting there is Regulus.',see:['Ori.b','CMi.a','Leo.a'],hop:['Ori.b','CMi.a','Leo.a']},
+ {h:'The Sickle',p:'Regulus is the dot under a backwards question mark, the lion\'s mane. A triangle to the east is the back and tail.',see:['Leo'],con:['Leo']},
+ {star:'Leo.a'},{story:'Leo'}]},
+{id:'dipper',n:'The Big Dipper and north',k:'patterns',need:['leo'],up:['UMa.a','UMa.h','UMa.b'],low:10,learn:['UMa','UMa.a','UMi.a'],s:[
+ {h:'Turn north',p:'With Leo high, face north. Seven bright stars make a saucepan. From Sri Lanka it is upside down, as if someone has just emptied it.',see:['UMa.a','UMa.h','UMa.b'],sh:'dipper'},
+ {h:'The Pointers',p:'Go from Merak to Dubhe and continue five times that gap. You reach Polaris. It is low, only about as high as your latitude, so you need a clear northern horizon.',see:['UMa.b','UMi.a','UMa.e'],sh:'dipper',hop:['UMa.b','UMa.a','UMi.a']},
+ {star:'UMi.a'},{story:'UMa'}]},
+{id:'arc',n:'Arc to Arcturus, on to Spica',k:'stars',need:['dipper'],up:['UMa.h','Boo.a','Vir.a'],low:10,learn:['Boo.a','Vir.a'],s:[
+ {h:'Bend with the handle',p:'The handle of the Dipper is curved. Follow the curve outwards: arc to Arcturus, then speed on to Spica.',see:['UMa.e','Boo.a','Vir.a'],sh:'dipper',hop:['UMa.e','UMa.z','UMa.h','Boo.a','Vir.a']},
+ {star:'Boo.a'},{star:'Vir.a'}]},
+{id:'corvus',n:'The Crow beside Spica',k:'stories',need:['arc'],up:['Vir.a','Crv.b','Crv.g'],learn:['Crv'],s:[
+ {h:'A short hop from Spica',p:'About one and a half fists from Spica is a small four-sided shape with no bright rival nearby. That is Corvus, and in the nakath it is Hatha, the hand.',see:['Vir.a','Crv.b','Crv.g','Crv.e'],hop:['Vir.a','Crv.d'],con:['Crv']},
+ {story:'Crv'}]},
+{id:'crux',n:'The Southern Cross',k:'patterns',need:['corvus'],up:['Cru.a','Cru.g','Cen.a'],low:7,learn:['Cru','Cru.a','Cen.a','Cen.b'],s:[
+ {h:'South from the Crow',p:'Drop straight south from Corvus, about four fists. Low over the southern horizon stands the Cross.',see:['Crv.b','Cru.a','Cen.a'],hop:['Crv.d','Crv.b','Cru.g'],con:['Cru']},
+ {h:'Check with the pointers',p:'Hadar and Rigil Kentaurus shine to the east of the Cross and point at it. A larger, dimmer False Cross to the west has no pointers.',see:['Cru','Cen.a','Cen.b'],con:['Cru'],hop:['Cen.a','Cen.b','Cru.b']},
+ {h:'Find south',p:'Extend the long arm, from Gacrux through Acrux, about four and a half times. That is the south pole of the sky. In Sri Lanka it is below the horizon, so drop your eyes to the horizon under it instead.',see:['Cru','Cen.b'],hop:['Cru.g','Cru.a'],con:['Cru']},
+ {star:'Cen.a'},{story:'Cru'}]},
+{id:'scorpius',n:'Scorpius and Antares',k:'stories',need:['arc'],up:['Sco.a','Sco.l','Sco.b'],low:12,learn:['Sco','Sco.a','Sco.l'],s:[
+ {h:'Orion\'s old enemy',p:'From Spica go east past the two stars of Libra to a red one. That is Antares. Look west: Orion has gone.',see:['Vir.a','Sco.a','Sco.l'],hop:['Vir.a','Lib.a','Sco.a']},
+ {h:'Heart, claws, sting',p:'Follow the line of stars south from Antares, around the hook of the tail to Shaula and Lesath.',see:['Sco'],con:['Sco']},
+ {star:'Sco.a'},{story:'Sco'}]},
+{id:'teapot',n:'The Teapot and the galaxy\'s centre',k:'patterns',need:['scorpius'],up:['Sgr.e','Sgr.s','Sco.a'],dark:1,learn:['Sgr','Sgr.e'],s:[
+ {h:'Next to the sting',p:'East of the Scorpion\'s tail eight stars make a teapot. Its spout points back at the sting.',see:['Sco.l','Sgr.s','Sgr.e','Sgr.t'],sh:'teapot',hop:['Sco.l','Sgr.g']},
+ {h:'Steam from the spout',p:'You are looking towards the centre of the Milky Way, about 26,000 light years away. On a dark night this is its brightest, widest part.',see:['Sco.a','Sgr.s','Sgr.m'],sh:'teapot'},
+ {story:'Sgr'}]},
+{id:'striangle',n:'Vega, Altair and Deneb',k:'stars',need:['arc'],up:['Lyr.a','Aql.a','Cyg.a'],learn:['Lyr.a','Aql.a','Cyg.a'],s:[
+ {h:'The Summer Triangle',p:'Three bright stars, each in its own constellation. Vega is the brightest, Altair has a small star on each side, and Deneb is the faintest and by far the most distant.',see:['Lyr.a','Aql.a','Cyg.a'],sh:'stri'},
+ {star:'Lyr.a'},{star:'Aql.a'},{star:'Cyg.a'}]},
+{id:'swan',n:'Swan, Eagle and Lyre',k:'patterns',need:['striangle'],up:['Cyg.b','Aql.a','Cyg.a'],learn:['Cyg','Aql','Lyr'],s:[
+ {h:'The Northern Cross',p:'Deneb is the tail, Albireo the head, and the wings reach out from Sadr. The swan flies down the Milky Way towards the Scorpion.',see:['Cyg'],con:['Cyg'],name:['Cyg.b','Cyg.g']},
+ {h:'Eagle and lyre',p:'Altair leads the Eagle. Beside Vega hangs the small slanted box of the Lyre.',see:['Lyr.a','Aql.a','Aql.l'],con:['Aql','Lyr']},
+ {story:'Cyg'},{story:'Lyr'}]},
+{id:'square',n:'The Great Square and Andromeda',k:'patterns',need:[],up:['Peg.a','And.a','And.b'],learn:['Peg','And','And.a'],s:[
+ {h:'A big empty square',p:'Four stars, nearly equal, with almost nothing inside. It is bigger than you expect: about one and a half fists on each side.',see:['Peg.a','Peg.b','And.a','Peg.g'],sh:'square',name:['Peg.a','Peg.b','Peg.g','And.a']},
+ {h:'Follow the princess',p:'From Alpheratz two steps along the line bring you to Mirach. Turn there, two small steps to the side, and look for a faint smudge: the Andromeda Galaxy. You need a dark sky.',see:['And.a','And.g','M31','Peg.b'],con:['And'],hop:['And.a','And.b','And.m','M31']},
+ {h:'Two and a half million years',p:DEEP.M31.t,see:['M31','And.b','And.g'],name:['M31']},
+ {story:'And'}]},
+{id:'cassiopeia',n:'Cassiopeia, the W',k:'stories',need:['square'],up:['Cas.a','Cas.e','Cas.b'],low:15,learn:['Cas'],s:[
+ {h:'Past Andromeda, to the north',p:'From the Square go through Andromeda towards the north and you meet five stars in a W or an M.',see:['And.a','Cas','And.b'],hop:['And.b','Cas.a'],con:['Cas']},
+ {h:'A second way to find north',p:'When the Big Dipper is down, Cassiopeia is up. The middle point of the W leans towards Polaris.',see:['Cas','UMi.a'],con:['Cas'],name:['UMi.a']},
+ {story:'Cas'}]},
+{id:'fomalhaut',n:'Fomalhaut, the lonely star',k:'stars',need:['square'],up:['Peg.a','PsA.a'],learn:['PsA.a','Cet.b'],s:[
+ {h:'Slide down the Square',p:'Go from Scheat to Markab and keep on south, about four and a half fists. One bright star sits alone: Fomalhaut.',see:['Peg.b','PsA.a','Cet.b'],sh:'square',hop:['Peg.b','Peg.a','PsA.a']},
+ {h:'The other side',p:'Do the same with the opposite edge, Alpheratz to Algenib, and you reach Diphda in the sea monster.',see:['And.a','Cet.b','PsA.a'],sh:'square',hop:['And.a','Peg.g','Cet.b']},
+ {star:'PsA.a'}]}
+];
+
+/* ---------- Astronomy ---------- */
+const D2R = Math.PI/180, R2D = 180/Math.PI;
+const sin = Math.sin, cos = Math.cos;
+const clamp = (x,a,b) => Math.min(b,Math.max(a,x));
+const dot = (a,b) => a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
+const cross = (a,b) => [a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+const unit = a => { const l=Math.hypot(a[0],a[1],a[2])||1; return [a[0]/l,a[1]/l,a[2]/l]; };
+const mul = (m,v) => [dot(m[0],v),dot(m[1],v),dot(m[2],v)];
+const tr = m => [0,1,2].map(i=>[m[0][i],m[1][i],m[2][i]]);
+const mm = (a,b) => { const t=tr(b); return a.map(r=>t.map(c=>dot(r,c))); };
+const sph = (ra,dec) => [cos(dec)*cos(ra),cos(dec)*sin(ra),sin(dec)];
+const sepDeg = (a,b) => Math.acos(clamp(dot(a,b),-1,1))*R2D;
+const jd = date => date.getTime()/86400000+2440587.5;
+
+function parsePos(s){
+  const m = s.match(/^(\d\d)(\d\d\.\d)([+-])(\d\d)(\d\d)$/);
+  return sph((+m[1]+m[2]/60)*15*D2R,(m[3]==='-'?-1:1)*(+m[4]+m[5]/60)*D2R);
+}
+/* Precession from J2000 to the date (IAU 1976) */
+function precession(T){
+  const s=D2R/3600, a=(2306.2181*T+0.30188*T*T)*s, z=(2306.2181*T+1.09468*T*T)*s, q=(2004.3109*T-0.42665*T*T)*s;
+  const ca=cos(a),sa=sin(a),cz=cos(z),sz=sin(z),cq=cos(q),sq=sin(q);
+  return [[cz*cq*ca-sz*sa,-cz*cq*sa-sz*ca,-cz*sq],[sz*cq*ca+cz*sa,-sz*cq*sa+cz*ca,-sz*sq],[sq*ca,-sq*sa,cq]];
+}
+/* J2000 vector -> local horizon (east, north, up) */
+function horizonMatrix(date,lat,lon){
+  const j=jd(date), T=(j-2451545)/36525;
+  const L=((280.46061837+360.98564736629*(j-2451545)+lon)%360)*D2R, f=lat*D2R;
+  const sL=sin(L),cL=cos(L),sf=sin(f),cf=cos(f);
+  return mm([[-sL,cL,0],[-sf*cL,-sf*sL,cf],[cf*cL,cf*sL,sf]],precession(T));
+}
+/* Planet orbits: JPL approximate elements, valid 1800 to 2050 */
+const ORBIT = {
+ Mercury:[0.38709927,0.00000037,0.20563593,0.00001906,7.00497902,-0.00594749,252.25032350,149472.67411175,77.45779628,0.16047689,48.33076593,-0.12534081],
+ Venus:[0.72333566,0.00000390,0.00677672,-0.00004107,3.39467605,-0.00078890,181.97909950,58517.81538729,131.60246718,0.00268329,76.67984255,-0.27769418],
+ Earth:[1.00000261,0.00000562,0.01671123,-0.00004392,-0.00001531,-0.01294668,100.46457166,35999.37244981,102.93768193,0.32327364,0,0],
+ Mars:[1.52371034,0.00001847,0.09339410,0.00007882,1.84969142,-0.00813131,-4.55343205,19140.30268499,-23.94362959,0.44441088,49.55953891,-0.29257343],
+ Jupiter:[5.20288700,-0.00011607,0.04838624,-0.00013253,1.30439695,-0.00183714,34.39644051,3034.74612775,14.72847983,0.21252668,100.47390909,0.20469106],
+ Saturn:[9.53667594,-0.00125060,0.05386179,-0.00050991,2.48599187,0.00193609,49.95424423,1222.49362201,92.59887831,-0.41897216,113.66242448,-0.28867794]
+};
+const OBL = 23.43928*D2R;
+const eclToEq = v => [v[0],v[1]*cos(OBL)-v[2]*sin(OBL),v[1]*sin(OBL)+v[2]*cos(OBL)];
+function helio(name,T){
+  const o=ORBIT[name], g=i=>o[i]+o[i+1]*T;
+  const a=g(0),e=g(2),I=g(4)*D2R,L=g(6),w=g(8),O=g(10)*D2R,M=(((L-w)%360)+540)%360-180, arg=w*D2R-O;
+  let E=M*D2R+e*sin(M*D2R);
+  for(let i=0;i<6;i++) E-=(E-e*sin(E)-M*D2R)/(1-e*cos(E));
+  const x=a*(cos(E)-e), y=a*Math.sqrt(1-e*e)*sin(E);
+  const cw=cos(arg),sw=sin(arg),cO=cos(O),sO=sin(O),cI=cos(I),sI=sin(I);
+  return [(cw*cO-sw*sO*cI)*x+(-sw*cO-cw*sO*cI)*y,(cw*sO+sw*cO*cI)*x+(-sw*sO+cw*cO*cI)*y,sw*sI*x+cw*sI*y];
+}
+/* Returns J2000 unit vectors and magnitudes for the Sun, Moon and naked-eye planets */
+function solarSystem(date){
+  const T=(jd(date)-2451545)/36525, E=helio('Earth',T), R=Math.hypot(...E), out={};
+  out.Sun={v:unit(eclToEq(E.map(x=>-x)))};
+  for(const n in PLANET){
+    if(n==='Moon') continue;
+    let p,d=0;
+    for(let i=0;i<2;i++){ p=helio(n,T-d*0.0057755183/36525).map((x,k)=>x-E[k]); d=Math.hypot(...p); }
+    const h=helio(n,T), r=Math.hypot(...h), i=Math.acos(clamp((r*r+d*d-R*R)/(2*r*d),-1,1))*R2D, b=5*Math.log10(r*d);
+    const mag={Mercury:-0.42+b+0.038*i-0.000273*i*i+2e-6*i**3,Venus:-4.4+b+0.0009*i+0.000239*i*i-6.5e-7*i**3,Mars:-1.52+b+0.016*i,Jupiter:-9.4+b+0.005*i,Saturn:-9.3+b+0.044*i}[n];
+    out[n]={v:unit(eclToEq(p)),mag,dist:d};
+  }
+  const s=(a,b)=>sin((a+b*T)*D2R), c=(a,b)=>cos((a+b*T)*D2R);
+  const lam=218.32+481267.881*T+6.29*s(135,477198.87)-1.27*s(259.3,-413335.36)+0.66*s(235.7,890534.22)+0.21*s(269.9,954397.74)-0.19*s(357.5,35999.05)-0.11*s(186.5,966404.03);
+  const bet=5.13*s(93.3,483202.02)+0.28*s(228.2,960400.89)-0.28*s(318.3,6003.15)-0.17*s(217.6,-407332.21);
+  const par=0.9508+0.0518*c(135,477198.87)+0.0095*c(259.3,-413335.36)+0.0078*c(235.7,890534.22)+0.0028*c(269.9,954397.74);
+  const mv=mul(tr(precession(T)),eclToEq(sph((lam%360)*D2R,bet*D2R)));
+  const elong=Math.acos(clamp(dot(mv,out.Sun.v),-1,1));
+  const sunLam=Math.atan2(-E[1],-E[0])*R2D+1.397*T;
+  out.Moon={v:mv,mag:-10,rad:1/sin(par*D2R),lit:(1-cos(elong))/2,wax:(((lam-sunLam)%360)+360)%360<180,age:(((lam-sunLam)%360)+360)%360};
+  return out;
+}
+/* Horizon vector for any object; the Moon is shifted for parallax */
+function toHorizon(M,v,rad){
+  const h=mul(M,v);
+  return rad ? unit([h[0]*rad,h[1]*rad,h[2]*rad-1]) : h;
+}
+const G = [[-0.0548755604,-0.8734370902,-0.4838350155],[0.4941094279,-0.4448296300,0.7469822445],[-0.8676661490,-0.1980763734,0.4559837762]];
+
+/* ---------- Objects ---------- */
+const OBJ = {}, STARS = [];
+for(const c in CON){
+  CON[c].id=c; CON[c].stars=[];
+  for(const e of CON[c].s.split(';')){
+    const f=e.trim().split(' '), id=c+'.'+f[0];
+    const o={id,kind:'star',con:c,name:f.slice(4).join(' '),v:parsePos(f[1]),mag:+f[2],ci:+f[3],h:[0,0,-1]};
+    OBJ[id]=o; STARS.push(o); CON[c].stars.push(o);
+  }
+}
+const GREEK={a:'Alpha',b:'Beta',g:'Gamma',d:'Delta',e:'Epsilon',z:'Zeta',h:'Eta',q:'Theta',i:'Iota',k:'Kappa',l:'Lambda',m:'Mu',n:'Nu',x:'Xi',o:'Omicron',p:'Pi',r:'Rho',s:'Sigma',t:'Tau',u:'Upsilon',f:'Phi',c:'Chi',y:'Psi',w:'Omega'};
+STARS.forEach(o=>{ const k=o.id.split('.')[1]; o.label=o.name||((GREEK[k[0]]||k)+' star of '+CON[o.con].n).replace(/^(\d+) star/,'Star $1'); });
+for(const k in DEEP) OBJ[k]={id:k,kind:'deep',name:DEEP[k].n,label:DEEP[k].n,v:parsePos(DEEP[k].p),mag:DEEP[k].mag,h:[0,0,-1]};
+for(const k in PLANET) OBJ[k]={id:k,kind:'planet',name:k,label:k==='Moon'?'the Moon':k,v:[1,0,0],mag:0,h:[0,0,-1]};
+const LINES={};
+for(const c in CON) LINES[c]=(CON[c].l||'').split(' ').filter(Boolean).map(p=>p.split('-').map(k=>OBJ[k.includes('.')?k:c+'.'+k]));
+for(const k in SHAPE) SHAPE[k].o=SHAPE[k].l.split('-').map(i=>OBJ[i]);
+/* Constellations count as objects too, placed at their middle */
+for(const c in CON) if(CON[c].l){
+  const m=unit([0,1,2].map(i=>CON[c].stars.reduce((s,o)=>s+o.v[i],0)));
+  OBJ[c]={id:c,kind:'con',name:CON[c].n,label:CON[c].n,v:m,mag:9,h:[0,0,-1]};
+}
+const CONS=Object.keys(CON).filter(c=>CON[c].l);
+const PLANETS=Object.keys(PLANET).filter(p=>p!=='Moon');
+
+/* ---------- Time and place ---------- */
+const PLACES={Colombo:[6.93,79.86],Kandy:[7.29,80.63],Galle:[6.03,80.22],Jaffna:[9.66,80.02],Trincomalee:[8.57,81.23],Anuradhapura:[8.31,80.40],'Nuwara Eliya':[6.95,80.79]};
+const place=()=>S.place==='mine'&&S.mine?S.mine:(PLACES[S.place]||PLACES.Colombo);
+let T=new Date(), live=false, M, SOL, sunAlt=-1;
+const matrixAt=d=>horizonMatrix(d,...place());
+const DAY=86400000;
+/* A "night" is named by its evening date; m = minutes after 18:00 */
+const nightStart=d=>{ const x=new Date(d); if(x.getHours()<12) x.setDate(x.getDate()-1); x.setHours(18,0,0,0); return x; };
+const atNight=(d,m)=>{ const x=nightStart(d); x.setMinutes(x.getMinutes()+m); return x; };
+const minutesOf=d=>Math.round((d-nightStart(d))/60000);
+const altDeg=(o,mat,sol)=>{
+  if(o.kind==='planet'){ const p=sol[o.id]; return Math.asin(toHorizon(mat,p.v,p.rad)[2])*R2D; }
+  return Math.asin(clamp(dot(mat[2],o.v),-1,1))*R2D;
+};
+function setTime(d,isLive){
+  T=d; live=!!isLive; M=matrixAt(d); SOL=solarSystem(d);
+  for(const k in PLANET){ const o=OBJ[k]; o.v=SOL[k].v; o.mag=SOL[k].mag; o.h=toHorizon(M,o.v,SOL[k].rad); }
+  for(const k in OBJ) if(OBJ[k].kind!=='planet') OBJ[k].h=mul(M,OBJ[k].v);
+  SOL.Sun.h=mul(M,SOL.Sun.v); sunAlt=Math.asin(SOL.Sun.h[2]);
+  dirty=true; if(window.onSkyTime) onSkyTime();
+}
+
+/* ---------- Camera ---------- */
+const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+const cam={az:90*D2R,alt:35*D2R,fov:80}; let fly=null, basis, K=1, W=1, H=1, DPR=1, CY=0, VH=1, dirty=true; /* CY, VH: middle and height of the clear area between the controls */
+const MAXFOV=130, MINFOV=9;
+function aim(){
+  const f=[cos(cam.alt)*sin(cam.az),cos(cam.alt)*cos(cam.az),sin(cam.alt)], r=[cos(cam.az),-sin(cam.az),0];
+  basis={f,r,u:cross(r,f)};
+  K=Math.min(W,VH)/2/(2*Math.tan(cam.fov*D2R/4));
+}
+function project(h){
+  const c=dot(h,basis.f); if(c<-0.6) return null;
+  const s=2*K/(1+c); return [W/2+s*dot(h,basis.r),CY-s*dot(h,basis.u)];
+}
+function unproject(x,y){
+  const X=(x-W/2)/K,Y=(CY-y)/K,q=X*X+Y*Y,{f,r,u}=basis;
+  return [0,1,2].map(i=>((4-q)*f[i]+4*X*r[i]+4*Y*u[i])/(4+q));
+}
+const lookAlt=a=>clamp(a,-4*D2R,89*D2R);
+function flyTo(az,alt,fov,ms=1100){
+  alt=lookAlt(alt); fov=clamp(fov,MINFOV,MAXFOV);
+  let da=((az-cam.az+Math.PI)%(2*Math.PI)+2*Math.PI)%(2*Math.PI)-Math.PI;
+  if(reduce.matches||ms===0){ Object.assign(cam,{az,alt,fov}); fly=null; dirty=true; return; }
+  fly={t0:performance.now(),ms,a:{...cam},da,alt,fov};
+}
+/* Frame a set of ids; constellations count by their stars */
+function targets(ids){
+  const out=[];
+  for(const i of ids||[]){
+    if(i==='*planet') out.push(...PLANETS.map(p=>OBJ[p]).filter(o=>o.h[2]>.1&&o.mag<2.2));
+    else if(CON[i]) out.push(...CON[i].stars.filter(o=>o.mag<4.3)); else if(OBJ[i]) out.push(OBJ[i]);
+  }
+  return out;
+}
+function frame(ids,ms){
+  let o=targets(ids); if(!o.length) return; const above=o.filter(x=>x.h[2]>-.01); if(above.length) o=above;
+  let c=unit([0,1,2].map(i=>o.reduce((s,x)=>s+x.h[i],0)));
+  for(let n=0;n<40;n++){ const far=o.reduce((a,b)=>dot(a.h,c)<dot(b.h,c)?a:b); c=unit(c.map((x,i)=>x+(far.h[i]-x)*.08)); }
+  const rad=Math.max(...o.map(x=>sepDeg(x.h,c)));
+  const pad=2.35;
+  flyTo(Math.atan2(c[0],c[1]),Math.asin(clamp(c[2],-1,1)),clamp(rad*pad+6,24,MAXFOV),ms);
+}
+
+/* ---------- Background: sky colour, Milky Way and hills (WebGL) ---------- */
+const glCan=document.getElementById('glow'), can=document.getElementById('stars'), ctx=can.getContext('2d');
+const FRAG=`precision highp float;
+uniform vec2 res;uniform float k,sun,cy;uniform vec3 f,r,u,sd;uniform mat3 gal;
+float hash(vec3 p){p=fract(p*.3183099+.1);p*=17.;return fract(p.x*p.y*p.z*(p.x+p.y+p.z));}
+float noise(vec3 x){vec3 i=floor(x),t=fract(x);t=t*t*(3.-2.*t);
+ return mix(mix(mix(hash(i),hash(i+vec3(1,0,0)),t.x),mix(hash(i+vec3(0,1,0)),hash(i+vec3(1,1,0)),t.x),t.y),
+ mix(mix(hash(i+vec3(0,0,1)),hash(i+vec3(1,0,1)),t.x),mix(hash(i+vec3(0,1,1)),hash(i+vec3(1,1,1)),t.x),t.y),t.z);}
+float fbm(vec3 p){float a=.5,s=0.;for(int i=0;i<5;i++){s+=a*noise(p);p=p*2.03+7.1;a*=.5;}return s;}
+float ridge(float a,float q){return .034+.018*sin(3.*a+1.+q)+.011*sin(7.*a+2.1*q)+.0055*sin(17.*a+q)+.0022*sin(41.*a+.5)+.001*sin(97.*a+q);}
+void main(){
+ vec2 p=(gl_FragCoord.xy-vec2(.5*res.x,cy))/k;float q=dot(p,p);
+ vec3 d=((4.-q)*f+4.*p.x*r+4.*p.y*u)/(4.+q);
+ float alt=asin(clamp(d.z,-1.,1.)),az=atan(d.x,d.y),up=max(alt,0.);
+ vec3 c=mix(vec3(.060,.112,.165),vec3(.013,.026,.066),pow(clamp(up/1.25,0.,1.),.55));
+ c+=vec3(.20,.115,.05)*exp(-up*9.);
+ float tw=smoothstep(-.31,.0,sun);
+ float near=.5+.5*dot(normalize(d.xy+1e-5),normalize(sd.xy+1e-5));
+ c+=tw*tw*(vec3(.10,.19,.36)*(1.-.45*up)+vec3(.75,.33,.12)*exp(-up*6.)*pow(near,3.));
+ float far=ridge(az,0.),nr=ridge(az*1.+2.2,1.7)*.62-.006,e=1.4/k;
+ vec3 g=gal*d;float b=asin(clamp(g.z,-1.,1.)),cl=g.x/max(length(g.xy),1e-4);
+ /* the costly noise runs only near the Milky Way and the Magellanic Clouds */
+ if(alt>far-e&&tw<.98&&(abs(b)<.62||(g.z<-.35&&g.y<-.4))){
+float n=fbm(g*3.2+3.),m=fbm(g*9.+11.);
+ float w=.105+.085*smoothstep(.2,1.,cl);
+ float bb=b+(n-.5)*.16;
+ float I=exp(-bb*bb/(w*w))*(.26+.74*pow(.5+.5*cl,1.6))*(.35+1.25*m);
+ I+=.85*exp(-(1.-g.x)*16.)*exp(-b*b/.035)*(.5+m);
+ float dust=smoothstep(.44,.66,fbm(g*vec3(5.,5.,9.)+vec3(2.,9.,4.)))*exp(-pow(b-.01+(n-.5)*.1,2.)/.0065)*smoothstep(-.35,.5,cl);
+ I*=1.-.82*dust;
+ I*=1.-.75*exp(-pow(distance(g,vec3(.545,-.8387,0.))/.055,2.));
+ float dim=(1.-tw)*smoothstep(.02,.42,alt);
+ vec3 mw=mix(vec3(.60,.71,.95),vec3(1.,.84,.66),smoothstep(-.1,.95,cl));
+ c+=mw*I*.46*dim;
+ float L=exp(-pow(distance(g,vec3(.153,-.8256,-.5432))/.060,2.))*(.5+m)+.6*exp(-pow(distance(g,vec3(.3869,-.6004,-.6984))/.032,2.));
+ c+=vec3(.75,.82,1.)*L*.26*dim;
+ vec3 cell=floor(g*300.);float s=hash(cell);
+ c+=mw*smoothstep(.9955,1.,s)*(I*.5+.035)*dim*(1.-smoothstep(.25,.5,length(fract(g*300.)-.5)));
+ }
+ c=mix(vec3(.030,.049,.078)+tw*vec3(.04,.06,.10),c,smoothstep(far-e,far+e,alt));
+ c=mix(vec3(.012,.020,.032)+tw*vec3(.01,.02,.03),c,smoothstep(nr-e,nr+e,alt));
+ c+=(hash(vec3(gl_FragCoord.xy,1.))-.5)/200.;
+ gl_FragColor=vec4(pow(c,vec3(.86)),1.);
+}`;
+const ridge=a=>.034+.018*sin(3*a+1)+.011*sin(7*a)+.0055*sin(17*a)+.0022*sin(41*a+.5)+.001*sin(97*a);
+let gl=null,U={};
+function initGL(){
+  gl=glCan.getContext('webgl',{antialias:false,alpha:false,preserveDrawingBuffer:true}); if(!gl) return;
+  const pr=gl.createProgram(), sh=(t,s)=>{ const o=gl.createShader(t); gl.shaderSource(o,s); gl.compileShader(o); if(!gl.getShaderParameter(o,gl.COMPILE_STATUS)) throw Error(gl.getShaderInfoLog(o)); gl.attachShader(pr,o); };
+  try{
+    sh(gl.VERTEX_SHADER,'attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}'); sh(gl.FRAGMENT_SHADER,FRAG);
+    gl.linkProgram(pr); gl.useProgram(pr);
+  }catch(e){ console.warn('Sky background unavailable:',e.message); gl=null; return; }
+  gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+  const a=gl.getAttribLocation(pr,'a'); gl.enableVertexAttribArray(a); gl.vertexAttribPointer(a,2,gl.FLOAT,false,0,0);
+  for(const n of ['res','k','cy','sun','f','r','u','sd','gal']) U[n]=gl.getUniformLocation(pr,n);
+}
+glCan.addEventListener('webglcontextlost',e=>{ e.preventDefault(); gl=null; });
+glCan.addEventListener('webglcontextrestored',()=>{ initGL(); dirty=true; });
+let sharp=0;
+function drawGlow(s){ /* s: pixels per CSS pixel, lower while the view moves */
+  if(!gl) return;
+  if(s!==sharp||glCan.width!==Math.round(W*s)){ sharp=s; glCan.width=Math.round(W*s); glCan.height=Math.round(H*s); } gl.viewport(0,0,glCan.width,glCan.height);
+  gl.uniform2f(U.res,glCan.width,glCan.height); gl.uniform1f(U.k,K*s); gl.uniform1f(U.cy,(H-CY)*s); gl.uniform1f(U.sun,sunAlt);
+  gl.uniform3fv(U.f,basis.f); gl.uniform3fv(U.r,basis.r); gl.uniform3fv(U.u,basis.u); gl.uniform3fv(U.sd,SOL.Sun.h);
+  const g=mm(G,tr(M)); /* horizon -> galactic */
+  gl.uniformMatrix3fv(U.gal,false,[g[0][0],g[1][0],g[2][0],g[0][1],g[1][1],g[2][1],g[0][2],g[1][2],g[2][2]]);
+  gl.drawArrays(gl.TRIANGLES,0,3);
+}
+
+/* ---------- Stars, lines and labels (2D) ---------- */
+/* Colour index to colour, slightly deepened so the difference can be seen on a screen */
+function starRGB(ci){
+  const s=[[-.3,[150,186,255]],[0,[196,216,255]],[.3,[236,240,255]],[.6,[255,244,226]],[1,[255,216,166]],[1.5,[255,182,112]],[1.9,[255,150,86]]];
+  for(let i=1;i<s.length;i++) if(ci<=s[i][0]||i===s.length-1){ const t=clamp((ci-s[i-1][0])/(s[i][0]-s[i-1][0]),0,1); return s[i-1][1].map((x,k)=>Math.round(x+(s[i][1][k]-x)*t)); }
+}
+const css=(c,a=1)=>`rgba(${c[0]},${c[1]},${c[2]},${a})`;
+const sprites={};
+function sprite(ci){
+  const k=Math.round(clamp(ci,-.3,1.9)*6); if(sprites[k]) return sprites[k];
+  const c=starRGB(k/6), s=document.createElement('canvas'); s.width=s.height=128; const x=s.getContext('2d');
+  const g=x.createRadialGradient(64,64,0,64,64,64);
+  g.addColorStop(0,'#fff');g.addColorStop(.09,'#fff');g.addColorStop(.15,css(c,.95));g.addColorStop(.24,css(c,.36));g.addColorStop(.5,css(c,.08));g.addColorStop(1,css(c,0));
+  x.fillStyle=g; x.fillRect(0,0,128,128); return sprites[k]=s;
+}
+const starSize=m=>clamp(7.2*Math.pow(10,-.135*m),1.35,10.5)*clamp(Math.pow(70/cam.fov,.3),.8,1.7)*clamp(Math.min(W,VH)/600,.58,1);
+/* What the lesson or quiz wants shown */
+const show={con:[],hop:null,shape:null,name:[],ring:null,pulse:null,ecl:false,quiz:false,t0:0};
+const layer={lines:true,names:true,red:false};
+const visible=o=>o.h[2]>sin(ridge(Math.atan2(o.h[0],o.h[1])))-.002;
+const slerp=(a,b,t)=>{ const w=Math.acos(clamp(dot(a,b),-1,1)); if(w<1e-5) return a; const s=sin(w); return a.map((x,i)=>(x*sin((1-t)*w)+b[i]*sin(t*w))/s); };
+function seg(a,b,t=1){ /* great-circle line with small gaps at the stars */
+  const w=sepDeg(a.h,b.h), n=Math.max(1,Math.ceil(w/5)), gap=clamp(7/K*R2D/w,0,.3); let pen=false;
+  for(let i=0;i<=n;i++){ const p=project(slerp(a.h,b.h,(gap+(1-2*gap)*i/n)*t)); if(!p){pen=false;continue;} pen?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1]); pen=true; }
+}
+function poly(lines,style,width,t=1){
+  ctx.beginPath(); let n=0,tot=lines.reduce((s,l)=>s+l.length-1,0)*t;
+  for(const l of lines) for(let i=1;i<l.length;i++){ if(n<tot&&(visible(l[i-1])||visible(l[i]))) seg(l[i-1],l[i],clamp(tot-n,0,1)); n++; }
+  ctx.strokeStyle=style; ctx.lineWidth=width; ctx.stroke();
+}
+let boxes=[], uiBoxes=[]; const widths=new Map();
+function label(txt,x,y,o={}){
+  ctx.font=`${o.w||500} ${o.s||14}px Figtree,system-ui,sans-serif`;
+  const wk=ctx.font+txt; let w=widths.get(wk); if(w===undefined){ w=ctx.measureText(txt).width; widths.set(wk,w); } const s=o.s||14;
+  const spots=o.c?[[x-w/2,y]]:[[x+(o.r||8),y+s*.35],[x-(o.r||8)-w,y+s*.35],[x-w/2,y-(o.r||8)-3],[x-w/2,y+(o.r||8)+s]];
+  for(const [X,Y] of spots){
+    const b=[X-3,Y-s,X+w+3,Y+4];
+    if(o.force&&uiBoxes.some(q=>b[0]<q[2]&&b[2]>q[0]&&b[1]<q[3]&&b[3]>q[1])) return;
+    if(!o.force&&(b[0]<2||b[2]>W-2||boxes.some(q=>b[0]<q[2]&&b[2]>q[0]&&b[1]<q[3]&&b[3]>q[1]))) continue;
+    boxes.push(b); ctx.lineWidth=3; ctx.strokeStyle='rgba(6,10,20,.72)'; ctx.lineJoin='round'; ctx.strokeText(txt,X,Y); ctx.fillStyle=o.f||'#dfe7f3'; ctx.fillText(txt,X,Y); return true;
+  }
+}
+function drawMoon(o,p){
+  const r=Math.max(9,.26*D2R*K), s=project(SOL.Sun.h)||null, m=SOL.Moon;
+  const q=project(slerp(o.h,SOL.Sun.h,.02)); const a=q?Math.atan2(q[1]-p[1],q[0]-p[0]):0;
+  const g=ctx.createRadialGradient(p[0],p[1],r*.8,p[0],p[1],r*5); g.addColorStop(0,`rgba(220,228,245,${.28*m.lit})`); g.addColorStop(1,'rgba(220,228,245,0)');
+  ctx.fillStyle=g; ctx.beginPath(); ctx.arc(p[0],p[1],r*5,0,7); ctx.fill();
+  ctx.save(); ctx.translate(p[0],p[1]); ctx.rotate(a); moonShape(ctx,r,m.lit); ctx.restore();
+}
+function moonShape(x,r,lit){ /* bright limb towards +x */
+  x.fillStyle='#2b3447'; x.beginPath(); x.arc(0,0,r,0,7); x.fill();
+  x.fillStyle='#f4f1e6'; x.beginPath(); x.arc(0,0,r,-Math.PI/2,Math.PI/2); const e=r*(1-2*lit); x.ellipse(0,0,Math.abs(e),r,0,Math.PI/2,-Math.PI/2,e>0); x.fill();
+}
+function drawStars(now){
+  ctx.setTransform(DPR,0,0,DPR,0,0); ctx.clearRect(0,0,W,H); boxes=uiBoxes.slice();
+  if(!gl){ const g=ctx.createLinearGradient(0,0,0,H); g.addColorStop(0,'#060b18'); g.addColorStop(1,'#14202f'); ctx.fillStyle=g; ctx.fillRect(0,0,W,H); }
+  const day=clamp((sunAlt*R2D+10)/10,0,1), vis=1-.72*day, still=reduce.matches;
+  const t=still?1:clamp((now-show.t0)/1400,0,1), ease=1-Math.pow(1-t,3);
+  ctx.lineCap='round';
+  if(layer.lines&&!show.quiz) for(const c of CONS) if(!show.con.includes(c)) poly(LINES[c],'rgba(140,172,220,.23)',1);
+  if(show.ecl){ /* path of the Sun, Moon and planets */
+    ctx.fillStyle='rgba(255,196,140,.8)';
+    for(let i=0;i<360;i+=2){ const h=mul(M,eclToEq([cos(i*D2R),sin(i*D2R),0])); if(h[2]<.05) continue; const p=project(h); if(p){ ctx.beginPath(); ctx.arc(p[0],p[1],1.3,0,7); ctx.fill(); } }
+  }
+  for(const c of show.con) poly(LINES[c],'rgba(169,201,255,.85)',1.8,ease);
+  if(show.shape) poly([SHAPE[show.shape].o],'rgba(169,201,255,.9)',2,ease);
+  /* horizon marks */
+  ['N','NE','E','SE','S','SW','W','NW'].forEach((n,i)=>{ const a=i*45*D2R, p=project([sin(a),cos(a),-.012]); if(p) label(n.length>1?n:{N:'North',E:'East',S:'South',W:'West'}[n],p[0],p[1]+14,{c:1,s:n.length>1?13:15,w:600,f:'#9db0cb',force:1}); });
+  const named=[];
+  for(const o of STARS){
+    if(!visible(o)) continue; const p=project(o.h); if(!p||p[0]<-30||p[1]<-30||p[0]>W+30||p[1]>H+30) continue;
+    o.p=p; let r=starSize(o.mag), a=clamp(1.2-.12*o.mag,.6,1)*vis;
+    if(!still&&o.mag<3.2){ const low=1-clamp(o.h[2]*1.4,0,.85); a*=1-low*.35*(.5+.5*sin(now*.006*(1+o.v[0]*.4)+o.v[1]*90)*sin(now*.0023+o.v[2]*50)); }
+    ctx.globalAlpha=a; const s=r*6.4; ctx.drawImage(sprite(o.ci),p[0]-s/2,p[1]-s/2,s,s); named.push(o);
+  }
+  ctx.globalAlpha=1;
+  for(const k in DEEP){ const o=OBJ[k]; if(!visible(o)) continue; const p=project(o.h); if(!p) continue; o.p=p;
+    const s=k==='M45'?1.2*D2R*K:Math.max(7,.55*D2R*K), g=ctx.createRadialGradient(p[0],p[1],0,p[0],p[1],s); g.addColorStop(0,`rgba(190,210,250,${.36*vis})`); g.addColorStop(1,'rgba(190,210,250,0)');
+    ctx.fillStyle=g; ctx.beginPath(); ctx.arc(p[0],p[1],s,0,7); ctx.fill(); }
+  for(const n of PLANETS){ const o=OBJ[n]; if(!visible(o)||o.mag>4) continue; const p=project(o.h); if(!p) continue; o.p=p;
+    const r=clamp(starSize(o.mag)*.62,2.6,6.5), g=ctx.createRadialGradient(p[0],p[1],0,p[0],p[1],r*4); g.addColorStop(0,PLANET[n].c+'88'); g.addColorStop(1,PLANET[n].c+'00');
+    ctx.fillStyle=g; ctx.beginPath(); ctx.arc(p[0],p[1],r*4,0,7); ctx.fill(); ctx.fillStyle=PLANET[n].c; ctx.beginPath(); ctx.arc(p[0],p[1],r,0,7); ctx.fill(); }
+  { const o=OBJ.Moon; if(visible(o)){ const p=project(o.h); if(p){ o.p=p; drawMoon(o,p); } } }
+  if(show.hop) drawHop(show.hop.map(i=>OBJ[i]),now,ease);
+  const mark=(o,c)=>{ const p=o&&visible(o)&&project(o.h); if(!p) return; const r=17+(still?0:2.5*sin(now*.005)); ctx.beginPath(); ctx.arc(p[0],p[1],r,0,7); ctx.strokeStyle=c; ctx.lineWidth=2; ctx.stroke(); };
+  if(show.ring) mark(OBJ[show.ring],'#ffb27a');
+  /* labels: lesson names first, then planets, then bright stars */
+  const said=new Set(), say=(o,f,w)=>{ if(said.has(o.id)||!visible(o)) return; const p=project(o.h); if(p&&p[0]>0&&p[0]<W&&p[1]>0&&p[1]<H){ said.add(o.id); label(o.name,p[0],p[1],{f,w,s:15,r:show.ring===o.id?24:Math.max(8,starSize(o.mag)*1.3)}); } };
+  if(!show.quiz){
+    [...(show.hop||[]),...show.name,show.ring].filter(Boolean).forEach(i=>OBJ[i]&&OBJ[i].name&&OBJ[i].kind!=='con'&&say(OBJ[i],'#ffd2ae',600));
+    if(layer.names){
+      [...PLANETS,'Moon'].forEach(n=>OBJ[n].mag<2.5&&say(OBJ[n],'#ffe3bd',600));
+      const lim=cam.fov>95?1.3:cam.fov>65?1.8:cam.fov>40?2.7:cam.fov>24?3.5:5;
+      named.filter(o=>o.name&&(o.mag<lim||(show.con.includes(o.con)&&o.mag<lim+.8))).sort((a,b)=>a.mag-b.mag).forEach(o=>say(o,'#dfe7f3',500));
+      if(cam.fov<55) for(const k in DEEP) say(OBJ[k],'#b9cbee',500);
+      const cons=CONS.filter(c=>show.con.includes(c)||(layer.lines&&cam.fov<105&&!show.con.length)); 
+      for(const c of cons){ const o=OBJ[c]; if(!visible(o)) continue; const p=project(o.h); if(p&&p[0]>40&&p[0]<W-40&&p[1]>70&&p[1]<H-90) label(CON[c].n,p[0],p[1],{c:1,s:show.con.includes(c)?17:14,w:show.con.includes(c)?600:450,f:show.con.includes(c)?'#a9c9ff':'#7f95b8'}); }
+    } else show.con.forEach(c=>{ const p=visible(OBJ[c])&&project(OBJ[c].h); if(p) label(CON[c].n,p[0],p[1],{c:1,s:17,w:600,f:'#a9c9ff'}); });
+  }
+  if(document.activeElement===can&&keyLook){ ctx.strokeStyle='#ffffffaa'; ctx.lineWidth=1.5; ctx.beginPath(); ctx.moveTo(W/2-9,CY);ctx.lineTo(W/2+9,CY);ctx.moveTo(W/2,CY-9);ctx.lineTo(W/2,CY+9);ctx.stroke(); }
+}
+function drawHop(o,now,t){
+  const len=[]; let tot=0; for(let i=1;i<o.length;i++){ const w=sepDeg(o[i-1].h,o[i].h); len.push(w); tot+=w; }
+  const at=d=>{ let i=0; while(i<len.length-1&&d>len[i]){ d-=len[i]; i++; } return project(slerp(o[i].h,o[i+1].h,clamp(d/len[i],0,1))); };
+  const end=tot*t; let pen=false; ctx.beginPath();
+  for(let d=0;d<=end;d+=.5){ const p=at(d); if(!p){pen=false;continue;} pen?ctx.lineTo(...p):ctx.moveTo(...p); pen=true; }
+  ctx.strokeStyle='#ffb27a'; ctx.lineWidth=2.4; ctx.setLineDash([2,8]); ctx.stroke(); ctx.setLineDash([]);
+  const tip=at(end), back=at(Math.max(0,end-1.2)); if(!tip||!back) return;
+  if(t>=1&&!reduce.matches){ const p=at(tot*((now*.00035)%1)); if(p){ ctx.fillStyle='#ffd9bb'; ctx.beginPath(); ctx.arc(p[0],p[1],3.6,0,7); ctx.fill(); } }
+  const a=Math.atan2(tip[1]-back[1],tip[0]-back[0]), x=tip[0]-13*cos(a), y=tip[1]-13*sin(a);
+  ctx.fillStyle='#ffb27a'; ctx.beginPath(); ctx.moveTo(x+4*cos(a),y+4*sin(a)); ctx.lineTo(x+11*cos(a+2.5),y+11*sin(a+2.5)); ctx.lineTo(x+11*cos(a-2.5),y+11*sin(a-2.5)); ctx.fill();
+}
+function resize(){
+  const b=document.getElementById('sky').getBoundingClientRect(); W=Math.max(1,b.width); H=Math.max(1,b.height); DPR=Math.min(devicePixelRatio||1,2);
+  can.width=W*DPR; can.height=H*DPR; dirty=true;
+  uiBoxes=[...document.querySelectorAll('.brand,.where,.tools,.zoom,.time')].map(e=>e.getBoundingClientRect()).filter(r=>r.width).map(r=>[r.left-b.left-4,r.top-b.top-4,r.right-b.left+4,r.bottom-b.top+4]);
+  const top=document.querySelector('.where').getBoundingClientRect().bottom-b.top, bot=document.querySelector('.time').getBoundingClientRect().top-b.top; CY=(top+bot)/2; VH=Math.max(80,bot-top);
+}
+let last=0, movedAt=0;
+function tick(now){
+  requestAnimationFrame(tick);
+  if(document.hidden) return;
+  if(fly){ const t=clamp((now-fly.t0)/fly.ms,0,1), e=t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2; cam.az=fly.a.az+fly.da*e; cam.alt=fly.a.alt+(fly.alt-fly.a.alt)*e; cam.fov=fly.a.fov+(fly.fov-fly.a.fov)*e; if(t>=1) fly=null; dirty=true; }
+  const settle=movedAt&&!dirty&&now-movedAt>140; if(!dirty&&!settle&&(reduce.matches?now-last<400:now-last<40)) return; /* twinkle at about 25 frames a second */
+  aim(); if(dirty){ drawGlow(.4); dirty=false; movedAt=now; } else if(settle){ drawGlow(Math.min(DPR,1)); movedAt=0; } drawStars(now); last=now;
+}
+
+/* ---------- Looking around ---------- */
+let keyLook=false; const ptr=new Map(); let moved=0, pinch=0;
+const at=e=>{ const b=can.getBoundingClientRect(); return [e.clientX-b.left,e.clientY-b.top]; };
+can.addEventListener('pointerdown',e=>{ can.setPointerCapture(e.pointerId); ptr.set(e.pointerId,at(e)); if(ptr.size===1) moved=0; else moved=99; pinch=0; fly=null; keyLook=false; });
+can.addEventListener('pointermove',e=>{
+  const o=ptr.get(e.pointerId); if(!o) return; const n=at(e);
+  if(ptr.size===1){ const dx=n[0]-o[0],dy=n[1]-o[1]; moved+=Math.abs(dx)+Math.abs(dy); if(moved>5){ cam.az-=dx/K/Math.max(.25,cos(cam.alt)); cam.alt=lookAlt(cam.alt+dy/K); dirty=true; } }
+  ptr.set(e.pointerId,n);
+  if(ptr.size===2){ const [a,b]=[...ptr.values()], d=Math.hypot(a[0]-b[0],a[1]-b[1]); if(pinch) zoomBy(pinch/d); pinch=d; }
+});
+const lift=e=>{ if(!ptr.delete(e.pointerId)) return; pinch=0; if(e.type==='pointerup'&&moved<=5&&!ptr.size) pick(...at(e),e.pointerType==='touch'?34:24); };
+can.addEventListener('pointerup',lift); can.addEventListener('pointercancel',lift);
+can.addEventListener('wheel',e=>{ e.preventDefault(); fly=null; zoomBy(Math.exp(clamp(e.deltaY,-120,120)*.0016)); },{passive:false});
+can.addEventListener('keydown',e=>{
+  const s=cam.fov*.08*D2R; keyLook=true;
+  if(e.key==='ArrowLeft') cam.az-=s; else if(e.key==='ArrowRight') cam.az+=s; else if(e.key==='ArrowUp') cam.alt=lookAlt(cam.alt+s); else if(e.key==='ArrowDown') cam.alt=lookAlt(cam.alt-s);
+  else if(e.key==='+'||e.key==='=') zoomBy(.85); else if(e.key==='-') zoomBy(1.18); else if(e.key==='Enter') pick(W/2,CY,60); else return;
+  e.preventDefault(); fly=null; dirty=true;
+});
+function zoomBy(f){ cam.fov=clamp(cam.fov*f,MINFOV,MAXFOV); dirty=true; }
+function pick(x,y,reach){
+  aim(); let best=null,bs=1e9;
+  for(const k in OBJ){ const o=OBJ[k]; if(o.kind==='con'||!visible(o)||(o.kind==='planet'&&o.mag>4)) continue; const p=project(o.h); if(!p) continue;
+    const d=Math.hypot(p[0]-x,p[1]-y); if(d>reach) continue; const s=d+Math.max(0,o.mag)*3.2-(o.kind==='planet'?8:0); if(s<bs){bs=s;best=o;} }
+  if(window.onPick) onPick(best);
+}
+
+/* ---------- Saved progress ---------- */
+const KEY='learnstar.v1';
+const S=Object.assign({place:'Colombo',mine:null,days:[5,6,0],mins:120,focus:['stars','patterns'],known:[],made:false,done:{},seen:{},box:{}},(()=>{ try{ return JSON.parse(localStorage.getItem(KEY))||{}; }catch(e){ return {}; } })());
+const save=()=>{ try{ localStorage.setItem(KEY,JSON.stringify(S)); }catch(e){} };
+const $=id=>document.getElementById(id), view=$('view');
+const LES=Object.fromEntries(LESSON.map(l=>[l.id,l]));
+
+/* ---------- Words ---------- */
+const clock=d=>{ const h=d.getHours(),m=d.getMinutes(); return (h%12||12)+':'+String(m).padStart(2,'0')+(h<12?' am':' pm'); };
+const dayName=(d,y)=>d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',...(y&&Math.abs(d-new Date())>300*DAY?{year:'numeric'}:{})});
+const hourName=m=>clock(atNight(new Date(2026,0,5,20),m)).replace(':00','');
+const DIR=['north','north-east','east','south-east','south','south-west','west','north-west'];
+const dirOf=h=>DIR[Math.round(((Math.atan2(h[0],h[1])*R2D+360)%360)/45)%8];
+const altOf=h=>Math.asin(clamp(h[2],-1,1))*R2D;
+function whereIs(h){
+  const a=altOf(h); if(a<0) return 'Below the horizon at this time';
+  if(a>75) return 'Almost straight overhead';
+  const f=Math.round(a/5)/2, n=f<1?'less than one fist':f===1?'1 fist':String(f).replace('.5','½')+' fists';
+  return `Face ${dirOf(h)}, ${n} above the horizon`;
+}
+const MONTH=['January','February','March','April','May','June','July','August','September','October','November','December'];
+function bestMonths(o){
+  const y=new Date().getFullYear(), a=MONTH.map((_,i)=>{ const d=atNight(new Date(y,i,15,20),S.mins); return altDeg(o,matrixAt(d)); }), top=Math.max(...a);
+  if(top<4) return null; const ok=a.map(x=>x>=Math.min(25,top*.7)); if(ok.every(Boolean)) return 'All year';
+  const s=ok.findIndex((x,i)=>x&&!ok[(i+11)%12]); let n=0; while(ok[(s+n)%12]) n++; return n===1?MONTH[s]:MONTH[s]+' to '+MONTH[(s+n-1)%12];
+}
+const nakOf=id=>NAKATH.find(n=>n[3].includes(id));
+const conGloss=c=>CON[c].m||'Constellation';
+
+/* ---------- The plan ---------- */
+/* After midnight, "tonight" means the coming evening once the chosen hour has passed */
+const tonight=()=>{ const now=new Date(), n=nightStart(now); if(now.getHours()<12&&minutesOf(now)>S.mins+90) n.setDate(n.getDate()+1); return n; };
+function lessonUp(l,d){
+  const mat=matrixAt(d), low=l.low||18; let sol;
+  return l.up.every(i=>{ if(i==='*planet'){ sol=solarSystem(d); return PLANETS.some(p=>sol[p].mag<1.4&&altDeg(OBJ[p],mat,sol)>15); } return altDeg(OBJ[i],mat)>=low; });
+}
+const moonBright=d=>{ const s=solarSystem(d), h=toHorizon(matrixAt(d),s.Moon.v,s.Moon.rad); return s.Moon.lit>.45&&h[2]>.05; };
+let planCache=null;
+/* Walk through the coming year night by night and give each free night the best lesson for that sky */
+function plan(){
+  if(planCache) return planCache;
+  const left=LESSON.filter(l=>!S.done[l.id]), got=new Set(Object.keys(S.done)), out={}, t0=tonight(), doneToday=Object.values(S.done).includes(+t0);
+  for(let i=doneToday?1:0;i<400&&left.length;i++){
+    const day=new Date(t0); day.setDate(day.getDate()+i);
+    if(i>0&&!S.days.includes(day.getDay())) continue;
+    const d=atNight(day,S.mins), later=new Date(+d+24*DAY); let best=null,bs=-1e9;
+    for(const l of left){
+      if(!l.need.every(n=>got.has(n))||!lessonUp(l,d)) continue;
+      let s=-LESSON.indexOf(l)*3; if(S.focus.includes(l.k)) s+=13; if(!lessonUp(l,later)) s+=22; if(l.dark&&moonBright(d)) s-=30;
+      if(s>bs){ bs=s; best=l; }
+    }
+    if(best){ out[best.id]=d; got.add(best.id); left.splice(left.indexOf(best),1); }
+  }
+  return planCache=out;
+}
+const replan=()=>{ planCache=null; save(); };
+/* When to show a lesson: tonight if it is up, else its planned night, else the next night or hour it is up */
+function lessonTime(l){
+  const d=atNight(tonight(),S.mins); if(lessonUp(l,d)) return d;
+  if(plan()[l.id]) return plan()[l.id];
+  for(const step of [0,-60,60,120,-120,240,360,480]) for(let i=0;i<365;i+=6){ const m=clamp(S.mins+step,60,690), x=atNight(new Date(+tonight()+i*DAY+3600000),m); if(lessonUp(l,x)) return x; }
+  return d;
+}
+function timeFor(o){ /* nearest good time for one object */
+  if(altDeg(o,M,SOL)>=15) return null;
+  const t0=nightStart(T), pref=S.mins; let best=null,bs=-1e9;
+  for(let m=60;m<=660;m+=30){ const d=atNight(t0,m), a=altDeg(o,matrixAt(d),SOL); if(a>18){ const s=-Math.abs(m-pref); if(s>bs){bs=s;best=d;} } }
+  if(best) return best;
+  for(let i=0;i<365;i+=7){ const d=atNight(new Date(+t0+i*DAY+3600000),pref), a=altDeg(o,matrixAt(d),o.kind==='planet'?solarSystem(d):SOL); if(a>bs){bs=a;best=d;} if(a>30) break; }
+  return best;
+}
+
+/* ---------- Small drawings ---------- */
+const TICK='<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.3 5 8.7l4.5-5.2"/></svg>';
+const hex=ci=>{ const c=starRGB(ci); return `rgb(${c})`; };
+function plate(c,w=160,h=120){ /* real chart of a constellation: north up, east left */
+  const mid=OBJ[c].v, e=unit(cross([0,0,1],mid)), n=cross(mid,e), pt=v=>{ const k=2/(1+dot(v,mid)); return [-dot(v,e)*k,-dot(v,n)*k]; };
+  const all=[...new Set([...CON[c].stars,...LINES[c].flat()])], P=new Map(all.map(o=>[o,pt(o.v)])), xs=[...P.values()].map(p=>p[0]), ys=[...P.values()].map(p=>p[1]);
+  const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys), k=Math.min((w-34)/(x1-x0||.01),(h-34)/(y1-y0||.01),900), at=o=>{ const p=P.get(o); return [(w/2+(p[0]-(x0+x1)/2)*k).toFixed(1),(h/2+(p[1]-(y0+y1)/2)*k).toFixed(1)]; };
+  const u=w/160;
+  return `<svg viewBox="0 0 ${w} ${h}" aria-hidden="true"><g fill="none" stroke="#5f7da8" stroke-width="${.8*Math.sqrt(u)}">${LINES[c].map(l=>`<polyline points="${l.map(o=>at(o).join()).join(' ')}"/>`).join('')}</g>${all.map(o=>{ const [x,y]=at(o), r=clamp(3.9-.62*o.mag,.8,4.6)*Math.sqrt(u); return `<circle cx="${x}" cy="${y}" r="${(r*2.3).toFixed(1)}" fill="${hex(o.ci)}" opacity=".13"/><circle cx="${x}" cy="${y}" r="${r.toFixed(1)}" fill="${hex(o.ci)}"/>`; }).join('')}</svg>`;
+}
+const swatch=o=>`<span class="dot" style="background:${o.kind==='star'?hex(o.ci):o.kind==='planet'?PLANET[o.id].c:'#a9c9ff'}"></span>`;
+const item=(o,small,right='')=>`<li><button class="item" data-act="open" data-k="${o.id}">${swatch(o)}<span><b>${o.name}</b><small>${small}</small></span><span class="r">${right}</span></button></li>`;
+
+/* ---------- Views ---------- */
+let tab='plan', stack=[], cur=null, L=null, Q=null, libTab='con', quiet=false;
+function render(html,focus=true){ view.innerHTML=html; view.scrollTop=0; if(focus&&!quiet) view.focus({preventScroll:true}); 
+  document.querySelectorAll('.nav button').forEach(b=>b.dataset.k===tab?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current')); }
+const tell=t=>{ $('live').textContent=''; setTimeout(()=>$('live').textContent=t,30); };
+function clearShow(){ Object.assign(show,{con:[],hop:null,shape:null,name:[],ring:null,ecl:false,quiz:false,t0:performance.now()}); }
+function go(t){
+  tab=t; stack=[]; L=null; Q=null; cur=null; clearShow();
+  ({plan:viewPlan,tonight:viewTonight,library:viewLibrary,practice:viewPractice})[t]();
+}
+const radio=(name,opts,val,type='radio')=>`<div class="opts">${opts.map(([v,t])=>`<label><input type="${type}" name="${name}" value="${v}" ${(type==='radio'?String(val)===String(v):val.map(String).includes(String(v)))?'checked':''}><span>${t}</span></label>`).join('')}</div>`;
+const KNOW=[['sirius','Sirius'],['pleiades','Pleiades'],['dipper','Big Dipper'],['crux','Southern Cross'],['scorpius','Scorpius']];
+function form(){
+  return `<form id="prefs" class="stack">
+  <fieldset><legend>What interests you most?</legend>${radio('focus',[['stars','Bright stars'],['patterns','Star patterns'],['planets','Planets'],['stories','Stories']],S.focus,'checkbox')}</fieldset>
+  <fieldset><legend>When do you usually look up?</legend>${radio('mins',[[60,'7 pm'],[120,'8 pm'],[180,'9 pm'],[240,'10 pm'],[630,'4:30 am']],S.mins)}</fieldset>
+  <fieldset><legend>Which evenings?</legend>${radio('days',[[1,'Mon'],[2,'Tue'],[3,'Wed'],[4,'Thu'],[5,'Fri'],[6,'Sat'],[0,'Sun']],S.days,'checkbox')}</fieldset>
+  ${S.made?'':`<fieldset><legend>Besides Orion, what can you already find?</legend>${radio('known',KNOW,S.known,'checkbox')}</fieldset>`}
+  <div><label class="lab" for="place">Where are you?</label><select id="place" name="place">${Object.keys(PLACES).map(p=>`<option ${S.place===p?'selected':''}>${p}</option>`).join('')}<option value="mine" ${S.place==='mine'?'selected':''}>Use my location</option></select><p class="small dim" id="placeMsg"></p></div>
+  <button class="btn" type="submit">${S.made?'Update my plan':'Make my plan'}</button></form>`;
+}
+function viewPlan(){
+  if(!S.made){
+    render(`<div class="stack"><h2>You know Orion. Learn the rest from there.</h2><p class="dim">Each lesson starts at something you can already find and hops to something new. Answer five questions and LearnStar fits the order to your sky and your evenings.</p>${form()}</div>`,false);
+    showOrion(); return;
+  }
+  const p=plan(), ids=Object.keys(p).sort((a,b)=>p[a]-p[b]), nd=LESSON.filter(l=>S.done[l.id]), rest=LESSON.filter(l=>!S.done[l.id]&&!p[l.id]), n=ids[0]&&LES[ids[0]], due=dueItems().length;
+  const isT=n&&+nightStart(p[n.id])===+tonight();
+  const row=(l,r,on)=>`<li><button class="item ${l===n?'now':''}" data-act="lesson" data-k="${l.id}"><span class="tick ${on?'on':''}">${on?TICK:''}</span><span><b>${l.n}</b>${S.seen[l.id]?'<small>Seen in the real sky</small>':l.dark&&!on?'<small>Best from a dark place</small>':''}</span><span class="r">${r}</span></button></li>`;
+  render(`<div class="stack">
+  ${n?`<section class="next"><p class="dim">${isT?'Tonight at '+hourName(S.mins):'Next: '+dayName(p[n.id],1)+' at '+hourName(S.mins)}</p><h2>${n.n}</h2><p class="dim" style="margin-bottom:1rem">${isT?'It is well placed in your sky.':'That is when it is well placed. You can also preview it now.'}</p><button class="btn" data-act="lesson" data-k="${n.id}">Start lesson</button></section>`:`<section class="next"><h2>${rest.length?'No more lessons fit your hour':'You have finished every lesson'}</h2><p class="dim">${rest.length?'Try another viewing time in your plan settings.':'Keep the names fresh with practice.'}</p></section>`}
+  ${due?`<button class="btn2" data-act="review">Review ${due} ${due===1?'name':'names'} due today</button>`:''}
+  <div><div class="row" style="justify-content:space-between;margin-bottom:.45rem"><h3>Your plan</h3><span class="dim small">${nd.length} of ${LESSON.length} lessons done</span></div><div class="bar"><i style="width:${nd.length/LESSON.length*100}%"></i></div></div>
+  <ol class="list">${ids.map(i=>row(LES[i],dayName(p[i],1))).join('')}${rest.map(l=>row(l,'Not up at this hour')).join('')}</ol>
+  ${nd.length?`<h3>Done</h3><ol class="list">${nd.map(l=>row(l,'Repeat',1)).join('')}</ol>`:''}
+  <details><summary>Change my plan</summary><div style="padding-top:.8rem">${form()}</div></details>
+  <details><summary>About this sky map</summary><p class="dim small">Star positions are for the year 2000, corrected to the date shown. Planets use NASA JPL's approximate orbits and the Moon a short formula, good to about half a degree. The fine grain in the Milky Way and the hills are decoration. Times follow this device's clock. Distances are rounded; far ones are uncertain. Your progress stays in this browser.</p><button class="link" data-act="reset">Clear my progress</button></details></div>`,false);
+  if(n) showOrion();
+}
+function showOrion(){ clearShow(); if(altOf(OBJ['Ori.e'].h)>8){ show.con=['Ori']; frame(['Ori'],1800); } }
+
+/* Lessons */
+function startLesson(id){
+  const l=LES[id], d=lessonTime(l); clearShow(); Q=null; tab='plan';
+  L={l,i:0,qs:l.learn.map(i=>({id:i,type:OBJ[i].kind==='con'?'con':'tap'})),note:''};
+  if(+nightStart(d)!==+tonight()) L.note=`This is not well placed tonight at ${hourName(S.mins)}, so the map shows ${dayName(d,1)}, ${clock(d)}.`;
+  setTime(d); lessonStep();
+}
+function lessonStep(){
+  const {l,i}=L, n=l.s.length, total=n+L.qs.length; clearShow();
+  const top=`<div class="steps" role="img" aria-label="Step ${Math.min(i+1,total)} of ${total}">${Array.from({length:total},(_,k)=>`<i class="${k<=i?'on':''}"></i>`).join('')}</div>`;
+  if(i>=total) return lessonEnd();
+  if(i>=n){ ask(L.qs[i-n],top,()=>{ L.i++; lessonStep(); }); return; }
+  const s=l.s[i]; let h=s.h,p=s.p,extra='';
+  if(s.star){ const o=OBJ[s.star],x=STAR[s.star]; h=o.name; p=x.t; extra=`<dl class="facts"><dt>Say</dt><dd>${x.say}</dd><dt>Name</dt><dd>${x.mean}</dd><dt>Distance</dt><dd>${x.ly} light years</dd></dl>`; show.ring=s.star; show.name=[s.star]; frame([s.star,...near(o)]); }
+  else if(s.story){ h=`The story of ${CON[s.story].n}`; p=CON[s.story].t; extra=`<div class="hero">${plate(s.story,360,230)}</div>`; show.con=[s.story]; frame([s.story]); }
+  else if(s.planets){
+    const up=PLANETS.map(q=>OBJ[q]).filter(o=>altOf(o.h)>5&&o.mag<2); h=up.length===1?'One planet is up':up.length+' planets are up';
+    p='Here is where to look at the time on the map.'; extra=`<ul class="list">${up.map(o=>item(o,whereIs(o.h)+'. '+PLANET[o.id].sp)).join('')}</ul>`; show.name=up.map(o=>o.id); frame(['*planet','Ori.e'].filter(x=>x!=='Ori.e'||OBJ[x].h[2]>.15));
+  }
+  else { show.con=s.con||[]; show.hop=s.hop||null; show.shape=s.sh||null; show.name=s.name||[]; show.ecl=!!s.ecl; if(s.sh) show.name=show.name.concat(SHAPE[s.sh].o.filter(o=>o.name).map(o=>o.id)); frame(s.see); }
+  render(`<div class="stack">${top}${i===0?`<p class="dim">${l.n}</p>`:''}<h2>${h}</h2>${p.startsWith('<')?`<div>${p}</div>`:`<p>${p}</p>`}${extra}${i===0&&L.note?`<p class="say small">${L.note}</p>`:''}<div class="row"><button class="btn" data-act="step" data-k="1">${i===n-1?(L.qs.length?'Test me':'Finish'):'Next'}</button>${i?'<button class="btn2" data-act="step" data-k="-1">Back</button>':''}<button class="btn2" data-act="tab" data-k="plan">Leave lesson</button></div></div>`);
+}
+const near=o=>STARS.filter(s=>s!==o&&s.mag<2.2&&sepDeg(s.v,o.v)<26).slice(0,3).map(s=>s.id);
+function lessonEnd(){
+  const id=L.l.id; S.done[id]=S.done[id]||+tonight(); L.l.learn.forEach(i=>S.box[i]=S.box[i]||{b:0,due:+tonight()+DAY}); replan();
+  const p=plan(), nx=Object.keys(p).sort((a,b)=>p[a]-p[b])[0]; show.con=L.l.learn.filter(i=>CON[i]); show.name=L.l.learn.filter(i=>!CON[i]); if(L.l.learn.length) frame(L.l.learn);
+  render(`<div class="stack"><h2>Lesson done: ${L.l.n}</h2><p>${L.l.learn.length?`You added ${L.l.learn.map(i=>OBJ[i].name).join(', ').replace(/, ([^,]*)$/,' and $1')} to your sky. They come back for a short review tomorrow, then at longer gaps.`:'Try it on the next clear evening.'}</p>
+  <p class="say">${L.note?`Look for it in the real sky from ${dayName(T,1)}, around ${clock(T)}.`:'Now step outside and find it for real.'} Give your eyes ten minutes in the dark, and use Red light if you take this screen with you.</p>
+  <div class="row"><button class="btn" data-act="seen" data-k="${id}">I saw it outside</button><button class="btn2" data-act="tab" data-k="plan">Back to my plan</button></div>${nx?`<p class="dim">Next: ${LES[nx].n}, ${dayName(p[nx],1)}.</p>`:''}</div>`);
+}
+
+/* Questions, shared by lessons and practice */
+const same=(o,id)=>o&&(o.id===id||o.con===id||(id==='M45'&&/^Tau\.(h|17|19|20|23|27)$/.test(o.id)));
+function ask(q,top,next){
+  const o=OBJ[q.id]; clearShow(); Q={...q,o,next,tries:0,over:false}; show.quiz=true;
+  const t=timeFor(o); if(t) setTime(t);
+  if(q.type==='tap'){
+    const a=Math.atan2(o.h[0],o.h[1])+(Math.random()-.5)*.35, al=Math.asin(o.h[2])+(Math.random()-.5)*.25; flyTo(a,Math.max(al,.2),78);
+    render(`<div class="stack">${top}<h2>Tap ${o.label} on the sky</h2><p class="dim">Names and lines are hidden. Drag to look around.</p><div class="say" id="fb"></div><div class="row" id="qr"><button class="btn2" data-act="reveal">Show me</button></div></div>`);
+  } else {
+    let pool, h;
+    if(q.type==='con'){ show.con=[o.id]; frame([o.id]); h='Which constellation is this?'; pool=CONS.filter(c=>c!==o.id).map(c=>OBJ[c]); }
+    else { show.ring=o.id; frame([o.id,...near(o)]); h='Which star is circled?'; pool=STARS.filter(s=>s!==o&&s.name&&s.mag<1.7); }
+    const opts=[o,...shuffle(pool).slice(0,3)]; 
+    render(`<div class="stack">${top}<h2>${h}</h2><div class="ans">${shuffle(opts).map(x=>`<button data-act="answer" data-k="${x.id}">${x.name}</button>`).join('')}</div><div class="say" id="fb"></div><div class="row" id="qr"></div></div>`);
+  }
+}
+const shuffle=a=>{ a=[...a]; for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; };
+function feedback(t){ const f=$('fb'); if(f) f.textContent=t; tell(t); }
+const GAP=[1,3,7,14,30,60];
+function settle(ok){
+  Q.over=true; Q.ok=ok; const id=Q.id, b=S.box[id];
+  if(b){ b.b=ok?Math.min(b.b+1,GAP.length-1):0; b.due=+tonight()+GAP[b.b]*DAY; } else if(!L&&ok) S.box[id]={b:0,due:+tonight()+DAY};
+  save(); show.quiz=false; show.t0=performance.now(); if(Q.o.kind==='con') show.con=[id]; else { show.ring=id; show.name=[id]; if(Q.o.con) show.con=[Q.o.con]; }
+  if(!ok) frame(Q.o.kind==='con'?[id]:[id,...near(Q.o)]);
+  if(P) P.right+=ok?1:0;
+  $('qr').innerHTML='<button class="btn" data-act="qnext">Continue</button>'; $('qr').firstChild.focus({preventScroll:true}); $('qr').scrollIntoView({block:'nearest'});
+}
+function hint(o){ if(o.kind==='con') return CON[o.id].f; const x=o.kind==='star'&&LESSON.flatMap(l=>l.s).find(s=>s.hop&&s.hop[s.hop.length-1]===o.id); return x?x.p:o.con?'It belongs to '+CON[o.con].n+'. '+CON[o.con].f:DEEP[o.id]?DEEP[o.id].k+'.':''; }
+function answerTap(o){
+  if(!o) return;
+  if(same(o,Q.id)){ feedback(`Yes, that is ${Q.o.label}.`); settle(Q.tries===0); return; }
+  Q.tries++; const who=o.name?`That is ${o.label}.`:'That is a fainter star.';
+  if(Q.tries>=2){ feedback(`${who} ${Q.o.name} is now marked. ${hint(Q.o)}`); settle(false); } else feedback(`${who} Try once more.`);
+}
+
+/* Practice */
+let P=null;
+const dueItems=()=>Object.keys(S.box).filter(i=>OBJ[i]&&S.box[i].due<=+tonight()+3600000);
+function viewPractice(){
+  P=null; const due=dueItems().length, all=Object.keys(S.box).length;
+  render(`<div class="stack"><h2>Practice</h2><p class="dim">Eight quick questions. Names you miss come back sooner; names you know come back later.</p>
+  <section class="next"><h3>${all?`${all} ${all===1?'name':'names'} in your review set`:'Your review set is empty'}</h3><p class="dim" style="margin:.3rem 0 1rem">${due?due+' due today.':all?'Nothing is due today. You can still practise.':'Finish a lesson to fill it.'}</p>${all?'<button class="btn" data-act="review">Review my names</button>':'<button class="btn" data-act="tab" data-k="plan">Go to my plan</button>'}</section>
+  <section class="stack"><h3>Try the whole sky</h3><p class="dim">Bright stars and patterns that are up at the time on the map, whether or not you have met them.</p><button class="btn2" data-act="quizall">Start a sky quiz</button></section></div>`,false);
+}
+function startPractice(ids){
+  P={qs:shuffle(ids).slice(0,8).map(i=>({id:i,type:OBJ[i].kind==='con'?'con':OBJ[i].kind==='star'&&Math.random()<.45?'name':'tap'})),i:0,right:0}; tab='practice'; L=null; practiceStep();
+}
+function practiceStep(){
+  if(P.i>=P.qs.length){ clearShow(); Q=null; const n=P.qs.length,r=P.right; render(`<div class="stack"><h2>${r} of ${n} right first time</h2><p class="dim">${r===n?'Every one. Try the whole sky next.':r>=n/2?'Good going. The ones you missed will come back tomorrow.':'That is how it starts. Repeat the lesson for the ones you missed, then try again.'}</p><div class="row"><button class="btn" data-act="tab" data-k="practice">Back to practice</button><button class="btn2" data-act="tab" data-k="plan">My plan</button></div></div>`); P=null; return; }
+  const top=`<div class="steps" role="img" aria-label="Question ${P.i+1} of ${P.qs.length}">${P.qs.map((_,k)=>`<i class="${k<=P.i?'on':''}"></i>`).join('')}</div>`;
+  ask(P.qs[P.i],top,()=>{ P.i++; practiceStep(); });
+}
+
+/* Tonight */
+const PHASE=a=>a<12||a>348?'New Moon':a<80?'Waxing crescent':a<100?'First quarter':a<168?'Waxing gibbous':a<=192?'Full Moon':a<260?'Waning gibbous':a<280?'Last quarter':'Waning crescent';
+let riseKey='',riseVal=null;
+function riseSet(){
+  const n=nightStart(T), key=+n+S.place+(S.mine||''); if(key===riseKey) return riseVal; riseKey=key; const out={};
+  for(let m=0;m<=720;m+=10){ const d=atNight(n,m), s=solarSystem(d), mat=matrixAt(d); for(const p in PLANET){ const a=altDeg(OBJ[p],mat,s)>0, r=out[p]=out[p]||{was:a,start:a}; if(a!==r.was){ r[a?'rise':'set']=d; r.was=a; } } }
+  return riseVal=out;
+}
+function riseText(o){ const r=riseSet()[o.id], up=altOf(o.h)>0; if(up) return r.set&&r.set>T?'Sets '+clock(r.set):'Up until dawn'; return r.rise&&r.rise>T?'Rises '+clock(r.rise):r.set?'Set at '+clock(r.set):'Not up tonight'; }
+function viewTonight(){
+  const m=SOL.Moon, mo=OBJ.Moon, nk=NAKATH.filter(n=>n[3].length).map(n=>[Math.min(...n[3].map(i=>sepDeg(OBJ[i].v,mo.v))),n]).sort((a,b)=>a[0]-b[0])[0][1];
+  const pl=PLANETS.map(p=>OBJ[p]).filter(o=>o.mag<2.5).sort((a,b)=>(b.h[2]>0)-(a.h[2]>0)||a.mag-b.mag);
+  const st=STARS.filter(o=>o.name&&o.mag<1.4&&altOf(o.h)>8).sort((a,b)=>a.mag-b.mag).slice(0,7), cn=CONS.filter(c=>altOf(OBJ[c].h)>28).sort((a,b)=>light(b)-light(a)).slice(0,6);
+  const same=+nightStart(T)===+tonight();
+  const keep=view.scrollTop, was=tab==='tonight'&&view.querySelector('#tn');
+  render(`<div class="stack" id="tn"><div><h2>${same?'Tonight':dayName(T,1)} at ${clock(T)}</h2><p class="dim">Move the time bar and this list follows.</p></div>
+  <section class="next"><button class="row" style="background:none;border:0;padding:0;text-align:left;flex-wrap:nowrap;gap:1rem" data-act="open" data-k="Moon"><canvas class="moon" id="mc" width="134" height="134"></canvas><span><b style="font-weight:600">${PHASE(m.age)}, ${Math.round(m.lit*100)}% lit</b><br><span class="dim">${riseText(mo)}. Closest nakath stars: <span lang="si">${nk[0]}</span> ${nk[1]}</span></span></button></section>
+  <h3>Planets</h3><ul class="list">${pl.map(o=>item(o,altOf(o.h)>0?whereIs(o.h):'Below the horizon now',riseText(o))).join('')}</ul>
+  <h3>Brightest stars up now</h3><ul class="list">${st.map(o=>item(o,whereIs(o.h),CON[o.con].n)).join('')}</ul>
+  <h3>Patterns high in the sky</h3><div class="plates">${cn.map(card).join('')||'<p class="dim">Nothing well placed. Try another time.</p>'}</div></div>`,!was);
+  if(was) view.scrollTop=keep;
+  const x=$('mc').getContext('2d'); x.translate(67,67); if(!m.wax) x.rotate(Math.PI); moonShape(x,60,m.lit);
+}
+const light=c=>CON[c].stars.reduce((s,o)=>s+Math.pow(10,-.4*o.mag),0);
+const card=c=>`<button class="plate" data-act="open" data-k="${c}">${plate(c)}<b>${CON[c].n}</b><small>${conGloss(c)}</small></button>`;
+
+/* Stories */
+let query='';
+function viewLibrary(){
+  render(`<div class="stack"><h2>Stories and stars</h2><input class="search" id="q" type="search" placeholder="Find a star, planet or pattern" aria-label="Find a star, planet or pattern" value="${query.replace(/"/g,'&quot;')}"><div id="lt">${radio('lib',[['con','Patterns'],['star','Stars'],['more','Planets and more'],['nak','Nakath']],libTab)}</div><div id="lib"></div></div>`,false); libList();
+}
+function libList(){
+  const q=query.trim().toLowerCase(), hit=o=>o.name.toLowerCase().includes(q), box=$('lib'); if(!box) return; $('lt').hidden=!!q;
+  if(q){ const cs=CONS.filter(c=>hit(OBJ[c])||CON[c].m.toLowerCase().includes(q)), nk=NAKATH.filter(n=>n[3].length&&(n[1]+' '+n[2]+' '+n[0]).toLowerCase().includes(q));
+    const r=[...cs.map(c=>item(OBJ[c],conGloss(c))),...nk.map(n=>item(OBJ[n[3][0]],`Nakath ${n[1]}`)),...[...Object.keys(PLANET),...Object.keys(DEEP)].map(i=>OBJ[i]).filter(hit).map(o=>item(o,DEEP[o.id]?DEEP[o.id].k:o.id==='Moon'?'Our Moon':'Planet')),...STARS.filter(o=>o.name&&hit(o)).sort((a,b)=>a.mag-b.mag).map(o=>item(o,'Star in '+CON[o.con].n))];
+    box.innerHTML=r.length?`<ul class="list">${r.slice(0,40).join('')}</ul>`:'<p class="dim">No match. Check the spelling, or browse the lists.</p>'; return; }
+  if(libTab==='con') box.innerHTML=`<div class="plates">${[...CONS].sort((a,b)=>(b==='Ori')-(a==='Ori')||light(b)-light(a)).map(card).join('')}</div>`;
+  else if(libTab==='star') box.innerHTML=`<ul class="list">${Object.keys(STAR).map(i=>OBJ[i]).sort((a,b)=>a.mag-b.mag).map(o=>item(o,'Star in '+CON[o.con].n,STAR[o.id].ly.replace(/^(about|roughly|perhaps) /,'')+' ly')).join('')}</ul>`;
+  else if(libTab==='more') box.innerHTML=`<ul class="list">${Object.keys(PLANET).map(i=>item(OBJ[i],i==='Moon'?'Our Moon':'Planet')).join('')}${Object.keys(DEEP).map(i=>item(OBJ[i],DEEP[i].k)).join('')}</ul>`;
+  else box.innerHTML=`<p class="dim" style="margin-bottom:.8rem">The Moon visits one nakath a day. Tap one to see its traditional star or stars.</p><ol class="list">${NAKATH.map((n,k)=>`<li>${n[3].length?`<button class="item" data-act="open" data-k="${n[3][0]}">`:'<div class="item">'}<span class="dim">${k+1}</span><span><b><span lang="si">${n[0]}</span> ${n[1]}</b><small>${n[2]}</small></span><span class="r">${n[3].length?(n[3].length>1&&OBJ[n[3][0]].con?CON[OBJ[n[3][0]].con].n:OBJ[n[3][0]].name||CON[OBJ[n[3][0]].con].n):'Zeta Piscium, faint'}</span>${n[3].length?'</button>':'</div>'}</li>`).join('')}</ol>`;
+}
+const bright=m=>m<-3?'Far brighter than any star':m<0.05?'Among the very brightest':m<1.5?'Very bright':m<2.6?'Easy to see, even from a town':m<3.7?'Needs a fairly dark sky':'Faint, needs a dark sky';
+function openObj(id,push=true){
+  const o=OBJ[id]; if(!o) return; if(push&&!(cur===id)) stack.push(cur||tab); cur=id; L=null; Q=null; P=null; clearShow();
+  if(o.kind==='con') show.con=[id]; else { show.ring=id; show.name=[id]; if(o.con&&LINES[o.con]) show.con=[o.con]; }
+  const up=altOf(o.h)>3; if(up) frame(o.kind==='con'?[id]:[id,...near(o)]);
+  const c=CON[id], x=STAR[id], nk=nakOf(id), f=[];
+  if(x) f.push(['Say',x.say],['Name',x.mean],['Distance',x.ly+' light years']);
+  if(o.kind!=='con'&&id!=='Moon') f.push(['Brightness',bright(o.mag)]);
+  if(o.kind==='star') f.push(['Colour',o.ci<0?'Blue-white, very hot':o.ci<.3?'White':o.ci<.8?'Yellow-white':o.ci<1.3?'Golden orange':'Orange-red, cooler']);
+  if(o.kind==='planet'&&SOL[id].dist) f.push(['Distance now',(SOL[id].dist*149.5978707).toFixed(0)+' million km']);
+  if(nk) f.push(['Nakath',`<span lang="si">${nk[0]}</span> ${nk[1]} (${nk[2]})`]);
+  if(o.kind!=='planet'){ const b=bestMonths(o); f.push([`Best at ${hourName(S.mins)}`,b||'Never high enough from here']); }
+  const kind=o.kind==='con'?c.m:o.kind==='star'?'Star in '+CON[o.con].n:o.kind==='deep'?DEEP[id].k:id==='Moon'?PHASE(SOL.Moon.age)+', '+Math.round(SOL.Moon.lit*100)+'% lit':'Planet';
+  const story=c?c.t:x?x.t:DEEP[id]?DEEP[id].t:PLANET[id]?PLANET[id].t+' '+PLANET[id].sp:`One of the stars that draw ${CON[o.con].n}.`;
+  render(`<div class="stack"><button class="link" data-act="back">Back</button>${c?`<div class="hero">${plate(id,360,240)}</div>`:''}<div><h2>${o.name||o.label}</h2><p class="dim">${kind}</p></div>
+  <div class="say"><p>${whereIs(o.h)}${up?'':'.'}</p>${up?'':`<button class="link" data-act="when" data-k="${id}">Show it when it is up</button>`}</div>
+  <p>${story}</p>${c?`<h3>How to spot it</h3><p>${c.f}</p>`:''}${f.length?`<dl class="facts">${f.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl>`:''}
+  ${c?(s=>s.length?`<h3>Named stars</h3><ul class="list">${s.map(s=>item(s,STAR[s.id]?STAR[s.id].mean:bright(s.mag))).join('')}</ul>`:'')([...c.stars].filter(s=>s.name).sort((a,b)=>a.mag-b.mag).slice(0,9)):o.con&&CON[o.con].t?`<button class="btn2" data-act="open" data-k="${o.con}">Read the story of ${CON[o.con].n}</button>`:''}</div>`);
+}
+
+/* ---------- Events ---------- */
+window.onPick=o=>{ if(Q){ if(Q.type==='tap'&&!Q.over) answerTap(o); return; } if(o&&!L) openObj(o.id); else if(o&&L){ show.name=[...new Set([...show.name,o.id])]; } };
+let tnTimer=0;
+window.onSkyTime=()=>{
+  const m=clamp(minutesOf(T),0,720), n=nightStart(T); $('slide').value=m; $('slide').setAttribute('aria-valuetext',clock(T)); $('clock').textContent=clock(T);
+  $('date').value=`${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,'0')}-${String(n.getDate()).padStart(2,'0')}`;
+  $('where').textContent=`${S.place==='mine'?'Your location':S.place}, ${dayName(T,1)}, ${clock(T)}${live?' (now)':''}`;
+  if(tab==='tonight'&&!cur){ clearTimeout(tnTimer); tnTimer=setTimeout(()=>tab==='tonight'&&!cur&&viewTonight(),120); }
+};
+function goNow(){ const d=new Date(), h=d.getHours(); if(h>=18||h<6){ setTime(d,true); return true; } setTime(atNight(tonight(),S.mins)); return false; }
+$('slide').addEventListener('input',e=>setTime(atNight(nightStart(T),+e.target.value)));
+$('date').addEventListener('change',e=>{ const [y,m,d]=e.target.value.split('-').map(Number); if(y>1800&&y<2050) setTime(atNight(new Date(y,m-1,d,20),minutesOf(T))); else onSkyTime(); });
+const SHEET=['47dvh','82dvh','26dvh']; let sheet=0;
+const ACT={
+  tab:k=>go(k), lesson:k=>startLesson(k), open:k=>openObj(k),
+  layer:(k,b)=>{ layer[k]=!layer[k]; b.setAttribute('aria-pressed',layer[k]); document.body.classList.toggle('red',layer.red); },
+  zoom:k=>{ flyTo(cam.az,cam.alt,cam.fov*k,260); }, now:()=>{ if(!goNow()) tell('It is daytime, so the map shows tonight.'); },
+  step:k=>{ L.i=Math.max(0,L.i+ +k); lessonStep(); }, seen:k=>{ S.seen[k]=1; save(); go('plan'); },
+  back:()=>{ const p=stack.pop()||tab; cur=null; OBJ[p]?openObj(p,false):go(p); },
+  when:k=>{ const t=timeFor(OBJ[k]); if(t) setTime(t); openObj(k,false); frame(OBJ[k].kind==='con'?[k]:[k,...near(OBJ[k])]); },
+  review:()=>{ const d=dueItems(); startPractice(d.length?d:Object.keys(S.box).filter(i=>OBJ[i])); },
+  quizall:()=>startPractice([...STARS.filter(o=>o.name&&o.mag<1.7&&altOf(o.h)>12).map(o=>o.id),...CONS.filter(c=>altOf(OBJ[c].h)>25&&light(c)>.25)]),
+  answer:(k,b)=>{ if(Q.over) return; const ok=k===Q.id; b.classList.add(ok?'good':'bad'); view.querySelectorAll('.ans button').forEach(x=>{ if(x.dataset.k===Q.id) x.classList.add('good'); x.disabled=true; }); feedback(ok?`Yes, ${Q.o.name}.`:`No, this is ${Q.o.name}. ${hint(Q.o)}`); settle(ok); },
+  reveal:()=>{ feedback(`${Q.o.name} is marked. ${hint(Q.o)}`); settle(false); }, qnext:()=>Q.next(),
+  reset:(k,b)=>{ if(b.dataset.sure){ try{ localStorage.removeItem(KEY); }catch(e){} location.reload(); } else { b.dataset.sure=1; b.textContent='Tap again to clear lessons, reviews and settings'; } },
+  grip:()=>{ sheet=(sheet+1)%3; $('app').style.setProperty('--sheet',SHEET[sheet]); }
+};
+document.addEventListener('click',e=>{ const b=e.target.closest('[data-act]'); if(b) ACT[b.dataset.act](b.dataset.k,b); });
+view.addEventListener('input',e=>{ if(e.target.id==='q'){ query=e.target.value; libList(); } if(e.target.name==='lib'){ libTab=e.target.value; libList(); } });
+view.addEventListener('change',e=>{
+  if(e.target.id!=='place'||e.target.value!=='mine') return; const msg=$('placeMsg'); msg.textContent='Asking this device for its location.';
+  const fail=()=>{ msg.textContent='Location is not available here. Choose the nearest town instead.'; e.target.value=S.place==='mine'?'Colombo':S.place; };
+  if(!navigator.geolocation) return fail();
+  navigator.geolocation.getCurrentPosition(p=>{ S.mine=[p.coords.latitude,p.coords.longitude]; msg.textContent='Location found.'; },fail,{timeout:15000});
+});
+view.addEventListener('submit',e=>{
+  if(e.target.id!=='prefs') return; e.preventDefault(); const f=new FormData(e.target), days=f.getAll('days').map(Number), foc=f.getAll('focus');
+  S.days=days.length?days:[5,6,0]; if(foc.length) S.focus=foc; S.mins=+f.get('mins')||120; const pl=f.get('place'); S.place=pl==='mine'&&!S.mine?'Colombo':pl;
+  if(!S.made){ S.known=f.getAll('known'); for(const k of S.known){ S.done[k]=1; LES[k].learn.forEach(i=>S.box[i]={b:0,due:+tonight()}); } S.made=true; }
+  replan(); goNow()||0; if(!live) setTime(atNight(tonight(),S.mins)); view.scrollTop=0; viewPlan(); view.focus({preventScroll:true}); tell('Your plan is ready.');
+});
+setInterval(()=>{ if(live) setTime(new Date(),true); },30000);
+
+/* ---------- Start ---------- */
+initGL(); new ResizeObserver(resize).observe($('sky')); resize();
+goNow(); aim(); { const o=OBJ['Ori.e']; if(altOf(o.h)<8&&!S.made){ const t=timeFor(o); if(t) setTime(t); } cam.az=Math.atan2(o.h[0],o.h[1])-.5; cam.alt=.5; cam.fov=115; }
+if(document.fonts&&document.fonts.load) document.fonts.load('500 14px Figtree').then(()=>{ widths.clear(); dirty=true; }).catch(()=>{});
+go('plan'); requestAnimationFrame(tick);
+
+</script>
+</body>
+</html>
