@@ -15,8 +15,9 @@ Live: https://thushanch.github.io/learnstar/ or open `index.html` in a browser.
 
 ## Also inside
 
-- **Sky map** with 462 real stars, 44 constellations, the Milky Way, the Moon and the five naked-eye planets.
+- **Sky map** with 462 real stars, 49 constellations, the Milky Way, the Moon and the five naked-eye planets.
 - **Tonight**, **Stories** (with the 27 nakath in Sinhala) and **Practice**, where names you miss come back sooner.
+- **Sinhala names** for all 49 constellations: on the sky, in the stories and in search, with how to say them. Zodiac signs also show the everyday word.
 - **Red light** mode to protect night vision.
 
 Progress is saved in the browser on your device. Nothing is sent anywhere.
@@ -26,6 +27,7 @@ Progress is saved in the browser on your device. Nothing is sent anywhere.
 - Star positions (J2000, corrected for precession) were checked against the d3-celestial star catalogue: all 462 within 0.02 degrees.
 - Planet and Moon positions were checked against NASA JPL Horizons on three dates in 2026 to 2028: within 0.1 degrees. Planet orbits use JPL's approximate elements, valid 1800 to 2050.
 - Star distances are rounded, and those of far stars are uncertain.
+- Sinhala constellation names were compared with Stellarium's Sinhala translation and the Sinhala Wikipedia list of the 88 constellations. A few differ on purpose: Grus is කොකා (the bird) and Vela is රුවල් (sails). Corrections are welcome.
 - The hills and the fine grain in the Milky Way are decoration.
 - Times follow the clock of your device.
 

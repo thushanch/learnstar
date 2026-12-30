@@ -96,6 +96,11 @@ select,.search{background:var(--soft);border:1px solid var(--line);border-radius
 .plate:hover{border-color:#62779b}
 .plate svg,.hero svg{display:block;width:100%;height:auto}
 .plate b{display:block;padding:0 .8rem;font-weight:570;line-height:1.25;overflow-wrap:anywhere}
+.si{color:#ffd2ae;line-height:1.45}
+.si [lang=si],.facts [lang=si]{margin-right:.3rem}
+.si>span{display:inline-block;margin-right:.9rem}
+.plate .si{padding:.25rem .8rem 0;font-size:.9rem}
+.plate .si [lang=si]{display:block}
 .plate small{display:block;padding:.1rem .8rem 0;color:var(--dim);font-size:.9rem}
 .hero{background:#0a1120;border-radius:1rem;overflow:hidden}
 .facts{display:grid;grid-template-columns:auto 1fr;gap:.4rem 1.1rem;margin-bottom:0}
@@ -458,6 +463,59 @@ Moon:{c:'#f4f1e6',t:'It moves about its own width every hour against the stars, 
 };
 
 /* Nakath: the 27 stations of the Moon, with traditional star groups */
+/* Sinhala: w word and r how to say it. Zodiac signs add the everyday word (e, er), the others the Latin name in Sinhala letters (n) */
+const SI = {
+Ori:{w:'දඩයක්කාරයා',r:'dadayakkaraya',n:'ඔරායන්'},
+CMa:{w:'මහ බල්ලා',r:'maha balla',n:'කානිස් මේජර්'},
+CMi:{w:'කුඩා බල්ලා',r:'kuda balla',n:'කානිස් මයිනර්'},
+Tau:{w:'වෘෂභ',r:'wrushabha',e:'ගොනා',er:'gona'},
+Gem:{w:'මිථුන',r:'mithuna',e:'නිවුන් දරුවන්',er:'niwun daruwan'},
+Aur:{w:'රියැදුරු',r:'riyeduru',n:'ඔරිගා'},
+Lep:{w:'හාවා',r:'hawa',n:'ලෙපස්'},
+Eri:{w:'ගඟ',r:'ganga',n:'එරිඩානස්'},
+Col:{w:'පරෙවියා',r:'pareviya',n:'කොලම්බා'},
+Car:{w:'නැව් තලය',r:'nev thalaya',n:'කරීනා'},
+Vel:{w:'රුවල්',r:'ruwal',n:'වේලා'},
+Pup:{w:'නැවේ අවරය',r:'neve awaraya',n:'පපිස්'},
+Leo:{w:'සිංහ',r:'sinha',e:'සිංහයා',er:'sinhaya'},
+UMa:{w:'මහ වලහා',r:'maha walaha',n:'උර්සා මේජර්'},
+UMi:{w:'කුඩා වලහා',r:'kuda walaha',n:'උර්සා මයිනර්'},
+Boo:{w:'ගොපල්ලා',r:'gopalla',n:'බූටීස්'},
+CrB:{w:'උතුරු ඔටුන්න',r:'uthuru otunna',n:'කොරෝනා බොරියාලිස්'},
+Vir:{w:'කන්‍යා',r:'kanya',e:'තරුණිය',er:'tharuniya'},
+Crv:{w:'කපුටා',r:'kaputa',n:'කෝවස්'},
+Cru:{w:'දකුණු කුරුසය',r:'dakunu kurusaya',n:'ක්‍රක්ස්'},
+Cen:{w:'නරාශ්වයා',r:'narashwaya',n:'සෙන්ටෝරස්'},
+Lup:{w:'වෘකයා',r:'wrukaya',n:'ලූපස්'},
+TrA:{w:'දකුණු ත්‍රිකෝණය',r:'dakunu thrikonaya',n:'ට්‍රයැංගියුලම් ඔස්ට්‍රේල්'},
+Sco:{w:'වෘශ්චික',r:'wrushchika',e:'ගෝනුස්සා',er:'gonussa'},
+Sgr:{w:'ධනු',r:'dhanu',e:'දුනුවායා',er:'dunuwaya'},
+Lib:{w:'තුලා',r:'thula',e:'තරාදිය',er:'tharadiya'},
+Oph:{w:'සපුන් දරන්නා',r:'sapun daranna',n:'ඔෆියුකස්'},
+Her:{w:'රණශූරයා',r:'ranashuraya',n:'හර්කියුලීස්'},
+Lyr:{w:'වීණාව',r:'weenawa',n:'ලයිරා'},
+Cyg:{w:'හංසයා',r:'hansaya',n:'සිග්නස්'},
+Aql:{w:'රාජාලියා',r:'rajaliya',n:'ඇක්විලා'},
+Del:{w:'ඩොල්ෆින්',r:'dolphin',n:'ඩෙල්ෆීනස්'},
+Peg:{w:'පියාඹන අශ්වයා',r:'piyambana ashwaya',n:'පෙගාසස්'},
+And:{w:'කුමරිය',r:'kumariya',n:'ඇන්ඩ්‍රොමීඩා'},
+Cas:{w:'රැජින',r:'rejina',n:'කැසියෝපියා'},
+Cep:{w:'රජු',r:'raju',n:'සෙෆියස්'},
+Per:{w:'වීරයා',r:'weeraya',n:'පර්සියස්'},
+Ari:{w:'මේෂ',r:'mesha',e:'බැටළුවා',er:'betaluwa'},
+Tri:{w:'ත්‍රිකෝණය',r:'thrikonaya',n:'ට්‍රයැංගියුලම්'},
+Cet:{w:'මුහුදු රකුසා',r:'muhudu rakusa',n:'සීටස්'},
+Psc:{w:'මීන',r:'meena',e:'මසුන්',er:'masun'},
+PsA:{w:'දකුණු මීන',r:'dakunu meena',n:'පීසිස් ඔස්ට්‍රිනස්'},
+Aqr:{w:'කුම්භ',r:'kumbha',e:'ජලය රැගෙන යන්නා',er:'jalaya regena yanna'},
+Cap:{w:'මකර',r:'makara',e:'මුහුදු එළුවා',er:'muhudu eluwa'},
+Cnc:{w:'කටක',r:'kataka',e:'කකුළුවා',er:'kakuluwa'},
+Hya:{w:'හයිඩ්‍රා සර්පයා',r:'hydra sarpaya',n:'හයිඩ්‍රා'},
+Gru:{w:'කොකා',r:'koka',n:'ග්‍රස්'},
+Phe:{w:'ෆීනික්ස් කුරුල්ලා',r:'phoenix kurulla',n:'ෆීනික්ස්'},
+Dra:{w:'මකරා',r:'makara',n:'ඩ්‍රෙකෝ'}
+};
+
 const NAKATH = [['අස්විද','Asvida','Ashvini',['Ari.b','Ari.g']],['බෙරණ','Berana','Bharani',['Ari.41']],['කැති','Kethi','Krittika',['M45']],['රෙහෙණ','Rehena','Rohini',['Tau.a']],['මුවසිරස','Muwasirasa','Mrigashira',['Ori.l']],['අද','Ada','Ardra',['Ori.a']],['පුනාවස','Punawasa','Punarvasu',['Gem.b','Gem.a']],['පුෂ','Pusha','Pushya',['Cnc.d','Cnc.g']],['අස්ලිස','Aslisa','Ashlesha',['Hya.e','Hya.d','Hya.h']],['මා','Maa','Magha',['Leo.a']],['පුවපල්','Puwapal','Purva Phalguni',['Leo.d','Leo.q']],['උත්රපල්','Uthrapal','Uttara Phalguni',['Leo.b']],['හත','Hatha','Hasta',['Crv.g','Crv.d','Crv.b','Crv.e']],['සිත','Sitha','Chitra',['Vir.a']],['සා','Saa','Svati',['Boo.a']],['විසා','Visa','Vishakha',['Lib.a','Lib.b','Lib.g']],['අනුර','Anura','Anuradha',['Sco.d','Sco.b','Sco.p']],['දෙට','Deta','Jyeshtha',['Sco.a','Sco.s','Sco.t']],['මුල','Mula','Mula',['Sco.l','Sco.e','Sco.q']],['පුවසල','Puwasala','Purva Ashadha',['Sgr.d','Sgr.e']],['උත්රසල','Uthrasala','Uttara Ashadha',['Sgr.s','Sgr.z']],['සුවණ','Suwana','Shravana',['Aql.a','Aql.b','Aql.g']],['දෙණට','Denata','Dhanishta',['Del.b','Del.a','Del.g','Del.d']],['සියාවස','Siyawasa','Shatabhisha',['Aqr.g']],['පුවපුටුප','Puwaputupa','Purva Bhadrapada',['Peg.a','Peg.b']],['උත්රපුටුප','Uthraputupa','Uttara Bhadrapada',['Peg.g','And.a']],['රේවතී','Revathi','Revati',[]]];
 
 const SHAPE = {
@@ -832,7 +890,7 @@ function poly(lines,style,width,t=1){
 }
 let boxes=[], uiBoxes=[]; const widths=new Map();
 function label(txt,x,y,o={}){
-  ctx.font=`${o.w||500} ${o.s||14}px Figtree,system-ui,sans-serif`;
+  ctx.font=`${o.w||500} ${o.s||14}px Figtree,"Nirmala UI","Noto Sans Sinhala","Sinhala Sangam MN",system-ui,sans-serif`;
   const wk=ctx.font+txt; let w=widths.get(wk); if(w===undefined){ w=ctx.measureText(txt).width; widths.set(wk,w); } const s=o.s||14;
   const spots=o.c?[[x-w/2,y]]:[[x+(o.r||8),y+s*.35],[x-(o.r||8)-w,y+s*.35],[x-w/2,y-(o.r||8)-3],[x-w/2,y+(o.r||8)+s]];
   for(const [X,Y] of spots){
@@ -842,6 +900,8 @@ function label(txt,x,y,o={}){
     boxes.push(b); ctx.lineWidth=3; ctx.strokeStyle='rgba(6,10,20,.72)'; ctx.lineJoin='round'; ctx.strokeText(txt,X,Y); ctx.fillStyle=o.f||'#dfe7f3'; ctx.fillText(txt,X,Y); return true;
   }
 }
+/* A constellation name with its Sinhala word underneath */
+function conLabel(c,x,y,o){ if(label(CON[c].n,x,y,{c:1,...o})&&SI[c]) label(SI[c].w,x,y+o.s+5,{c:1,...o,s:o.s-2}); }
 function drawMoon(o,p){
   const r=Math.max(9,.26*D2R*K), s=project(SOL.Sun.h)||null, m=SOL.Moon;
   const q=project(slerp(o.h,SOL.Sun.h,.02)); const a=q?Math.atan2(q[1]-p[1],q[0]-p[0]):0;
@@ -898,8 +958,8 @@ function drawStars(now){
       named.filter(o=>o.name&&(o.mag<lim||(show.con.includes(o.con)&&o.mag<lim+.8))).sort((a,b)=>a.mag-b.mag).forEach(o=>say(o,'#dfe7f3',500));
       if(cam.fov<55) for(const k in DEEP) say(OBJ[k],'#b9cbee',500);
       const cons=CONS.filter(c=>show.con.includes(c)||(layer.lines&&cam.fov<105&&!show.con.length)); 
-      for(const c of cons){ const o=OBJ[c]; if(!visible(o)) continue; const p=project(o.h); if(p&&p[0]>40&&p[0]<W-40&&p[1]>70&&p[1]<H-90) label(CON[c].n,p[0],p[1],{c:1,s:show.con.includes(c)?17:14,w:show.con.includes(c)?600:450,f:show.con.includes(c)?'#a9c9ff':'#7f95b8'}); }
-    } else show.con.forEach(c=>{ const p=visible(OBJ[c])&&project(OBJ[c].h); if(p) label(CON[c].n,p[0],p[1],{c:1,s:17,w:600,f:'#a9c9ff'}); });
+      for(const c of cons){ const o=OBJ[c]; if(!visible(o)) continue; const p=project(o.h); if(p&&p[0]>40&&p[0]<W-40&&p[1]>70&&p[1]<H-90) conLabel(c,p[0],p[1],{s:show.con.includes(c)?17:14,w:show.con.includes(c)?600:450,f:show.con.includes(c)?'#a9c9ff':'#7f95b8'}); }
+    } else show.con.forEach(c=>{ const p=visible(OBJ[c])&&project(OBJ[c].h); if(p) conLabel(c,p[0],p[1],{s:17,w:600,f:'#a9c9ff'}); });
   }
   if(document.activeElement===can&&keyLook){ ctx.strokeStyle='#ffffffaa'; ctx.lineWidth=1.5; ctx.beginPath(); ctx.moveTo(W/2-9,CY);ctx.lineTo(W/2+9,CY);ctx.moveTo(W/2,CY-9);ctx.lineTo(W/2,CY+9);ctx.stroke(); }
 }
@@ -1098,7 +1158,7 @@ function walkStep(){
     show.trail=true; showOrion(); render(`<div class="stack">${head('Outside tonight')}<h2>${WK.got?'Good walk':'Another night, then'}</h2><p>${p}</p><button class="btn" data-act="tab" data-k="plan">Back to my route</button></div>`); speak(p); return; }
   const {o}=WK.s[WK.i], w=whereIs(o.h); if(o.kind==='con') show.con=[o.id]; else { show.ring=o.id; show.name=[o.id]; if(o.con&&LINES[o.con]) show.con=[o.con]; }
   frame(o.kind==='con'?[o.id]:[o.id,...near(o)]);
-  render(`<div class="stack">${head('Outside tonight',dots(WK.i,n,'Sight'))}<h2>Find ${o.label}</h2><p class="say"><b>${w}</b></p><p>${hint(o)}</p><div class="row"><button class="btn" data-act="walkon" data-k="1">Found it</button><button class="btn2" data-act="walkon" data-k="0">Not this time</button></div></div>`); speak(`Find ${o.label}. ${w}. ${hint(o)}`);
+  render(`<div class="stack">${head('Outside tonight',dots(WK.i,n,'Sight'))}<div><h2>Find ${o.label}</h2>${o.kind==='con'?siLine(o.id):''}</div><p class="say"><b>${w}</b></p><p>${hint(o)}</p><div class="row"><button class="btn" data-act="walkon" data-k="1">Found it</button><button class="btn2" data-act="walkon" data-k="0">Not this time</button></div></div>`); speak(`Find ${o.label}. ${w}. ${hint(o)}`);
 }
 
 /* The route, drawn as one long constellation */
@@ -1142,6 +1202,9 @@ function bestMonths(o){
 }
 const nakOf=id=>NAKATH.find(n=>n[3].includes(id));
 const conGloss=c=>CON[c].m||'Constellation';
+const si=t=>`<span lang="si">${t}</span>`;
+const siLine=(c,full)=>{ const x=SI[c]; return x?`<div class="si"><span>${si(x.w)} ${x.r}</span>${full&&x.e?` <span>${si(x.e)} ${x.er}</span>`:''}</div>`:''; };
+const siHit=(c,q)=>{ const x=SI[c], z=q.replace(/[\u200c\u200d]/g,''); return !!x&&[x.w,x.r,x.e,x.er,x.n].some(t=>t&&t.replace(/[\u200c\u200d]/g,'').includes(z)); };
 
 /* ---------- The plan ---------- */
 /* After midnight, "tonight" means the coming evening once the chosen hour has passed */
@@ -1251,7 +1314,7 @@ function lessonStep(){
   else { show.con=s.con||[]; show.hop=s.hop||null; show.shape=s.sh||null; show.name=s.name||[]; show.ecl=!!s.ecl; if(s.sh) show.name=show.name.concat(SHAPE[s.sh].o.filter(o=>o.name).map(o=>o.id)); frame(s.see); }
   const goal=tapGoal(l,s,i);
   if(goal){ L.goal=goal; L.end=s.hop[s.hop.length-1]; show.hide=L.end; show.ring=L.end; }
-  render(`<div class="stack">${top}<h2>${h}</h2>${p.startsWith('<')?`<div>${p}</div>`:`<p>${p}</p>`}${extra}${goal?'<p class="say" id="fb">Tap the circled star at the end of the line to travel there.</p>':''}<div class="row">${goal?`<button class="btn2" data-act="step" data-k="1">Take me there</button>`:`<button class="btn" data-act="step" data-k="1">${i===n-1?(L.qs.length?'Now find it yourself':'Finish this stop'):'Next'}</button>`}${i?'<button class="btn2" data-act="step" data-k="-1">Back</button>':''}</div></div>`);
+  render(`<div class="stack">${top}<div><h2>${h}</h2>${s.story?siLine(s.story,1):''}</div>${p.startsWith('<')?`<div>${p}</div>`:`<p>${p}</p>`}${extra}${goal?'<p class="say" id="fb">Tap the circled star at the end of the line to travel there.</p>':''}<div class="row">${goal?`<button class="btn2" data-act="step" data-k="1">Take me there</button>`:`<button class="btn" data-act="step" data-k="1">${i===n-1?(L.qs.length?'Now find it yourself':'Finish this stop'):'Next'}</button>`}${i?'<button class="btn2" data-act="step" data-k="-1">Back</button>':''}</div></div>`);
   speak((i===0?l.n+'. ':'')+h+'. '+p+(goal?' Tap the circled star to travel there.':''),goal?null:()=>ACT.step(1));
 }
 function arrive(o){ tell(`You have reached ${OBJ[L.goal].name}.`); L.i++; lessonStep(); }
@@ -1261,7 +1324,7 @@ function lessonEnd(){
   show.con=l.learn.filter(i=>CON[i]); show.name=l.learn.filter(i=>!CON[i]); show.trail=true; if(l.learn.length) frame(l.learn);
   const many=l.learn.length>1, nx=nextStop(), names=l.learn.map(i=>OBJ[i].name).join(', ').replace(/, ([^,]*)$/,' and $1'), out=later?`Outside, look for ${many?'them':'it'} from ${dayName(when,1)}, around ${clock(when)}.`:`${many?'They are':'It is'} up tonight at ${clock(when)}, so you can also look outside.`;
   const endCh=nx&&first&&chapterOf(nx)!==chapterOf(id), h=names?`${names} ${l.learn.length>1?'are':'is'} yours now`:'You have the idea';
-  render(`<div class="stack">${head(`Stop ${ROUTE.indexOf(id)+1} of ${ROUTE.length} done`,`<div class="bar"><i style="width:${ROUTE.filter(i=>S.done[i]).length/ROUTE.length*100}%"></i></div>`)}<h2>${h}</h2><p>${out}</p>${nx?`<section class="next"><p class="dim">${endCh?`Chapter done. Next chapter: ${chapterOf(nx).n}`:'Next stop'}</p><h3>${LES[nx].n}</h3><p style="margin:.3rem 0 1rem">${LEAD[nx]}</p><button class="btn" data-act="continue">Continue the journey</button></section>`:`<button class="btn" data-act="continue">Finish the journey</button>`}<button class="btn2" data-act="leave">Rest here for tonight</button></div>`);
+  render(`<div class="stack">${head(`Stop ${ROUTE.indexOf(id)+1} of ${ROUTE.length} done`,`<div class="bar"><i style="width:${ROUTE.filter(i=>S.done[i]).length/ROUTE.length*100}%"></i></div>`)}<h2>${h}</h2>${l.learn.some(i=>SI[i])?`<dl class="facts">${l.learn.filter(i=>SI[i]).map(i=>`<dt>${CON[i].n}</dt><dd>${si(SI[i].e||SI[i].w)} <span class="dim">${SI[i].er||SI[i].r}</span></dd>`).join('')}</dl>`:''}<p>${out}</p>${nx?`<section class="next"><p class="dim">${endCh?`Chapter done. Next chapter: ${chapterOf(nx).n}`:'Next stop'}</p><h3>${LES[nx].n}</h3><p style="margin:.3rem 0 1rem">${LEAD[nx]}</p><button class="btn" data-act="continue">Continue the journey</button></section>`:`<button class="btn" data-act="continue">Finish the journey</button>`}<button class="btn2" data-act="leave">Rest here for tonight</button></div>`);
   speak(`${h}. ${out} ${nx?LEAD[nx]:''}`,S.set?()=>ACT.continue():null);
 }
 
@@ -1343,17 +1406,17 @@ function viewTonight(){
   const x=$('mc').getContext('2d'); x.translate(67,67); if(!m.wax) x.rotate(Math.PI); moonShape(x,60,m.lit);
 }
 const light=c=>CON[c].stars.reduce((s,o)=>s+Math.pow(10,-.4*o.mag),0);
-const card=c=>`<button class="plate" data-act="open" data-k="${c}">${plate(c)}<b>${CON[c].n}</b><small>${conGloss(c)}</small></button>`;
+const card=c=>`<button class="plate" data-act="open" data-k="${c}">${plate(c)}<b>${CON[c].n}</b><small>${conGloss(c)}</small>${siLine(c)}</button>`;
 
 /* Stories */
 let query='';
 function viewLibrary(){
-  render(`<div class="stack"><h2>Stories and stars</h2><input class="search" id="q" type="search" placeholder="Find a star, planet or pattern" aria-label="Find a star, planet or pattern" value="${query.replace(/"/g,'&quot;')}"><div id="lt">${radio('lib',[['con','Patterns'],['star','Stars'],['more','Planets and more'],['nak','Nakath']],libTab)}</div><div id="lib"></div></div>`,false); libList();
+  render(`<div class="stack"><h2>Stories and stars</h2><input class="search" id="q" type="search" placeholder="Find a star or pattern, in English or Sinhala" aria-label="Find a star, planet or pattern" value="${query.replace(/"/g,'&quot;')}"><div id="lt">${radio('lib',[['con','Patterns'],['star','Stars'],['more','Planets and more'],['nak','Nakath']],libTab)}</div><div id="lib"></div></div>`,false); libList();
 }
 function libList(){
   const q=query.trim().toLowerCase(), hit=o=>o.name.toLowerCase().includes(q), box=$('lib'); if(!box) return; $('lt').hidden=!!q;
-  if(q){ const cs=CONS.filter(c=>hit(OBJ[c])||CON[c].m.toLowerCase().includes(q)), nk=NAKATH.filter(n=>n[3].length&&(n[1]+' '+n[2]+' '+n[0]).toLowerCase().includes(q));
-    const r=[...cs.map(c=>item(OBJ[c],conGloss(c))),...nk.map(n=>item(OBJ[n[3][0]],`Nakath ${n[1]}`)),...[...Object.keys(PLANET),...Object.keys(DEEP)].map(i=>OBJ[i]).filter(hit).map(o=>item(o,DEEP[o.id]?DEEP[o.id].k:o.id==='Moon'?'Our Moon':'Planet')),...STARS.filter(o=>o.name&&hit(o)).sort((a,b)=>a.mag-b.mag).map(o=>item(o,'Star in '+CON[o.con].n))];
+  if(q){ const cs=CONS.filter(c=>hit(OBJ[c])||CON[c].m.toLowerCase().includes(q)||siHit(c,q)), nk=NAKATH.filter(n=>n[3].length&&(n[1]+' '+n[2]+' '+n[0]).toLowerCase().includes(q));
+    const r=[...cs.map(c=>item(OBJ[c],conGloss(c)+(SI[c]?`, ${si(SI[c].w)} ${SI[c].r}`:''))),...nk.map(n=>item(OBJ[n[3][0]],`Nakath ${n[1]}`)),...[...Object.keys(PLANET),...Object.keys(DEEP)].map(i=>OBJ[i]).filter(hit).map(o=>item(o,DEEP[o.id]?DEEP[o.id].k:o.id==='Moon'?'Our Moon':'Planet')),...STARS.filter(o=>o.name&&hit(o)).sort((a,b)=>a.mag-b.mag).map(o=>item(o,'Star in '+CON[o.con].n))];
     box.innerHTML=r.length?`<ul class="list">${r.slice(0,40).join('')}</ul>`:'<p class="dim">No match. Check the spelling, or browse the lists.</p>'; return; }
   if(libTab==='con') box.innerHTML=`<div class="plates">${[...CONS].sort((a,b)=>(b==='Ori')-(a==='Ori')||light(b)-light(a)).map(card).join('')}</div>`;
   else if(libTab==='star') box.innerHTML=`<ul class="list">${Object.keys(STAR).map(i=>OBJ[i]).sort((a,b)=>a.mag-b.mag).map(o=>item(o,'Star in '+CON[o.con].n,STAR[o.id].ly.replace(/^(about|roughly|perhaps) /,'')+' ly')).join('')}</ul>`;
@@ -1370,11 +1433,12 @@ function openObj(id,push=true){
   if(o.kind!=='con'&&id!=='Moon') f.push(['Brightness',bright(o.mag)]);
   if(o.kind==='star') f.push(['Colour',o.ci<0?'Blue-white, very hot':o.ci<.3?'White':o.ci<.8?'Yellow-white':o.ci<1.3?'Golden orange':'Orange-red, cooler']);
   if(o.kind==='planet'&&SOL[id].dist) f.push(['Distance now',(SOL[id].dist*149.5978707).toFixed(0)+' million km']);
+  if(c&&SI[id]&&SI[id].n) f.push(['Sinhala letters',si(SI[id].n)]);
   if(nk) f.push(['Nakath',`<span lang="si">${nk[0]}</span> ${nk[1]} (${nk[2]})`]);
   if(o.kind!=='planet'){ const b=bestMonths(o); f.push([`Best at ${hourName(S.mins)}`,b||'Never high enough from here']); }
   const kind=o.kind==='con'?c.m:o.kind==='star'?'Star in '+CON[o.con].n:o.kind==='deep'?DEEP[id].k:id==='Moon'?PHASE(SOL.Moon.age)+', '+Math.round(SOL.Moon.lit*100)+'% lit':'Planet';
   const story=c?c.t:x?x.t:DEEP[id]?DEEP[id].t:PLANET[id]?PLANET[id].t+' '+PLANET[id].sp:`One of the stars that draw ${CON[o.con].n}.`;
-  render(`<div class="stack"><button class="link" data-act="back">Back</button>${c?`<div class="hero">${plate(id,360,240)}</div>`:''}<div><h2>${o.name||o.label}</h2><p class="dim">${kind}</p></div>
+  render(`<div class="stack"><button class="link" data-act="back">Back</button>${c?`<div class="hero">${plate(id,360,240)}</div>`:''}<div><h2>${o.name||o.label}</h2><p class="dim">${kind}</p>${c?siLine(id,1):''}</div>
   <div class="say"><p>${whereIs(o.h)}${up?'':'.'}</p>${up?'':`<button class="link" data-act="when" data-k="${id}">Show it when it is up</button>`}</div>
   <p>${story}</p>${c?`<h3>How to spot it</h3><p>${c.f}</p>`:''}${f.length?`<dl class="facts">${f.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl>`:''}
   ${c?(s=>s.length?`<h3>Named stars</h3><ul class="list">${s.map(s=>item(s,STAR[s.id]?STAR[s.id].mean:bright(s.mag))).join('')}</ul>`:'')([...c.stars].filter(s=>s.name).sort((a,b)=>a.mag-b.mag).slice(0,9)):o.con&&CON[o.con].t?`<button class="btn2" data-act="open" data-k="${o.con}">Read the story of ${CON[o.con].n}</button>`:''}</div>`);
