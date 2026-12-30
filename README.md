@@ -1,16 +1,22 @@
 # LearnStar
 
-Learn the stars, planets and constellations, starting from Orion. One HTML file, no installation, works offline.
+A guided journey through the stars, planets and constellations, starting from Orion. One HTML file, no installation, works offline once loaded.
 
-Open `index.html` in a browser.
+Live: https://thushanch.github.io/learnstar/ or open `index.html` in a browser.
 
-## What it does
+## The journey
 
-- **Sky map** for your place, date and time: 462 real stars in their true colours, 44 constellations, the Milky Way, the Moon and the five naked-eye planets. Drag to look around, scroll or pinch to zoom, tap anything for its name and story.
-- **Learning plan** of 23 lessons. Each one hops from something you know to something new. The order and dates are worked out from your interests, viewing hour, free evenings and location.
-- **Practice** with spaced review: names you miss come back sooner.
-- **Tonight**: Moon phase, planets, and the brightest stars and patterns up now.
-- **Stories** for the constellations and main stars, with the 27 nakath in Sinhala.
+- 23 stops in 6 chapters. It opens on Orion, and each stop is one hop from something you already know: follow the line on the sky and tap the star at its end to travel there.
+- Between stops the nights pass and the sky turns, always forward, until Orion comes round again.
+- The hops you have made stay on the sky as a dotted trail.
+- After the first stop four short questions set your place, hour, free evenings and what you already know.
+- **Read aloud** narrates the journey and turns the pages, so your eyes can stay on the sky.
+- **Walk outside tonight** guides you to the things you have learned that are up now, with direction and height in fists.
+
+## Also inside
+
+- **Sky map** with 462 real stars, 44 constellations, the Milky Way, the Moon and the five naked-eye planets.
+- **Tonight**, **Stories** (with the 27 nakath in Sinhala) and **Practice**, where names you miss come back sooner.
 - **Red light** mode to protect night vision.
 
 Progress is saved in the browser on your device. Nothing is sent anywhere.
